@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llFiatContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="40dp"
+    android:orientation="vertical"
+    android:visibility="visible">
+
+    <LinearLayout
+        android:id="@+id/llFiatInfo1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow1Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="支付金额:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow1Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="26536855.36526544（USDT）" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow2Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="买入单价:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow2Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2562.365478（CNY）" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow3Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="交易方:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow3Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="最强币商" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow4Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="手续费:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow4Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="0" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow5Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="订单号:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow5Info"
+                android:layout_width="132dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="100dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginRight="15dp"
+                android:layout_toStartOf="@id/ivFiat5Copy"
+                android:ellipsize="end"
+                android:gravity="right"
+                android:maxLines="1"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2ds456sd4g54sd4gs5d45sdG45sd1561sd5g1s5" />
+
+            <im.rightkinghts.ui.hviews.MryImageView
+                android:id="@+id/ivFiat5Copy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="22dp"
+                android:layout_marginRight="21dp"
+                android:src="@mipmap/icon_paybill_copy" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow6Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="下单时间:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow6Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="0" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow7Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="成交时间:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow7Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="0" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow8Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="支付时长:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow8Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="0" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow9Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="放行时长:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow9Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="0" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlFiatRow10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvFiatRow10Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="摘要:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvFiatRow10Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="0" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

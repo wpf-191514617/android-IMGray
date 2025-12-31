@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.sliding.SlidingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:fillViewport="true">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <LinearLayout
+                android:id="@+id/llUserLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="294dp">
+
+
+                    <im.rightkinghts.ui.hui.views.ArcView
+                        android:layout_width="match_parent"
+                        android:layout_height="306dp"
+                        android:clipChildren="false" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+
+                        <im.rightkinghts.ui.components.BackupImageView
+                            android:id="@+id/ivRptAvatar"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="120dp"
+                            android:src="@mipmap/ic_red_pack" />
+
+
+                        <TextView
+                            android:id="@+id/tvRptName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/dp_16"
+                            android:gravity="center"
+                            android:paddingLeft="@dimen/dp_16"
+                            android:paddingRight="@dimen/dp_16"
+                            android:text="xixi"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_16" />
+
+
+                        <TextView
+                            android:id="@+id/tvRptGreet"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:gravity="center"
+                            android:paddingLeft="@dimen/dp_16"
+                            android:paddingRight="@dimen/dp_16"
+                            android:text="很高兴遇见你！"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_16" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.25dp"
+                    android:background="@color/divider" />
+
+                <TextView
+                    android:id="@+id/tvRptState"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:gravity="center_vertical"
+                    android:paddingLeft="@dimen/dp_16"
+                    android:paddingRight="@dimen/dp_16"
+                    android:text="该红包已过期。已领取0/1个，共0.00/1.00CG" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.25dp"
+                    android:background="@color/divider" />
+
+                <FrameLayout
+                    android:id="@+id/fl_rpk_record_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="74dp"
+                    android:visibility="gone"
+                    android:background="#ffffffff"
+                    android:paddingLeft="@dimen/dp_16"
+                    android:paddingRight="@dimen/dp_16">
+
+                    <im.rightkinghts.ui.components.BackupImageView
+                        android:id="@+id/biv_receiver_avatar"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_gravity="center_vertical"
+                        android:src="@mipmap/ic_logo" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginLeft="56dp"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/tv_rpk_name"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="xixi" />
+
+                            <TextView
+                                android:id="@+id/tv_rpk_amount"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textSize="@dimen/sp_16"
+                                android:layout_gravity="right"
+                                android:text="20GC" />
+
+                            <ImageView
+                                android:layout_width="@dimen/dp_15"
+                                android:layout_height="@dimen/dp_15"
+                                android:layout_marginTop="@dimen/dp_3"
+                                android:layout_marginLeft="@dimen/dp_2"
+                                android:src="@mipmap/ic_logo" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tv_rpk_receive_time"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="11月26日 19:28" />
+
+
+                    </LinearLayout>
+
+
+                </FrameLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_rpk_back_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:layout_marginBottom="@dimen/dp_48"
+                android:gravity="center"
+                android:paddingLeft="@dimen/dp_16"
+                android:paddingRight="@dimen/dp_16"
+                android:text="24小时内未被领取，红包将退回"
+                android:textColor="#ff999999"
+                android:textSize="12sp" />
+
+        </FrameLayout>
+
+    </androidx.core.widget.NestedScrollView>
+</im.rightkinghts.ui.hviews.sliding.SlidingLayout>

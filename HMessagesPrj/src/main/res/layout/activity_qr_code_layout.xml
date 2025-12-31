@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_pageBackgroundColor"
+    android:orientation="vertical">
+
+    <!-- Status Bar and Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/color_neutralWhite"
+        android:orientation="horizontal"
+        android:paddingTop="@dimen/dp_50"
+        android:paddingBottom="@dimen/dp_16"
+        android:paddingLeft="@dimen/dp_16"
+        android:paddingRight="@dimen/dp_16">
+
+        <ImageView
+            android:id="@+id/img_close"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@mipmap/ic_fc_back_black" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/MyQrcode"
+            android:textColor="@color/color_neutralActive"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/iv_more"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@mipmap/ic_more" />
+
+    </LinearLayout>
+
+    <!-- Main Content Card -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- White Card Container -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_rect_round_white"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- Avatar -->
+                <im.rightkinghts.ui.components.BackupImageView
+                    android:id="@+id/biv_avatar"
+                    android:layout_width="88dp"
+                    android:layout_height="88dp"
+                    android:layout_gravity="center_horizontal"
+                    android:src="@mipmap/ic_logo" />
+
+                <!-- User Name Container -->
+                <LinearLayout
+                    android:id="@+id/tvNameParent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tv_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/color_neutralActive"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        tools:text="吴晨号" />
+
+                    <ImageView
+                        android:id="@+id/iv_gender"
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:layout_marginStart="8dp"
+                        android:src="@mipmap/ic_male" />
+
+                </LinearLayout>
+
+                <!-- IMChat ID -->
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tv_other"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_8"
+                    android:textColor="@color/color_neutralDisabled"
+                    android:textSize="14sp"
+                    tools:text="IMChat号: vjei29ege" />
+
+                <!-- QR Code with Decoration -->
+                <FrameLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="24dp">
+
+                    <!-- QR Code Decoration Background -->
+                    <LinearLayout
+                        android:layout_width="208dp"
+                        android:layout_height="208dp"
+                        android:background="@mipmap/ic_qr_code_board"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/iv_qr_code"
+                            android:layout_width="178dp"
+                            android:layout_height="178dp"
+                            android:adjustViewBounds="true"
+                            android:scaleType="centerCrop" />
+
+                    </LinearLayout>
+
+                    <ProgressBar
+                        android:id="@+id/progress_bar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <!-- Instruction Text -->
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tv_qr_code_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:gravity="center"
+                    android:text="@string/QrCodeUserText"
+                    android:textColor="@color/color_neutralActive"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Bottom Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:paddingBottom="40dp">
+
+        <!-- Save QR Code Button -->
+
+        <!-- Share to Friends Button -->
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvSave"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_48"
+            android:layout_marginBottom="@dimen/dp_12"
+            android:gravity="center"
+            android:text="@string/GroupSave"
+            android:textColor="@color/color_neutralActive"
+            android:textSize="14sp"
+            app:textKey="GroupSave" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvShareQrCode"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_52"
+            android:background="@drawable/shape_qr_btn_blue"
+            android:gravity="center"
+            android:text="@string/GroupShare"
+            android:textColor="@color/color_neutralWhite"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:textKey="GroupShare" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/searchLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.search.MrySearchView
+            android:id="@+id/searchView"
+            android:layout_width="match_parent"
+            android:background="@drawable/shape_edit_bg"
+            android:layout_height="@dimen/dp_40"
+            android:layout_margin="10dp" />
+
+    </FrameLayout>
+
+    <im.rightkinghts.ui.hviews.sliding.SlidingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <im.rightkinghts.ui.components.RecyclerListView
+                android:id="@+id/rcvList"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:id="@+id/llSearchLayout"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:orientation="horizontal"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center_vertical"
+                    android:scaleType="centerInside"
+                    android:src="@mipmap/icon_search_bg" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvSearchHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="@dimen/dp_48"
+                    android:layout_marginLeft="@dimen/dp_8"
+                    android:gravity="center_vertical"
+                    android:text="@string/SearchHint"
+                    android:textSize="@dimen/sp_16"
+                    app:render="true" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvSearchNumber"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="@dimen/dp_8"
+                    android:layout_marginLeft="@dimen/dp_8"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:textSize="@dimen/sp_16" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </im.rightkinghts.ui.hviews.sliding.SlidingLayout>
+
+</LinearLayout>

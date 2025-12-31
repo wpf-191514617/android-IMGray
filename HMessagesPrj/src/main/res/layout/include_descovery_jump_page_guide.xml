@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/containerGuideRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="gone">
+
+    <RelativeLayout
+        android:id="@+id/containerPlayGameGuide"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#90000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:focusableInTouchMode="true">
+
+        <View
+            android:id="@+id/gamePlayPlaceHolder"
+            android:layout_width="106dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/gamePlayPlaceHolder"
+            android:layout_toLeftOf="@id/gamePlayPlaceHolder"
+            android:visibility="visible">
+
+            <ImageView
+                android:id="@+id/ivPlayGameGuideArrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:src="@mipmap/ic_discovery_jump_page_guide_arrow" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ivPlayGameGuideArrow"
+                android:layout_alignRight="@id/ivPlayGameGuideArrow"
+                android:layout_marginTop="4dp"
+                android:layout_marginRight="15dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvPlayGameGuide"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:gravity="center"
+                    android:textColor="#ffffff"
+                    app:textKey="LongPressedToMoveTips"
+                    tools:text="@string/LongPressedToMoveTips" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/btnPlayGameGuideKnown"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:background="@mipmap/ic_discovery_jump_page_guide_konwn"
+                    android:gravity="center"
+                    android:textColor="#ffffff"
+                    app:textKey="IKnown"
+                    tools:text="@string/IKnown" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+</RelativeLayout>

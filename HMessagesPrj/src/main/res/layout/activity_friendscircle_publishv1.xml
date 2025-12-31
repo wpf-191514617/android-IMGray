@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.components.ColorLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/dp_15"
+            android:paddingRight="@dimen/dp_15"
+            android:paddingBottom="10dp">
+
+            <im.rightkinghts.ui.hui.friendscircle_v1.view.edittext.KeyDelEditText
+                android:id="@+id/et_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@null"
+                android:gravity="left"
+                android:hint="@string/friendscircle_publish_content_tip"
+                android:minHeight="100dp"
+                android:textSize="14sp" />
+
+            <RelativeLayout
+                android:id="@+id/rl_multimedia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/et_content"
+                android:clipChildren="false">
+
+                <RelativeLayout
+                    android:id="@+id/rl_container"
+                    android:layout_width="213dp"
+                    android:layout_height="300dp"
+                    android:layout_alignTop="@id/addpicturerecycleview_photo"
+                    android:layout_marginBottom="10dp"
+                    android:visibility="gone">
+
+                    <ImageView
+                        android:id="@+id/biv_video"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginRight="13dp"
+                        android:scaleType="centerCrop" />
+
+                    <ImageView
+                        android:id="@+id/biv_video_h"
+                        android:layout_width="230dp"
+                        android:layout_height="180dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginRight="13dp"
+                        android:scaleType="centerCrop" />
+
+                    <ImageView
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_centerHorizontal="true"
+                        android:layout_centerVertical="true"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/play_big" />
+
+                    <ImageView
+                        android:id="@+id/iv_close"
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_alignParentRight="true"
+                        android:src="@mipmap/icon_create_group_delete" />
+                </RelativeLayout>
+
+                <im.rightkinghts.ui.hui.friendscircle_v1.view.publishFriendCirclerecycleview.AddPictureRecyclerView
+                    android:id="@+id/addpicturerecycleview_photo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="10dp"
+                    android:horizontalSpacing="5dp"
+                    android:numColumns="3"
+                    android:verticalSpacing="5dp"
+                    app:max_count="9" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/rl_multimedia"
+                android:orientation="vertical">
+
+                <im.rightkinghts.ui.hui.friendscircle_v1.view.flowLayout.TagFlowLayout
+                    android:id="@+id/tagflow_topics"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_above="@+id/divider"
+                    app:max_select="1"
+                    app:tag_gravity="left" />
+
+                <im.rightkinghts.ui.components.RecyclerListView
+                    android:id="@+id/rvMenu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never"
+                    android:scrollbars="none" />
+
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+    <!--滑动删除布局-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintBottomParent"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/color_E95654">
+
+        <ImageView
+            android:id="@+id/ivBottmTrash"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/fc_drag_delete"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/tvBottomTrash"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"></ImageView>
+
+        <TextView
+            android:id="@+id/tvBottomTrash"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:text=""
+            android:textSize="@dimen/sp_15"
+            app:layout_constraintBottom_toBottomOf="@+id/ivBottmTrash"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/ivBottmTrash"
+            app:layout_constraintTop_toTopOf="@+id/ivBottmTrash" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</im.rightkinghts.ui.components.ColorLinearLayout>

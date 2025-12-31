@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.sliding.SlidingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="@dimen/dp_10"
+            android:paddingRight="@dimen/dp_10"
+            android:orientation="vertical">
+
+            <im.rightkinghts.ui.components.ColorTextView
+                android:id="@+id/tvAutoDownloadVideoGroupTitleDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                android:paddingTop="24dp"
+                android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                android:paddingBottom="8dp"
+                android:text="@string/auto_download_setting_gif"
+                android:textColor="#ff8b8d99"
+                android:textSize="12sp"
+                app:stringkey="auto_download_setting_gif"
+                app:textviewType="title" />
+
+            <im.rightkinghts.ui.components.ColorRelativeLayout
+                android:id="@+id/rl_contact"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/activity_setting_notice_row_height">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:text="@string/AutoDownloadContacts"
+                    android:textColor="#ff222222"
+                    android:textSize="14sp"
+                    app:stringkey="AutoDownloadContacts"
+                    app:textviewType="label" />
+
+                <im.rightkinghts.ui.hcells.MryDividerCell
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                <!--                <im.rightkinghts.ui.hcells.MryDividerCell-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                <!--                    android:layout_alignParentTop="true" />-->
+
+                <im.rightkinghts.ui.hviews.MrySwitch
+                    android:id="@+id/switch_contact"
+                    android:layout_width="@dimen/switch_width"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="17dp"
+                    android:checked="false"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:longClickable="false"
+                    android:switchMinWidth="20dp" />
+
+            </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+            <im.rightkinghts.ui.components.ColorRelativeLayout
+                android:id="@+id/rl_private_chat"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/activity_setting_notice_row_height">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:text="@string/auto_download_setting_private_chat"
+                    android:textColor="#ff222222"
+                    android:textSize="14sp"
+                    app:stringkey="auto_download_setting_private_chat"
+                    app:textviewType="label" />
+
+                <im.rightkinghts.ui.hcells.MryDividerCell
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                <im.rightkinghts.ui.hviews.MrySwitch
+                    android:id="@+id/switch_private_chat"
+                    android:layout_width="@dimen/switch_width"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="17dp"
+                    android:checked="false"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:longClickable="false"
+                    android:switchMinWidth="20dp" />
+
+            </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+            <im.rightkinghts.ui.components.ColorRelativeLayout
+                android:id="@+id/rl_group_chat"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/activity_setting_notice_row_height">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:text="@string/AutodownloadGroupChats"
+                    android:textColor="#ff222222"
+                    android:textSize="14sp"
+                    app:stringkey="AutodownloadGroupChats"
+                    app:textviewType="label" />
+
+                <im.rightkinghts.ui.hcells.MryDividerCell
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                <im.rightkinghts.ui.hviews.MrySwitch
+                    android:id="@+id/switch_group_chat"
+                    android:layout_width="@dimen/switch_width"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="17dp"
+                    android:checked="false"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:longClickable="false"
+                    android:switchMinWidth="20dp" />
+
+            </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+            <im.rightkinghts.ui.components.ColorRelativeLayout
+                android:id="@+id/rl_channel"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/activity_setting_notice_row_height">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:text="@string/AutodownloadChannels"
+                    android:textColor="#ff222222"
+                    android:textSize="14sp"
+                    app:stringkey="AutodownloadChannels"
+                    app:textviewType="label" />
+
+                <!--                <im.rightkinghts.ui.hcells.MryDividerCell-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                <!--                    android:layout_alignParentBottom="true" />-->
+
+                <im.rightkinghts.ui.hviews.MrySwitch
+                    android:id="@+id/switch_channel"
+                    android:layout_width="@dimen/switch_width"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="17dp"
+                    android:checked="false"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:longClickable="false"
+                    android:switchMinWidth="20dp" />
+
+            </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+            <im.rightkinghts.ui.components.ColorTextView
+                android:id="@+id/tvVideoSizeLimitGroupTitleDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                android:paddingTop="24dp"
+                android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                android:paddingBottom="8dp"
+                android:text="@string/AutoDownloadMaxVideoSize"
+                android:textColor="#ff8b8d99"
+                android:textSize="12sp"
+                app:stringkey="AutoDownloadMaxVideoSize"
+                app:textviewType="title" />
+
+            <FrameLayout
+                android:id="@+id/fl_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <im.rightkinghts.ui.components.ColorRelativeLayout
+                android:id="@+id/rl_preload"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/activity_setting_notice_row_height">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/tv_preload"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:text="@string/AutoDownloadPreloadVideo"
+                    android:textColor="#ff222222"
+                    android:textSize="14sp"
+                    app:stringkey="AutoDownloadPreloadVideo"
+                    app:textviewType="label" />
+
+                <!--                <im.rightkinghts.ui.hcells.MryDividerCell-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                <!--                    android:layout_alignParentBottom="true" />-->
+
+                <!--                <im.rightkinghts.ui.hcells.MryDividerCell-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                <!--                    android:layout_alignParentTop="true" />-->
+
+                <im.rightkinghts.ui.hviews.MrySwitch
+                    android:id="@+id/switch_preload"
+                    android:layout_width="@dimen/switch_width"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="17dp"
+                    android:checked="false"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:longClickable="false"
+                    android:switchMinWidth="20dp" />
+
+            </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+            <im.rightkinghts.ui.components.ColorTextView
+                android:id="@+id/tv_tip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                android:paddingTop="12dp"
+                android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                android:paddingBottom="12dp"
+                android:text="          "
+                android:textColor="#ff8b8d99"
+                android:textSize="12sp"
+                app:textviewType="title" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</im.rightkinghts.ui.hviews.sliding.SlidingLayout>

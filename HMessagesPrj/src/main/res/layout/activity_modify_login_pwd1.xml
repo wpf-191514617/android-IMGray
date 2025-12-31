@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingLeft="29dp"
+    android:paddingRight="29dp">
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:textColor="@color/black"
+        android:textSize="27sp"
+        android:visibility="gone"
+        app:mryTextStyle="bold"
+        app:textKey="ForgetPassword"
+        tools:text="@string/ForgetPassword" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvTips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="67dp"
+        android:textSize="13sp"
+        app:mryTextStyle="mono"
+        app:render="true"
+        app:textKey="ModifyLoginPwdTips"
+        tools:text="@string/ModifyLoginPwdTips" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvPhoneNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="27dp"
+        android:textSize="17sp"
+        app:mryTextStyle="bold"
+        app:render="true"
+        tools:text="86 3879****6987" />
+
+    <im.rightkinghts.ui.hviews.MryRoundButton
+        android:id="@+id/btn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="78dp"
+        android:enabled="false"
+        android:textSize="15sp"
+        app:mryIsRadiusAdjustBounds="true"
+        app:mryTextStyle="mono"
+        app:render="true"
+        app:textKey="SendVerifyCode"
+        tools:text="@string/SendVerifyCode" />
+
+</LinearLayout>

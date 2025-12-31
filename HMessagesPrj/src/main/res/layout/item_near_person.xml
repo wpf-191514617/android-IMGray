@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.components.ColorRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/new_call_listitem_height"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <im.rightkinghts.ui.components.BackupImageView
+        android:id="@+id/iv_head_img"
+        android:layout_width="@dimen/new_call_listitem_img_width"
+        android:layout_height="@dimen/new_call_listitem_img_width"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/new_call_listitem_left_margin" />
+
+    <im.rightkinghts.ui.hcells.MryDividerCell
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/new_call_listitem_div_left_margin" />
+
+    <LinearLayout
+        android:id="@+id/ll_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/new_call_listitem_div_left_margin"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" >
+            <im.rightkinghts.ui.components.ColorTextView
+                android:id="@+id/tv_nick_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/dp_10"
+                android:text="            "
+                android:textColor="#222222"
+                app:textviewType="label"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:textSize="17sp" />
+            <ImageView
+                android:id="@+id/iv_sex"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:visibility="invisible"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="5dp"
+                android:src="@mipmap/ic_male" />
+        </LinearLayout>
+
+        <im.rightkinghts.ui.components.ColorTextView
+            android:id="@+id/tv_distance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:drawablePadding="11dp"
+            android:text="             "
+            app:textviewType="value"
+            android:textColor="#ff8b8d99"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+
+    <im.rightkinghts.ui.components.ColorTextView
+        android:id="@+id/tv_no_data"
+        android:layout_width="wrap_content"
+        android:text="@string/NearbyCreateGroup"
+        android:textColor="#0095f4"
+        android:visibility="gone"
+        android:textSize="18sp"
+        app:textviewType="label"
+        android:layout_marginLeft="16dp"
+        android:layout_centerVertical="true"
+        android:layout_height="wrap_content" />
+    <im.rightkinghts.ui.components.ColorTextView
+        android:id="@+id/tv_sign"
+        android:layout_width="96dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="15dp"
+        android:maxLines="2"
+        android:visibility="invisible"
+        android:background="@drawable/item_near_person_text_bg"
+        android:padding="5dp"
+        app:textviewType="title"
+        android:text="             "
+        android:textColor="#ff8b8d99"
+        android:textSize="12sp"
+        />
+
+</im.rightkinghts.ui.components.ColorRelativeLayout>

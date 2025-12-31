@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.MryTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tv_topic"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_26"
+    android:background="@drawable/shape_bg_item_fc_child_view_topic"
+    android:gravity="center"
+    android:text="# 意大利甲级联赛"
+    android:textColor="@color/color_333333"
+    android:textSize="@dimen/sp_13" />

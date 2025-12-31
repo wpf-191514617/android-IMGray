@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    // 新增标准基础颜色
+    <color name="color_brandDefault">#ff002DE3</color>
+    <color name="color_brandDark">#ff001A83</color>
+    <color name="color_brandDarkMode">#ff375FFF</color>
+    <color name="color_brandLight">#ff879FFF</color>
+    <color name="color_brandBG">#ffD2D5F9 </color>
+    <color name="color_neutralActive">#ff0F1828</color>
+    <color name="color_neutralDark">#ff152033</color>
+    <color name="color_neutralBody">#ff1B2B48 </color>
+    <color name="color_neutralWeak">#ffA4A4A4</color>
+    <color name="color_neutralDisabled">#ffADB5BD</color>
+    <color name="color_neutralLine">#ffEDEDED</color>
+    <color name="color_neutralSecondaryBG">#ffF7F7FC</color>
+    <color name="color_neutralWhite">#ffffffff</color>
+    <color name="color_accentError">#ffE94242</color>
+    <color name="color_accentWarning">#ffFDCF41</color>
+    <color name="color_accentSuccess">#ff2CC069</color>
+    <color name="color_accentSafe">#ff7BCBCF</color>
+    <color name="color_gradient1Location1">#ffD2D5F9</color>
+    <color name="color_gradient1Location2">#ff2C37E1</color>
+    <color name="color_gradient2Location1">#ffEC9EFF</color>
+    <color name="color_gradient2Location2">#ff5F2EEA</color>
+    <color name="color_pageBackgroundColor">#ffF7F7F7</color>
+    <color name="color_WalletPageBlueTextColor">#ff0080ff</color>
+    <color name="color_blackAlpha30">#b3000000</color>
+    <color name="color_blackAlpha70">#4d000000</color>
+    <color name="color_blackAlpha80">#33000000</color>
+    <color name="color_shadowColor">#f5000000</color>
+
+
+    <color name="text_primary_color">@color/color_neutralActive</color>
+    <color name="text_secondary_color">#ff62666a</color>
+    <color name="text_descriptive_color">#ff95999d</color>
+    <color name="text_red_color">#ffff4427</color>
+    <color name="text_green_color">#ff2ca245</color>
+    <color name="text_white_color">#ffffffff</color>
+    <color name="text_blue_color">#ff0080ff</color>
+    <color name="text_draft_color">#ffff4427</color>
+
+    <color name="window_background_white">#ffffffff</color>
+    <color name="window_background_gray">#fffafafa</color>
+
+    <color name="cell_stroke_color">#ffBABABA</color>
+    <color name="cell_stroke_blue_color">#ff0080ff</color>
+
+    <color name="progress_bar">#ff0080FF</color>
+    <color name="icon_white_color">#ffffffff</color>
+    <color name="icon_secondary_color">#ff62666a</color>
+    <color name="dialog_password_bg">#ffeaebeb</color>
+    <color name="bg_btn_light_blue_color">#ffebf5ff</color>
+    <color name="btn_primary_color">#ff00a8ff</color>
+    <color name="click_selector">#808080</color>
+    <color name="text_amount_add_color">#ffFF9521</color>
+    <color name="tab_indicator">#ff0080ff</color>
+    <color name="tab_active_text">#ff0080ff</color>
+    <color name="tab_normal_text">#ff62666a</color>
+    <color name="tab_selector">#B3D5F8</color>
+
+    <color name="divider">#dcdcdc</color>
+    <color name="action_divider"></color>
+
+    <color name="action_title_balack_color">#000000</color>
+    <color name="action_bar_cancel_color">#5A98F9</color>
+
+    <color name="color_window_background">#FAFAFA</color>
+
+    <!--bottom bar-->
+    <color name="bbl_999999">#999999</color>
+    <color name="bbl_ff0000">#ff0000</color>
+    <color name="bbl_FFF74C31">#FFF74C31</color>
+    <color name="qr_scan_laser">#CDCDCD</color>
+    <color name="test">#1E69BD</color>
+
+    <color name="white">@color/color_neutralWhite</color>
+    <color name="color_e7e7e7">#E7E7E7</color>
+    <color name="selector_grey">#DDDDDD</color>
+
+    <color name="color_btm_text_normal">@color/color_neutralDisabled</color>
+    <color name="color_btm_text_selected">@color/color_brandDefault</color>
+    <color name="color_btm_background">@color/color_neutralWhite</color>
+    <color name="color_big_text_bg">#BE87B3E4</color>
+
+    <color name="new_call_tab_text_color_unseled">#007AFE</color>
+
+    <!-- side bar -->
+    <color name="side_bar_text_color">#00ff00</color>
+    <color name="side_bar_text_selected_color">#007AFE</color>
+
+
+    <color name="loading_bg">#a0000000</color>
+    <color name="viewfinder_mask">#60000000</color>
+    <color name="viewfinder_frame">#7F1FB3E2</color>
+    <color name="viewfinder_corner">#FF1FB3E2</color>
+    <color name="viewfinder_laser">#FF1FB3E2</color>
+    <color name="viewfinder_result_point_color">#C0FFBD21</color>
+    <color name="viewfinder_text_color">#FFC0C0C0</color>
+    <color name="color_text_gray_666666">#666666</color>
+    <color name="color_text_black_111111">#111111</color>
+    <color name="color_text_999999">#999999</color>
+    <color name="color_text_8B8D99">#8B8D99</color>
+    <color name="color_window_qr_background">#ECEDEE</color>
+    <color name="color_text_black_000000">#000000</color>
+    <color name="color_text_gray_888888">#888888</color>
+    <color name="color_background_gray_d9d9d9">#d9d9d9</color>
+    <color name="color_item_menu_red_fd7373">#FD7373</color>
+    <color name="color_item_menu_red_f74c31">#F74C31</color>
+    <color name="color_text_black_222222">#222222</color>
+    <color name="color_text_profile_account">#969698</color>
+    <color name="color_text_gray_a7a7a7">#a7a7a7</color>
+    <color name="color_btn_bg_e3f5ff">#E3F5FF</color>
+    <color name="color_wallet_blue_2EBAFF">#2EBAFF</color>
+    <color name="color_wallet_text_gray_B1B1B1">#B1B1B1</color>
+    <color name="color_wallet_text_gray_808080">#FF808080</color>
+    <color name="color_wallet_text_black_3C3C3C">#3C3C3C</color>
+    <color name="color_wallet_default_bg_FAFAFA">#FAFAFA</color>
+    <color name="color_default_split_line_C9C9C9">#C9C9C9</color>
+    <color name="color_action_bar_text_menu">#FF017DE5</color>
+    <color name="color_text_black_FF444444">#FF444444</color>
+    <color name="color_wallet_text_blue_FF2189F5">#FF2189F5</color>
+    <color name="wallet_holo_blue_light">#ff33b5e5</color>
+    <color name="color_wallet_trans_state_0">#FFF85654</color>
+    <color name="color_wallet_trans_state_2">#FF41B034</color>
+    <color name="color_wallet_trans_state_3">#FFA2A2A2</color>
+    <color name="color_wallet_trans_state_4">#FF2EBAFF</color>
+    <color name="color_wallet_trans_state_5">#FFF85654</color>
+    <color name="color_unread_stroke">#FFFCFCFD</color>
+
+    <color name="color_red_packet_default">#FE5548</color>
+    <color name="color_text_black_fe5548">#FE5548</color>
+
+    <!--    朋友圈-->
+    <color name="transparent">#00000000</color>
+    <color name="vp_bottom_controller_text_color">@android:color/white</color>
+    <color name="vp_seek_thumb_normal_color">@android:color/white</color>
+    <color name="vp_seek_thumb_press_color">#fff0f0f0</color>
+    <color name="vp_seek_background_color">#a5ffffff</color>
+    <color name="vp_seek_buffering_color">#ffffffff</color>
+    <color name="vp_seek_progress_color">#ffe72c00</color>
+    <color name="vp_error_text_color">@android:color/white</color>
+    <color name="vp_video_title_color">@android:color/white</color>
+    <color name="vp_fullscreen_seek_total_text_color">@android:color/white</color>
+    <color name="vp_fullscreen_seek_current_text_color">#ffe72c00</color>
+    <color name="vp_fullscreen_att_progress_color">#B2000000</color>
+    <color name="vp_fullscreen_att_seekbar_color">#ff666666</color>
+    <color name="vp_fullscreen_att_seekbar_progress_color">#ffe72c00</color>
+
+    <color name="key_dialogLinkSelection">#ff268cff</color>
+    <color name="key_dialogLinkSelection1">#fff57e7e</color>
+    <color name="key_dialogLinkSelection2">#ff37a9f0</color>
+    <color name="key_dialogLinkSelection3">#ffbfdff6</color>
+    <color name="color_fc_gray_EBEBEB">#EBEBEB</color>
+    <color name="color_fc_blue_268CFF">#268CFF</color>
+    <color name="color_EBEBEB">#EBEBEB</color>
+    <color name="color_F8FAFB">#F8FAFB</color>
+    <color name="color_5080B5">#5080B5</color>
+    <color name="color_333333">#333333</color>
+    <color name="color_666666">#666666</color>
+    <color name="color_fc_gray_FAFAFA">#FAFAFA</color>
+    <color name="black">#000000</color>
+    <color name="color_3BBCFF">#3BBCFF</color>
+
+
+    <color name="color_999999">#999999</color>
+    <color name="color_F6F7F9">#F6F7F9</color>
+    <color name="color_FFFFFF">#FFFFFF</color>
+    <color name="color_FFFFE5C1">#FFFFE5C1</color>
+    <color name="color_68697B">#68697B</color>
+    <color name="color_FFB034">#FFB034</color>
+    <color name="color_009165">#009165</color>
+    <color name="color_A5A5A5">#A5A5A5</color>
+    <color name="color_C7C7C7">#C7C7C7</color>
+    <color name="color_FFE8E8E8">#FFE8E8E8</color>
+    <color name="color_FF2ECEFD">#FF2ECEFD</color>
+    <color name="color_FFE6E6E6">#FFE6E6E6</color>
+    <color name="color_FFCBCBCB">#FFCBCBCB</color>
+    <color name="color_FF5E7990">#FF5E7990</color>
+    <color name="color_FF838383">#FF838383</color>
+    <color name="color_FFFD6FCB">#FFFD6FCB</color>
+    <color name="color_FFFD8A94">#FFFD8A94</color>
+    <color name="color_FF2ED2FE">#FF2ED2FE</color>
+    <color name="color_FF50F7FD">#FF50F7FD</color>
+    <color name="color_778591">#778591</color>
+    <color name="color_111111">#111111</color>
+    <color name="color_F0FCFF">#F0FCFF</color>
+    <color name="color_2ECEFD">#2ECEFD</color>
+    <color name="color_87DFFA">#87DFFA</color>
+    <color name="color_FFF6F7F9">#FFF6F7F9</color>
+    <color name="color_FFADADAD">#FFADADAD</color>
+    <color name="color_E95654">#E95654</color>
+    <color name="color_D5D5D5">#D5D5D5</color>
+    <color name="color_FFBEBEBE">#FFBEBEBE</color>
+    <color name="color_FFBCBCBC">#FFBCBCBC</color>
+    <color name="color_FFC6C6C6">#FFC6C6C6</color>
+    <color name="color_FFDFE4ED">#FFDFE4ED</color>
+    <color name="color_FFF5F5F5">#FFF5F5F5</color>
+    <color name="color_FF7A8391">#FF7A8391</color>
+    <color name="color_FF313131">#FF313131</color>
+    <color name="color_80FFFFFF">#80FFFFFF</color>
+    <color name="color_FF09A4C9">#FF09A4C9</color>
+    <color name="color_FFDBC9B8">#FFDBC9B8</color>
+    <color name="color_FFD8D8D8">#FFD8D8D8</color>
+
+    <color name="color_live_system_message">#FAA216</color>
+    <color name="color_live_system_message_2">#2AEDDC</color>
+</resources>

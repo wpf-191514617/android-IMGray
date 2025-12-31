@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "194512522065",
+    "firebase_url": "https://rightkinghts-48b0d.firebaseio.com",
+    "project_id": "彩汇集-48b0d",
+    "storage_bucket": "彩汇集-48b0d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194512522065:android:a3b6ee229cc1efe012e170",
+        "android_client_info": {
+          "package_name": "dsaindas.rightkinghts.sdancsuhsfj"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "194512522065-8e2ht9onnfkrdtmeq62ka4gaouhe9ajj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6uk1nvjb5BYzqEzgaWy_iTryf5373Nyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "194512522065-8e2ht9onnfkrdtmeq62ka4gaouhe9ajj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194512522065:android:a3b6ee229cc1efe012e170",
+        "android_client_info": {
+          "package_name": "dsaindas.rightkinghts.sdancsuhsfj.beta"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "194512522065-8e2ht9onnfkrdtmeq62ka4gaouhe9ajj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6uk1nvjb5BYzqEzgaWy_iTryf5373Nyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "194512522065-8e2ht9onnfkrdtmeq62ka4gaouhe9ajj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

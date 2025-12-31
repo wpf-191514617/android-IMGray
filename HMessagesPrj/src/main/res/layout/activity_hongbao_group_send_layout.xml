@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ascv="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFAFAFA"
+    android:fillViewport="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <im.rightkinghts.ui.hviews.SegmenteView
+            android:id="@+id/segRptType"
+            android:layout_width="256dp"
+            android:layout_height="42dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="@dimen/dp_20"
+            ascv:ascv_defaultSelection="0"
+            ascv:ascv_items="@array/item_option"
+            ascv:ascv_selectedColor="@color/color_text_black_fe5548"
+            ascv:ascv_selectedTextColor="@color/white"
+            ascv:ascv_stretch="true"
+            ascv:ascv_unselectedTextColor="@color/color_text_black_222222" />
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_30">
+
+            <TextView
+                android:id="@+id/tvRptTypeDesc"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingLeft="16dp"
+                android:paddingTop="4dp"
+                android:paddingRight="16dp"
+                android:text="每人抽到的金额随机"
+                android:textColor="#FF999999" />
+
+            <TextView
+                android:id="@+id/tvRpkPromt"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_36"
+                android:layout_gravity="bottom"
+                android:background="#FFE7E6"
+                android:gravity="center"
+                android:paddingLeft="@dimen/dp_16"
+                android:paddingRight="@dimen/dp_16"
+                android:textColor="#FE5548"
+                tools:text="单个红包金额不低于0.01CG" />
+
+        </FrameLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp">
+
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/ivCoinLogo"
+                    android:layout_width="@dimen/dp_40"
+                    android:layout_height="@dimen/dp_40"
+                    android:scaleType="centerInside"
+                    android:layout_gravity="center_vertical"
+                    android:gravity="center_vertical"
+                    android:src="@mipmap/ic_red_pack" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvRptTypeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/color_text_black_222222"
+                    android:textSize="16sp"
+                    ascv:render="true"
+                    ascv:textKey="redpacket_total_amount"
+                    tools:text="@string/redpacket_total_amount" />
+
+
+            </FrameLayout>
+
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="13dp"
+                android:layout_weight="1">
+
+                <im.rightkinghts.ui.hviews.MryEditText
+                    android:id="@+id/etRptAmountEditView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:gravity="right|center_vertical"
+                    android:inputType="numberDecimal"
+                    android:textSize="16sp"
+                    ascv:render="true" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvRptAmountHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:gravity="right|center_vertical"
+                    android:textColor="#FFCCCCCC"
+                    android:textSize="16sp"
+                    ascv:render="true"
+                    ascv:textKey="redpacket_amount"
+                    tools:text="@string/redpacket_amount" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvHongbaoUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:textColor="@color/color_text_black_222222"
+                android:textSize="16sp"
+                tools:text="CG" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/divider"
+            android:paddingLeft="16dp" />
+
+        <LinearLayout
+            android:id="@+id/llTargetLayout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp">
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRptTargetText"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:textColor="@color/color_text_black_222222"
+                android:textSize="16sp"
+                ascv:render="true"
+                ascv:textKey="redpacket_recipients"
+                tools:text="@string/redpacket_recipients" />
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="30dp"
+                android:layout_weight="1">
+
+                <im.rightkinghts.ui.hviews.MryEditText
+                    android:id="@+id/etRptTargetEditView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:gravity="right|center_vertical"
+                    android:inputType="numberDecimal"
+                    android:textSize="16sp" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvRptTargetHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="right|center_vertical"
+                    android:textColor="#FFCCCCCC"
+                    android:textSize="16sp"
+                    ascv:render="true"
+                    ascv:textKey="redpacket_choose_person"
+                    tools:text="@string/redpacket_choose_person" />
+
+            </FrameLayout>
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRptTargetUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:paddingLeft="13dp"
+                android:textColor="@color/color_text_black_222222"
+                android:textSize="16sp"
+                ascv:render="true"
+                ascv:textKey="redpacket_each"
+                tools:text="@string/redpacket_each" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llPersonLayout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp">
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:textColor="@color/color_text_black_222222"
+                android:textSize="16sp"
+                ascv:render="true"
+                ascv:textKey="redpacket_recipients"
+                tools:text="@string/redpacket_recipients" />
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="30dp"
+                android:layout_weight="1">
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvRptPersonName"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="right|center_vertical"
+                    android:textColor="#FFCCCCCC"
+                    android:textSize="16sp"
+                    ascv:render="true"
+                    ascv:textKey="redpacket_choose_person"
+                    tools:text="@string/redpacket_choose_person" />
+
+                <LinearLayout
+                    android:id="@+id/ll_selected_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right|center_vertical"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <im.rightkinghts.ui.components.BackupImageView
+                        android:id="@+id/iv_user_selected"
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:layout_marginRight="8dp"
+                        android:src="@mipmap/ic_logo" />
+
+                    <TextView
+                        android:id="@+id/tv_user_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginRight="10dp"
+                        android:text="xxxx" />
+
+                </LinearLayout>
+            </FrameLayout>
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="13dp"
+                android:layout_marginRight="4dp"
+                android:src="@mipmap/ic_arrow_black" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/white"
+            android:orientation="horizontal"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp">
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:textColor="@color/color_text_black_222222"
+                android:textSize="16sp"
+                ascv:render="true"
+                ascv:textKey="redpacket_greetings"
+                tools:text="@string/redpacket_greetings" />
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="30dp"
+                android:layout_weight="1">
+
+                <EditText
+                    android:id="@+id/etRptGreetEditView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:gravity="right|center_vertical"
+                    android:maxLength="16"
+                    android:textSize="16sp" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvRptGreetHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:gravity="right|center_vertical"
+                    android:textColor="#FFCCCCCC"
+                    android:textSize="16sp"
+                    ascv:textKey="redpacket_greetings_tip"
+                    tools:text="@string/redpacket_greetings_tip" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/white"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingLeft="16dp"
+                android:paddingTop="13dp"
+                android:paddingBottom="8dp"
+                android:text="祝福语："
+                android:textColor="@color/color_text_black_222222"
+                android:textSize="16sp" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="5dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:gravity="top"
+                android:hint="例：恭喜发财，万事如意"
+                android:maxLength="16"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:textColorHint="#FFCCCCCC"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:gravity="center_horizontal"
+            android:orientation="horizontal"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp">
+
+            <TextView
+                android:id="@+id/tvRptMountText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:text="0.00"
+                android:textColor="@color/color_text_black_222222"
+                android:textSize="60sp"
+                ascv:layout_constraintEnd_toStartOf="@id/tvMoneyUnit"
+                ascv:layout_constraintHorizontal_chainStyle="packed"
+                ascv:layout_constraintStart_toStartOf="parent"
+                ascv:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvMoneyUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:gravity="bottom"
+                android:includeFontPadding="false"
+                android:paddingLeft="10dp"
+                android:textColor="#FF999999"
+                android:textSize="@dimen/sp_16"
+                ascv:layout_constraintBaseline_toBaselineOf="@id/tvRptMountText"
+                ascv:layout_constraintEnd_toStartOf="@id/ivHotCoinLogo"
+                ascv:layout_constraintStart_toEndOf="@id/tvRptMountText"
+                tools:text="CG" />
+
+            <ImageView
+                android:id="@+id/ivHotCoinLogo"
+                android:layout_width="@dimen/dp_15"
+                android:layout_height="@dimen/dp_15"
+                android:layout_gravity="bottom"
+                android:layout_marginBottom="@dimen/dp_3"
+                android:src="@mipmap/ic_logo"
+                ascv:layout_constraintBottom_toBottomOf="@id/tvMoneyUnit"
+                ascv:layout_constraintEnd_toEndOf="parent"
+                ascv:layout_constraintStart_toEndOf="@id/tvMoneyUnit" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <Button
+            android:id="@+id/btnRptSend"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="25dp"
+            android:background="@drawable/selector_btn_send_game"
+            android:text="塞钱进红包"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@+id/tvTimeoutDesc"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="20dp"
+            android:gravity="bottom|center_horizontal"
+            android:textColor="#999999"
+            android:textSize="12sp"
+            tools:text="24小时内未被领取，红包将退回" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

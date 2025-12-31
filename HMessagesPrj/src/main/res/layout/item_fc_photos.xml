@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rl_containerView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:paddingStart="@dimen/dp_20"
+    android:paddingTop="@dimen/dp_12"
+    android:paddingEnd="@dimen/dp_20"
+    android:paddingBottom="@dimen/dp_20">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_photos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view_fc_header"
+        android:layout_marginTop="@dimen/dp_12"/>
+
+    <include
+        layout="@layout/item_fc_comm_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/rv_photos" />
+
+    <include
+        android:id="@+id/view_fc_header"
+        layout="@layout/item_fc_comm_header" />
+
+</RelativeLayout>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.MryLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="12dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginRight="12dp"
+    android:layout_marginBottom="10dp"
+    android:gravity="center_vertical"
+    android:minHeight="100dp"
+    android:orientation="horizontal"
+    android:paddingLeft="15dp"
+    android:paddingRight="15dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:textSize="17sp"
+            app:render="true"
+            tools:text="हृदयप्रियVIP（已过期）" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                app:render="true"
+                app:textKey="CdnVipValidity"
+                tools:text="@string/CdnVipValidity" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvExprieTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                app:render="true"
+                tools:text="有效期：2019.5.1-2019.10.1" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvMoney"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="32sp"
+            android:visibility="gone"
+            app:render="true"
+            tools:text="¥60" />
+
+        <im.rightkinghts.ui.hviews.MryRoundButton
+            android:id="@+id/btn"
+            android:layout_width="wrap_content"
+            android:layout_height="43dp"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:visibility="gone"
+            app:mryBorderColor="@color/transparent"
+            app:mryBorderWidth="0dp"
+            app:mryIsRadiusAdjustBounds="false"
+            app:mryRadius="5dp"
+            app:textKey="TurnOffAutomaticRenewal"
+            tools:text="@string/TurnOffAutomaticRenewal" />
+
+    </FrameLayout>
+
+</im.rightkinghts.ui.hviews.MryLinearLayout>

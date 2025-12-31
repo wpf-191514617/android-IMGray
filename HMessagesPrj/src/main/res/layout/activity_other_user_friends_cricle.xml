@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout
+        android:id="@+id/smartRefreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:srlEnablePreviewInEditMode="false">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed">
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rec"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:tag="@string/key_windowBackgroundGray"
+                android:background="#F2F2F2" />
+
+            <LinearLayout
+                android:id="@+id/lin_empty"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#F2F2F2"
+                android:visibility="gone"
+                android:orientation="vertical"
+                android:tag="@string/key_windowBackgroundGray">
+
+                <RelativeLayout
+                    android:id="@+id/rl_allinfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="226dp">
+
+                    <ImageView
+                        android:id="@+id/img_parallax"
+                        android:layout_width="match_parent"
+                        android:layout_height="226dp"
+                        android:layout_marginBottom="10dp"
+                        android:adjustViewBounds="true"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/friends_cricle_bg"
+                        app:layout_collapseMode="parallax" />
+
+                    <TextView
+                        android:id="@+id/user_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentBottom="true"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="50dp"
+                        android:text=" "
+                        android:textColor="#ffffffff"
+                        android:textSize="17sp" />
+
+                    <im.rightkinghts.ui.components.BackupImageView
+                        android:id="@+id/iv_head"
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:layout_above="@+id/user_name"
+                        android:background="@drawable/shape_item_bg_fc_my_header"
+                        android:padding="2dp"
+                        android:layout_centerHorizontal="true" />
+
+
+                    <im.rightkinghts.ui.hui.friendscircle.view.CommFCArcView
+                        android:layout_width="match_parent"
+                        android:layout_height="25dp"
+                        android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:paddingBottom="20dp"
+                    android:tag="@string/key_windowBackgroundWhite">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center">
+
+                        <im.rightkinghts.ui.components.ColorTextView
+                            android:id="@+id/txt_empty_attention"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:background="@drawable/bg_half_blue_line"
+                            android:paddingLeft="12dp"
+                            android:paddingTop="5dp"
+                            android:paddingRight="12dp"
+                            android:paddingBottom="5dp"
+                            android:text="@string/frienscircle_home_add_attention"
+                            android:textColor="#ff268cff"
+                            android:textSize="13sp"
+                            app:stringkey="frienscircle_home_add_attention"
+                            android:visibility="gone" />
+
+                        <im.rightkinghts.ui.components.ColorTextView
+                            android:id="@+id/txt_empty_attentioned"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:background="@drawable/bg_half_grey_line"
+                            android:drawableLeft="@drawable/fc_icon_attentioned"
+                            android:paddingLeft="12dp"
+                            android:paddingTop="5dp"
+                            android:paddingRight="12dp"
+                            android:paddingBottom="5dp"
+                            android:text="@string/friendscircle_home_attentioned"
+                            app:stringkey="friendscircle_home_attentioned"
+                            android:textColor="#ffb7b7b7"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="0.5dp"
+                        android:layout_height="18dp"
+                        android:layout_gravity="center_vertical"
+                        android:background="#DEDEDE" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center">
+
+                        <im.rightkinghts.ui.components.ColorTextView
+                            android:id="@+id/txt_empty_chat"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:background="@drawable/bg_half_blue_line"
+                            android:drawableLeft="@drawable/fc_icon_chat"
+                            android:paddingLeft="12dp"
+                            android:paddingTop="5dp"
+                            android:paddingRight="12dp"
+                            android:paddingBottom="5dp"
+                            android:text="@string/Chats"
+                            app:stringkey="Chats"
+                            android:textColor="#ff268cff"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/ll_empty_tips"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="167dp"
+                        android:layout_height="122dp"
+                        android:background="@drawable/list_empty_view" />
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="43dp"
+                        android:text="@string/friendscircle_no_message"
+                        android:textColor="#ff666666"
+                        app:textviewType="label"
+                        app:stringkey="friendscircle_no_message"
+                        android:textSize="14sp" />
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+        <!--        </androidx.coordinatorlayout.widget.CoordinatorLayout>-->
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <!-- 设置标题-->
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:background="@android:color/transparent"
+            app:layout_collapseMode="pin">
+
+            <ImageView
+                android:id="@+id/iv_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:paddingLeft="0dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:paddingRight="20dp"
+                android:layout_gravity="left"
+                android:src="@drawable/back_white"
+                android:textSize="16sp" />
+
+
+
+            <im.rightkinghts.ui.components.ColorTextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="5dp"
+                android:text="@string/FriendHub"
+                app:stringkey="FriendHub"
+                android:textColor="#00000000"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:id="@+id/iv_menu"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginRight="15dp"
+                android:layout_gravity="right"
+                android:src="@drawable/bar_right_menu"
+                android:textSize="16sp" />
+
+        </androidx.appcompat.widget.Toolbar>
+
+
+    </RelativeLayout>
+</FrameLayout>

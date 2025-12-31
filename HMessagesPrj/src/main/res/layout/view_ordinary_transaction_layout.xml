@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="40dp"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+
+    <RelativeLayout
+        android:id="@+id/rlRow1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="目标地址" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress1"
+            android:layout_width="133dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="15dp"
+            android:layout_toStartOf="@id/ivRowCopy1"
+            android:ellipsize="end"
+            android:gravity="right"
+            android:maxLines="1"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="2ds456sd4g54sd4gs5d45sdG45sd1561sd5g1s5" />
+
+        <im.rightkinghts.ui.hviews.MryImageView
+            android:id="@+id/ivRowCopy1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginRight="21dp"
+            android:src="@mipmap/icon_paybill_copy" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlRow2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="TxID" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress2"
+            android:layout_width="133dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="15dp"
+            android:layout_toStartOf="@id/ivRowCopy2"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="2ds456sd4g54sd4gs5d45sdG45sd1561sd5g1s5" />
+
+        <im.rightkinghts.ui.hviews.MryImageView
+            android:id="@+id/ivRowCopy2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginRight="21dp"
+            android:src="@mipmap/icon_paybill_copy" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlRow3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="订单号" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress3"
+            android:layout_width="133dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="15dp"
+            android:layout_toStartOf="@id/ivRowCopy3"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="2ds456sd4g54sd4gs5d45sdG45sd1561sd5g1s5" />
+
+        <im.rightkinghts.ui.hviews.MryImageView
+            android:id="@+id/ivRowCopy3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginRight="21dp"
+            android:src="@mipmap/icon_paybill_copy" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlRow4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="转出类型" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="提现转出" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlRow5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="货币类型" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="BTC" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlRow6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="手续费" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:gravity="right"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="¥665.365" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlRow7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="转出时间" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="2020-08-08 12:34:44" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlRow8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowName8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp"
+            tools:text="摘要" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvRowAddress8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginLeft="100dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:gravity="right"
+            android:textColor="@color/color_333333"
+            android:textSize="15sp"
+            tools:text="巴拉芭芭拉" />
+    </RelativeLayout>
+
+
+</LinearLayout>

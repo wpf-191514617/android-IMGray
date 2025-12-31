@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="two_password_notice">请输入二次验证密码</string>
+    <string name="text_type_passwod">请输入密码</string>
+    <string name="text_type_password_again">请再次输入密码</string>
+    <string name="text_type_old_password">请输入原密码</string>
+    <string name="text_type_new_password">请输入新密码</string>
+    <string name="text_system_error">系统内部错误</string>
+    <string name="text_update_success">更新成功</string>
+    <string name="text_password_not_empty">密码不得为空</string>
+    <string name="text_password_not_same">两次密码输入不一致</string>
+    <string name="text_user_name_is_empty">用户名不得为空</string>
+    <string name="text_password_error_limit">密码错误超过最大次数</string>
+</resources>

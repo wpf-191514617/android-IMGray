@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="29dp"
+    android:paddingEnd="29dp">
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="103dp"
+        android:textColor="@color/white"
+        android:textSize="27sp"
+        app:mryTextStyle="bold"
+        app:textKey="LoginByPhoneCodeTitle"
+        tools:text="@string/LoginByPhoneCodeTitle" />
+
+    <include layout="@layout/include_login_phone_or_account" />
+
+    <include layout="@layout/include_login_verify_code" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/mryChangeIp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:enabled="false"
+        android:lineSpacingExtra="5dp"
+        android:textColor="#EDEDED"
+        android:textSize="12sp"
+        app:mryAlphaEnable="false"
+        app:mryTextStyle="mono"
+        app:textKey="NewAccountWillBeCreatedAutomatically"
+        tools:text="@string/NewAccountWillBeCreatedAutomatically" />
+
+    <im.rightkinghts.ui.hviews.MryRoundButton
+        android:id="@+id/btn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="15dp"
+        android:enabled="false"
+        android:textSize="15sp"
+        app:mryIsRadiusAdjustBounds="true"
+        app:render="true"
+        app:textKey="Login"
+        tools:text="@string/Login" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:id="@+id/llPrivacyAgreement"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="39dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <im.rightkinghts.ui.hviews.MryCheckBox
+            android:id="@+id/cbPrivacyAgreement"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/check_blue_circle"
+            android:button="@null"
+            android:clickable="false"
+            android:enabled="false"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvPrivacyAgreement"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:lineSpacingExtra="5dp"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:mryAlphaEnable="false"
+            app:mryTextStyle="mono"
+            app:textKey="SignInMeansYouAgree"
+            tools:text="@string/SignInMeansYouAgree" />
+
+    </LinearLayout>
+
+</LinearLayout>

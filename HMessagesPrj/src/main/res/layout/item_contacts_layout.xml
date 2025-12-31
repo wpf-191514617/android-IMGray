@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="68dp"
+    android:orientation="horizontal">
+
+
+    <im.rightkinghts.ui.hcells.ContactUserCell
+        android:id="@+id/contactUserCell"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+
+<!--    <FrameLayout-->
+<!--        android:layout_width="1000dp"-->
+<!--        android:layout_height="match_parent">-->
+
+<!--        &lt;!&ndash; Put your menu items here. The first one will be shown at the horizontal start. &ndash;&gt;-->
+
+<!--        <FrameLayout-->
+<!--            android:id="@+id/btnNoteLayout"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent">-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/btnNote"-->
+<!--                android:layout_width="100dp"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:gravity="center"-->
+<!--                android:text="@string/ContactsNote"-->
+<!--                android:textColor="@color/color_btm_text_selected"-->
+<!--                android:textSize="13sp" />-->
+<!--        </FrameLayout>-->
+
+
+<!--    </FrameLayout>-->
+</LinearLayout>

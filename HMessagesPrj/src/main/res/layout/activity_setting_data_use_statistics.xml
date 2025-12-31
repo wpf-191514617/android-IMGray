@@ -1,0 +1,689 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.components.ColorLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/fl_title_bar_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/rl_title_bar"
+            android:layout_width="match_parent"
+            android:minHeight="48dp"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/rl_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp">
+
+                <ImageView
+                    android:id="@+id/iv_back"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:src="@mipmap/ic_back"
+                    android:tint="@color/color_text_black_000000" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/tabContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/shape_new_call_tap_bg">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/tv_moblie"
+                    android:layout_width="100dp"
+                    android:layout_height="30dp"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:text="@string/data_use_statistics_mobile"
+                    android:textSize="13sp"
+                    app:stringkey="data_use_statistics_mobile" />
+
+                <TextView
+                    android:id="@+id/tv_wifi"
+                    android:layout_width="100dp"
+                    android:layout_height="30dp"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:text="Wi-Fi"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl_more"
+                android:layout_width="30dp"
+                android:layout_height="23dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="15dp"
+                android:visibility="invisible">
+
+                <ImageView
+                    android:id="@+id/iv_edit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:src="@mipmap/ic_near_more" />
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+    </FrameLayout>
+
+    <im.rightkinghts.ui.cells.DividerCell
+        android:layout_width="match_parent"
+        android:layout_height="0.2dp" />
+
+    <im.rightkinghts.ui.hviews.sliding.SlidingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/dp_10"
+                android:paddingRight="@dimen/dp_10">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/tvMessageGroupTitleDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingTop="22dp"
+                    android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingBottom="14dp"
+                    android:text="@string/SearchMessages"
+                    android:textColor="#ff8b8d99"
+                    android:textSize="12sp"
+                    app:stringkey="SearchMessages"
+                    app:textviewType="title" />
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_store_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesSent"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesSent"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentTop="true" />-->
+
+                    <im.rightkinghts.ui.hcells.MryDividerCell
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_msg_sent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_network_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesReceived"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesReceived"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentBottom="true" />-->
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_msg_receive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/tvPictureGroupTitleDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingTop="22dp"
+                    android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingBottom="14dp"
+                    android:text="@string/AttachPhoto"
+                    android:textColor="#ff8b8d99"
+                    android:textSize="12sp"
+                    app:stringkey="AttachPhoto"
+                    app:textviewType="title" />
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_photo_send"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesSent"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesSent"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentTop="true" />-->
+
+                    <im.rightkinghts.ui.hcells.MryDividerCell
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_photo_sent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_photo_recv"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesReceived"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesReceived"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentBottom="true" />-->
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_photo_receive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/tvVideoGroupTitleDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingTop="22dp"
+                    android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingBottom="14dp"
+                    android:text="@string/ChatVideo"
+                    android:textColor="#ff8b8d99"
+                    android:textSize="12sp"
+                    app:stringkey="ChatVideo"
+                    app:textviewType="title" />
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_video_send"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesSent"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesSent"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentTop="true" />-->
+
+                    <im.rightkinghts.ui.hcells.MryDividerCell
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_video_sent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_video_recv"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesReceived"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesReceived"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentBottom="true" />-->
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_video_receive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <TextView
+                    android:id="@+id/tvAudioGroupTitleDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingTop="22dp"
+                    android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingBottom="14dp"
+                    android:text="@string/SharedAudioFiles"
+                    android:textColor="#ff8b8d99"
+                    android:textSize="15sp"
+                    android:visibility="gone" />
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesSent"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentTop="true" />-->
+
+                    <im.rightkinghts.ui.hcells.MryDividerCell
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                    <TextView
+                        android:id="@+id/tv_music_sent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="18sp" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesReceived"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentBottom="true" />-->
+
+                    <TextView
+                        android:id="@+id/tv_music_receive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="18sp" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/tvDocumentsGroupTitleDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingTop="22dp"
+                    android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingBottom="14dp"
+                    android:text="@string/AttachDocument"
+                    android:textColor="#ff8b8d99"
+                    android:textSize="12sp"
+                    app:stringkey="AttachDocument"
+                    app:textviewType="title" />
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_file_send"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesSent"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesSent"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentTop="true" />-->
+
+                    <im.rightkinghts.ui.hcells.MryDividerCell
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_file_sent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_file_recv"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesReceived"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesReceived"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentBottom="true" />-->
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_file_receive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/tvCallGroupTitleDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingTop="22dp"
+                    android:paddingRight="@dimen/activity_setting_notice_row_margin_left"
+                    android:paddingBottom="14dp"
+                    android:text="@string/CallsDataUsage"
+                    android:textColor="#ff8b8d99"
+                    android:textSize="12sp"
+                    app:stringkey="CallsDataUsage"
+                    app:textviewType="title" />
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_call_send"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesSent"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesSent"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentTop="true" />-->
+
+                    <im.rightkinghts.ui.hcells.MryDividerCell
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/activity_setting_notice_row_div_height"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left" />
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_call_sent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_call_recv"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/BytesReceived"
+                        android:textColor="#ff222222"
+                        android:textSize="14sp"
+                        app:stringkey="BytesReceived"
+                        app:textviewType="label" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentBottom="true" />-->
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_call_receive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginRight="20dp"
+                        android:text="   "
+                        android:textColor="#B7B7B7"
+                        android:textSize="13sp"
+                        app:textviewType="value" />
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <View
+                    android:id="@+id/dividerResetDownloadDataSize"
+                    android:layout_width="match_parent"
+                    android:layout_height="22dp" />
+
+                <im.rightkinghts.ui.components.ColorRelativeLayout
+                    android:id="@+id/rl_reset_download_file"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/activity_setting_notice_row_height"
+                    android:background="#ffffff">
+
+                    <im.rightkinghts.ui.components.ColorTextView
+                        android:id="@+id/tv_reset_download_file"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+                        android:text="@string/ResetStatistics"
+                        android:textColor="#268CFF"
+                        android:textSize="14sp"
+                        app:stringkey="ResetStatistics" />
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentTop="true" />-->
+
+                    <!--                    <im.rightkinghts.ui.hcells.MryDividerCell-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="@dimen/activity_setting_notice_row_div_height"-->
+                    <!--                        android:layout_alignParentBottom="true" />-->
+
+                </im.rightkinghts.ui.components.ColorRelativeLayout>
+
+                <View
+                    android:id="@+id/dividerBottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="22dp" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </im.rightkinghts.ui.hviews.sliding.SlidingLayout>
+
+</im.rightkinghts.ui.components.ColorLinearLayout>

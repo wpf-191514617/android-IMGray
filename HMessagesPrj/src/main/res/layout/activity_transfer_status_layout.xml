@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.sliding.SlidingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/selector_grey"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+
+                <ImageView
+                    android:id="@+id/ivTransferStateImg"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="90dp"
+                    android:background="@color/transparent"
+                    android:src="@mipmap/ic_logo" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvTransferStateText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    android:gravity="center"
+                    android:textColor="@color/color_text_black_222222"
+                    android:textSize="16sp"
+                    app:render="true"
+                    tools:text="支付成功，待XIXI确认收款" />
+
+
+                <TextView
+                    android:id="@+id/tvRemarks"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:layout_marginLeft="@dimen/dp_50"
+                    android:layout_marginRight="@dimen/dp_50"
+                    android:layout_marginTop="@dimen/dp_20"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/sp_15"/>
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_horizontal"
+                    android:orientation="horizontal"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp">
+
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvTransferAmount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:includeFontPadding="false"
+                        app:layout_constraintEnd_toStartOf="@id/tvHongbaoType"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:text="0.00"
+                        android:textColor="@color/color_text_black_222222"
+                        android:textSize="40sp"
+                        app:render="true" />
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvHongbaoType"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:includeFontPadding="false"
+                        android:text="CG"
+                        app:layout_constraintBaseline_toBaselineOf="@id/tvTransferAmount"
+                        app:layout_constraintEnd_toStartOf="@id/iv_red_logo"
+                        app:layout_constraintStart_toEndOf="@id/tvTransferAmount"
+                        android:textColor="@color/color_text_black_222222"
+                        android:textSize="20sp"
+                        app:render="true" />
+
+                    <ImageView
+                        android:id="@+id/iv_red_logo"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginLeft="@dimen/dp_1"
+                        android:layout_marginBottom="@dimen/dp_2"
+                        android:scaleType="centerInside"
+                        android:src="@mipmap/ic_red_pack"
+                        app:layout_constraintBottom_toBottomOf="@id/tvHongbaoType"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/tvHongbaoType" />
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@+id/tvWallet"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:textSize="14sp"
+                    android:visibility="gone"
+                    tools:text="查看钱包" />
+
+                <im.rightkinghts.ui.hviews.MryRoundButton
+                    android:id="@+id/btnTransferStateButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginLeft="25dp"
+                    android:layout_marginTop="90dp"
+                    android:layout_marginRight="25dp"
+                    android:textColor="@color/white"
+                    android:visibility="gone"
+                    tools:text="确认转账" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/llTransferAboutLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:orientation="vertical"
+                android:paddingLeft="25dp"
+                android:paddingRight="25dp"
+                android:paddingBottom="35dp">
+
+                <TextView
+                    android:id="@+id/tvRefuseTransfer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:gravity="center"
+                    android:textSize="14sp"
+                    tools:text="24小时内未确认，将退还给对方" />
+
+                <TextView
+                    android:id="@+id/tvTransferTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:textSize="12sp"
+                    tools:text="转账时间：2019-11-27 15:08:42" />
+
+                <TextView
+                    android:id="@+id/tvActionTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:textSize="12sp"
+                    tools:text="接收时间：2019-11-27 15:08:42" />
+
+
+            </LinearLayout>
+
+
+        </FrameLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</im.rightkinghts.ui.hviews.sliding.SlidingLayout>

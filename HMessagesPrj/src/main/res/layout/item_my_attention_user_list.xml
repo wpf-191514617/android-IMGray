@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+
+        >
+
+        <im.rightkinghts.ui.components.BackupImageView
+            android:id="@+id/img_user_head"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/txt_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="13dp"
+            android:layout_toRightOf="@+id/img_user_head"
+            android:textColor="#ff111111"
+            android:textSize="16sp" />
+
+        <im.rightkinghts.ui.components.ColorTextView
+            android:id="@+id/txt_attentioned"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/bg_half_grey_line"
+            android:drawableLeft="@drawable/fc_icon_attentioned"
+            android:paddingLeft="12dp"
+            android:paddingTop="5dp"
+            android:paddingRight="12dp"
+            android:paddingBottom="5dp"
+            android:text="@string/friendscircle_home_attentioned"
+            android:textColor="#ffb7b7b7"
+            app:stringkey="friendscircle_home_attentioned"
+            android:textSize="13sp" />
+
+        <im.rightkinghts.ui.components.ColorTextView
+            android:id="@+id/txt_attention"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/bg_half_blue_line"
+            android:paddingLeft="12dp"
+            android:paddingTop="5dp"
+            android:paddingRight="12dp"
+            android:paddingBottom="5dp"
+            android:text="@string/frienscircle_home_add_attention"
+            android:textColor="#ff268cff"
+            android:textSize="13sp"
+            app:stringkey="frienscircle_home_add_attention"
+            android:visibility="gone" />
+
+    </RelativeLayout>
+
+
+    <im.rightkinghts.ui.hcells.MryDividerCell
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="#EBEBEB" />
+
+
+</LinearLayout>
+

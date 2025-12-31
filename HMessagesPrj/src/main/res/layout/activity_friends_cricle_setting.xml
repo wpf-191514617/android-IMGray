@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <im.rightkinghts.ui.components.ColorTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:text="@string/friendscircle_video_action"
+            android:textColor="#ffb7b7b7"
+            android:textSize="15sp"
+            app:stringkey="friendscircle_video_action"
+            app:textviewType="title" />
+
+        <LinearLayout
+            android:id="@+id/llContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_marginRight="@dimen/dp_10"
+            android:orientation="vertical">
+
+            <im.rightkinghts.ui.components.ColorLinearLayout
+                android:id="@+id/lin_report1"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@color/white"
+                android:orientation="horizontal">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/txt_report1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="18dp"
+                    android:layout_weight="1"
+                    android:text="@string/friendscircle_dont_look_me"
+                    android:textColor="#ff222222"
+                    android:textSize="15sp"
+                    app:stringkey="friendscircle_dont_look_me"
+                    app:textviewType="label" />
+
+                <im.rightkinghts.ui.hviews.MrySwitch
+                    android:id="@+id/switch_look_me"
+                    android:layout_width="@dimen/switch_width"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="17dp"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:longClickable="false"
+                    android:switchMinWidth="20dp" />
+
+            </im.rightkinghts.ui.components.ColorLinearLayout>
+
+            <im.rightkinghts.ui.hcells.MryDividerCell
+                android:layout_width="match_parent"
+                android:layout_height="1px"
+                android:layout_marginLeft="7dp"
+                android:layout_marginRight="7dp"
+                android:background="#EBEBEB" />
+
+
+            <im.rightkinghts.ui.components.ColorLinearLayout
+                android:id="@+id/lin_report2"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@color/white"
+                android:orientation="horizontal">
+
+                <im.rightkinghts.ui.components.ColorTextView
+                    android:id="@+id/txt_report2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="18dp"
+                    android:layout_weight="1"
+                    android:text="@string/friendscircle_dont_look_other"
+                    android:textColor="#ff222222"
+                    android:textSize="15sp"
+                    app:stringkey="friendscircle_dont_look_other"
+                    app:textviewType="label" />
+
+                <im.rightkinghts.ui.hviews.MrySwitch
+                    android:id="@+id/switch_look_other"
+                    android:layout_width="@dimen/switch_width"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="17dp"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:longClickable="false"
+                    android:switchMinWidth="20dp" />
+
+            </im.rightkinghts.ui.components.ColorLinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

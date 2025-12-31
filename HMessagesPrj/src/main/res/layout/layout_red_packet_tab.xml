@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:background="@color/white"
+    android:orientation="horizontal"
+    tools:showIn="@layout/activity_hongbao_records_layout">
+
+    <RelativeLayout
+        android:id="@+id/rl_receive"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_receive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="19dp"
+            android:textColor="@color/color_red_packet_default"
+            android:textSize="16sp"
+            app:render="true"
+            app:textKey="IReceivedTitle"
+            tools:text="@string/IReceivedTitle" />
+
+        <View
+            android:id="@+id/indicator_receive"
+            android:layout_width="wrap_content"
+            android:layout_height="3dp"
+            android:layout_alignLeft="@id/tv_receive"
+            android:layout_alignRight="@id/tv_receive"
+            android:layout_alignParentBottom="true"
+            android:layout_marginTop="6dp"
+            android:background="#D63B52" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rl_send"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_send"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="19dp"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            app:render="true"
+            app:textKey="ISentTitle"
+            tools:text="@string/ISentTitle" />
+
+        <View
+            android:id="@+id/indicator_send"
+            android:layout_width="wrap_content"
+            android:layout_height="3dp"
+            android:layout_alignLeft="@id/tv_send"
+            android:layout_alignRight="@id/tv_send"
+            android:layout_alignParentBottom="true"
+            android:layout_marginTop="6dp"
+            android:background="@color/color_red_packet_default"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.scwang.smartrefresh.layout.SmartRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/window_background_gray"
+    app:srlDragRate="0.75"
+    app:srlEnableLoadMore="true"
+    app:srlEnablePureScrollMode="true">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+
+        <LinearLayout
+            android:id="@+id/walletLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/window_background_gray"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+
+
+            <im.rightkinghts.ui.hviews.MryLinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_16"
+                android:layout_marginTop="@dimen/dp_16"
+                android:layout_marginEnd="@dimen/dp_16"
+                android:background="@color/window_background_white"
+                android:orientation="vertical"
+                app:mryBorderColor="@color/cell_stroke_color"
+                app:mryBorderWidth="0.5dp"
+                app:mryRadius="16dp">
+
+                <im.rightkinghts.ui.components.TextCell
+                    android:id="@+id/passwordCell"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_60" />
+
+            </im.rightkinghts.ui.hviews.MryLinearLayout>
+
+        </LinearLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+</com.scwang.smartrefresh.layout.SmartRefreshLayout>

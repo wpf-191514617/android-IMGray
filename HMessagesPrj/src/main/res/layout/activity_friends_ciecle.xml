@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:id="@+id/containerTab"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp">
+
+        <com.tablayout.SlidingTabLayout
+            android:id="@+id/tabLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp"
+            android:layout_gravity="center_horizontal|bottom"
+            tl:tl_divider_color="@android:color/transparent"
+            tl:tl_indicator_color="#FFB6EAFC"
+            tl:tl_indicator_corner_radius="2dp"
+            tl:tl_indicator_end_color="#FF36C4FD"
+            tl:tl_indicator_height="4dp"
+            tl:tl_indicator_margin_top="4dp"
+            tl:tl_indicator_width="14dp"
+            tl:tl_tab_padding="14dp"
+            tl:tl_textBold="SELECT"
+            tl:tl_textSelectColor="#FF000000"
+            tl:tl_textSelectSize="18sp"
+            tl:tl_textNormalSize="16sp"
+            tl:tl_textUnSelectColor="#FF666666" />
+
+    </FrameLayout>
+
+    <im.rightkinghts.ui.hviews.NoScrollViewPager
+        android:id="@+id/viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>

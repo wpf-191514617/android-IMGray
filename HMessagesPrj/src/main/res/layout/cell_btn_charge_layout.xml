@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:parentTag="android.widget.FrameLayout">
+
+
+    <im.rightkinghts.ui.hviews.MryFrameLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_margin="@dimen/dp_8"
+        android:background="@color/window_background_gray"
+        android:layout_height="@dimen/dp_48">
+
+        <TextView
+            android:id="@+id/tvAmount"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_48"
+            android:layout_weight="1.0"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="50CNY"
+            android:textColor="@color/text_descriptive_color"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivCheck"
+            android:layout_width="@dimen/dp_18"
+            android:layout_height="@dimen/dp_18"
+            android:layout_gravity="right|bottom"
+            android:layout_marginStart="@dimen/dp_4"
+            android:background="@drawable/bg_radiu9dp"
+            android:scaleType="centerInside"
+            android:src="@mipmap/ic_small_check"
+            app:tint="@color/icon_white_color" />
+    </im.rightkinghts.ui.hviews.MryFrameLayout>
+
+
+</merge>

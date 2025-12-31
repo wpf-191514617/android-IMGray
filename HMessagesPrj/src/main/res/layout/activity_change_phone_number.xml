@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/ll_phone_container"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_margin="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_country_code"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="25dp"
+            android:drawableRight="@mipmap/ic_arrow_down_black"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:textSize="15sp"
+            app:render="true" />
+
+        <im.rightkinghts.ui.hviews.MryEditText
+            android:id="@+id/et_phone_number"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/PleaseEnterPhoneNumber"
+            android:inputType="number"
+            android:lines="1"
+            android:maxLength="11"
+            android:textSize="15sp"
+            app:hintKey="PleaseEnterPhoneNumber"
+            app:render="true" />
+
+        <ImageView
+            android:id="@+id/iv_clear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="20dp"
+            android:src="@mipmap/ic_clear_remarks"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_code_container"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <im.rightkinghts.ui.hviews.MryEditText
+            android:id="@+id/et_code"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="25dp"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/PleaseInputVerifyCodeHint"
+            android:inputType="number"
+            android:lines="1"
+            android:maxLength="5"
+            android:textSize="15sp"
+            app:hintKey="PleaseInputVerifyCodeHint"
+            app:render="true" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="17dp"
+            android:background="@color/color_text_999999" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_send_code"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:gravity="center"
+            android:text="@string/GetPhoneCode"
+            android:textColor="#FF333333"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <im.rightkinghts.ui.hviews.MryRoundButton
+        android:id="@+id/btn_submit"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginLeft="35dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginRight="35dp"
+        android:enabled="false"
+        android:text="@string/Submit"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        app:textKey="Submit" />
+
+</LinearLayout>

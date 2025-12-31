@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/ivAlertClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:src="@mipmap/ic_login_back" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="发送红包给xixi"
+        android:textColor="@color/color_text_black_000000"
+        android:textSize="14sp" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <TextView
+            android:id="@+id/tvShowMoneyView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:text="0.00"
+            android:textColor="#FFFA6A57"
+            android:textSize="40sp"
+            app:layout_constraintEnd_toStartOf="@id/tvMoneyUnit"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvMoneyUnit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:gravity="bottom"
+            android:includeFontPadding="false"
+            android:paddingLeft="4dp"
+            android:textSize="18sp"
+            android:textColor="#FFA5A5A5"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvShowMoneyView"
+            app:layout_constraintEnd_toStartOf="@id/iv_red_logo"
+            app:layout_constraintStart_toEndOf="@id/tvShowMoneyView"
+            tools:text="CG" />
+
+        <ImageView
+            android:id="@+id/iv_red_logo"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginLeft="@dimen/dp_1"
+            android:src="@mipmap/ic_red_pack"
+            android:scaleType="centerInside"
+            android:layout_marginBottom="@dimen/dp_2"
+            app:layout_constraintBottom_toBottomOf="@id/tvMoneyUnit"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tvMoneyUnit" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="#FFF5F5F5" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:paddingLeft="26dp"
+        android:paddingRight="26dp">
+
+        <TextView
+            android:id="@+id/tvPayMode"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="余额支付"
+            android:textColor="#FFFA6A57"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvBlance"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center|right"
+            android:includeFontPadding="false"
+            android:paddingLeft="5dp"
+            android:text="余额(69999CG)"
+            android:textColor="#FFA5A5A5" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/ll_pay_password"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginLeft="25dp"
+        android:layout_marginRight="25dp"
+        android:background="@drawable/shape_pay_password_bg"
+        android:divider="@drawable/shape_pay_password_divider"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:showDividers="middle">
+
+        <TextView
+            android:id="@+id/tv_password_1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/transparent"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:maxLength="1"
+            android:textColor="@color/color_text_black_000000"
+            android:textSize="35sp" />
+
+        <TextView
+            android:id="@+id/tv_password_2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/transparent"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:maxLength="1"
+            android:textColor="@color/color_text_black_000000"
+            android:textSize="35sp" />
+
+        <TextView
+            android:id="@+id/tv_password_3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/transparent"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:maxLength="1"
+            android:textColor="@color/color_text_black_000000"
+            android:textSize="35sp" />
+
+        <TextView
+            android:id="@+id/tv_password_4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/transparent"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:maxLength="1"
+            android:textColor="@color/color_text_black_000000"
+            android:textSize="35sp" />
+
+        <TextView
+            android:id="@+id/tv_password_5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/transparent"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:maxLength="1"
+            android:textColor="@color/color_text_black_000000"
+            android:textSize="35sp" />
+
+        <TextView
+            android:id="@+id/tv_password_6"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/transparent"
+            android:gravity="center"
+            android:inputType="numberPassword"
+            android:maxLength="1"
+            android:textColor="@color/color_text_black_000000"
+            android:textSize="35sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvForgotPassword"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="15dp"
+        android:tag="@string/Typeface_Bold"
+        android:text="找回密码"
+        android:textColor="#FF0D8CE1"
+        android:textSize="14sp" />
+
+    <GridView
+        android:id="@+id/gvKeyboard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:background="#FFD2D3D8"
+        android:horizontalSpacing="8dp"
+        android:listSelector="@drawable/transparent"
+        android:numColumns="3"
+        android:paddingLeft="8dp"
+        android:paddingTop="8dp"
+        android:paddingRight="8dp"
+        android:paddingBottom="3dp"
+        android:scrollbars="none"
+        android:verticalSpacing="8dp" />
+
+</LinearLayout>

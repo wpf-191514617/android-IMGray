@@ -1,0 +1,377 @@
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+apply plugin: 'kotlin-android-extensions'
+
+repositories {
+    mavenCentral()
+    google()
+    jcenter()
+    flatDir {
+        dirs 'libs'
+    }
+}
+
+configurations {
+    compile.exclude module: 'support-v4'
+}
+
+configurations.all {
+    resolutionStrategy.eachDependency {
+        DependencyResolveDetails details ->
+            def requested = details.requested
+            if (requested.group == "androidx.appcompat") {
+                if (requested.name == "appcompat") {
+                    details.useVersion "1.3.1"
+                }
+            }
+    }
+    exclude group: 'com.google.firebase', module: 'firebase-core'
+    resolutionStrategy {
+        force 'com.google.firebase:firebase-iid:20.0.2'
+        force 'androidx.core:core:1.6.0'
+    }
+}
+
+android {
+    compileSdkVersion 29
+    buildToolsVersion '29.0.2'
+
+    defaultConfig {
+        applicationId 'dsaindas.rightkinghts.sdancsuhsfj'
+        minSdkVersion 21
+        targetSdkVersion 28
+        versionCode 17
+        versionName '1.0.0'
+
+        vectorDrawables.generatedDensities = ['mdpi', 'hdpi', 'xhdpi', 'xxhdpi']
+
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+        }
+
+        externalNativeBuild {
+            ndkBuild {
+                arguments "NDK_APPLICATION_MK:=jni/Application.mk", "APP_PLATFORM:=android-16", "-j8"
+                abiFilters "armeabi-v7a", "arm64-v8a"
+            }
+        }
+
+        manifestPlaceholders = [applicationClassName: "ApplicationLoader"]
+
+    }
+
+    sourceSets.main.jniLibs.srcDirs = ['./jni/']
+
+    externalNativeBuild {
+        ndkBuild {
+            path "jni/Android.mk"
+        }
+    }
+
+    lintOptions {
+        disable 'MissingTranslation'
+        disable 'ExtraTranslation'
+        disable 'BlockedPrivateApi'
+        abortOnError false
+    }
+
+    dexOptions {
+        jumboMode = true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+        encoding "UTF-8"
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file("config/rightkinghts_release.jks")
+            storePassword RELEASE_STORE_PASSWORD
+            keyAlias RELEASE_KEY_ALIAS
+            keyPassword RELEASE_KEY_PASSWORD
+        }
+
+        release {
+            storeFile file("config/rightkinghts_release.jks")
+            storePassword RELEASE_STORE_PASSWORD
+            keyAlias RELEASE_KEY_ALIAS
+            keyPassword RELEASE_KEY_PASSWORD
+        }
+    }
+
+    buildTypes {
+        debug {
+            debuggable true
+            jniDebuggable true
+            signingConfig signingConfigs.debug
+            applicationIdSuffix ".beta"
+            multiDexEnabled true
+            minifyEnabled false
+            shrinkResources false
+            dependencies {
+                implementation 'com.android.support:multidex:1.0.3'
+            }
+            manifestPlaceholders = [open_install_app_key: "dmhx7l",
+                                    baiduMapKey         : "oYnHR3odlaw9KUleHaQP5BrTLivxSCz1"]
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+
+            resValue "bool", "check_updates", "false"
+            resValue "bool", "voip_debug", "true"
+            resValue "bool", "debug_version", "true"
+            resValue "bool", "logs_enabled", "true"
+            resValue "bool", "release", "false"
+            resValue "string", "baidu_map_key", "oYnHR3odlaw9KUleHaQP5BrTLivxSCz1"
+            resValue "string", "baidu_map_code", "78:23:72:AD:36:D9:CE:E8:23:66:B0:AF:DA:90:07:EE:87:95:DF:12;im.rightkinghts.messenger"
+            resValue "string", "yuncheng_app_key", "-dSPyyHFK-C3oeMlwHTO+pKDObpgxP2MO7Uo2UCH0+AxbvSwOHSK26vswxbHqitmfpzvpr_umcseBVAt1Jhc+ZSpVK2u1Jycd5vGXSkkeksUjEvw7B1ab_L72k9kUie93wo9MKEFb_z5dDVJuy1dmCJ1lkTEoczXTFwV8KDvdhxGgMFuczwD-9Dky82dyNcpoA5r1MQjP9ySfIjUZBsaePOvidufUoObTop+UEXpSPUk0S9Qz8Pt8bxT4nwwFJr18bwcZoeGyMLOYYBtZsWjTSuoCM-evTn1HNr6AjGt9PsQ2REKz14oSNoo4JB7gRopFVzhEnZYwMTBKe3jbvAufn_d4Ur6uhiE34czv+fdJVeUHP"
+        }
+
+        release {
+            debuggable true
+            jniDebuggable false
+            signingConfig signingConfigs.release
+            multiDexEnabled true
+            minifyEnabled false
+            shrinkResources false
+            dependencies {
+                implementation 'com.android.support:multidex:1.0.3'
+            }
+            manifestPlaceholders = [applicationClassName: "MultiDexApplicationLoader",
+                                    open_install_app_key: "dmhx7l",
+                                    baiduMapKey         : "oYnHR3odlaw9KUleHaQP5BrTLivxSCz1"]
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+
+            resValue "bool", "check_updates", "true"
+            resValue "bool", "voip_debug", "false"
+            resValue "bool", "debug_version", "false"
+            resValue "bool", "logs_enabled", "true"
+            resValue "bool", "release", "true"
+            resValue "string", "baidu_map_key", "oYnHR3odlaw9KUleHaQP5BrTLivxSCz1"
+            resValue "string", "baidu_map_code", "78:23:72:AD:36:D9:CE:E8:23:66:B0:AF:DA:90:07:EE:87:95:DF:12;im.rightkinghts.messenger"
+            resValue "string", "yuncheng_app_key", "-dSPyyHFK-C3oeMlwHTO+pKDObpgxP2MO7Uo2UCH0+AxbvSwOHSK26vswxbHqitmfpzvpr_umcseBVAt1Jhc+ZSpVK2u1Jycd5vGXSkkeksUjEvw7B1ab_L72k9kUie93wo9MKEFb_z5dDVJuy1dmCJ1lkTEoczXTFwV8KDvdhxGgMFuczwD-9Dky82dyNcpoA5r1MQjP9ySfIjUZBsaePOvidufUoObTop+UEXpSPUk0S9Qz8Pt8bxT4nwwFJr18bwcZoeGyMLOYYBtZsWjTSuoCM-evTn1HNr6AjGt9PsQ2REKz14oSNoo4JB7gRopFVzhEnZYwMTBKe3jbvAufn_d4Ur6uhiE34czv+fdJVeUHP"
+        }
+    }
+
+    //小程序------此处配置必须添加 否则无法正确运行
+    aaptOptions {
+        additionalParameters '--auto-add-overlay'
+        //noCompress 'foo', 'bar'
+        ignoreAssetsPattern "!.svn:!.git:.*:!CVS:!thumbs.db:!picasa.ini:!*.scc:*~"
+    }
+
+    packagingOptions {//避免重复导入库
+        pickFirst 'lib/armeabi-v7a/libc++_shared.so'
+        pickFirst 'lib/arm64-v8a/libc++_shared.so'
+    }
+
+    sourceSets.debug {
+        manifest.srcFile 'config/debug/AndroidManifest.xml'
+    }
+
+    sourceSets.release {
+        manifest.srcFile 'config/release/AndroidManifest.xml'
+    }
+
+    flavorDimensions "minApi"
+
+    productFlavors {
+
+        dev {
+            sourceSets.debug {
+                manifest.srcFile 'config/debug/AndroidManifest_SDK23.xml'
+            }
+            sourceSets.release {
+                manifest.srcFile 'config/release/AndroidManifest_SDK23.xml'
+            }
+            ext {
+                abiVersionCode = 1
+            }
+            resValue "string", "channelName", "offical"
+            copy {
+                from 'src/dev/'
+                include '*.json'
+                into '.'
+            }
+        }
+
+        prod {
+            sourceSets.debug {
+                manifest.srcFile 'config/debug/AndroidManifest_SDK23.xml'
+            }
+            sourceSets.release {
+                manifest.srcFile 'config/release/AndroidManifest_SDK23.xml'
+            }
+            ext {
+                abiVersionCode = 2
+            }
+            resValue "string", "channelName", "offical"
+            copy {
+                from 'src/prod/'
+                include '*.json'
+                into '.'
+            }
+        }
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            output.getProcessManifestProvider().get().doLast {
+                def abiVersion = variant.productFlavors.get(0).abiVersionCode
+
+                def outputDir = manifestOutputDirectory
+                File directory
+                if (outputDir instanceof File) {
+                    directory = outputDir
+                } else {
+                    directory = outputDir.get().asFile
+                }
+
+                String manifestPath = directory.toString() + "/AndroidManifest.xml"
+                def manifestContent = file(manifestPath).getText()
+
+                manifestContent = manifestContent.replace(String.format('android:versionCode="%d"', defaultConfig.versionCode), String.format('android:versionCode="%s"', defaultConfig.versionCode * 10 + abiVersion))
+                file(manifestPath).write(manifestContent, "UTF-8")
+            }
+
+            def outputFile = output.outputFile
+            def finalName = "彩汇集.apk"
+            def buildTime = new Date().format('yyyyMMddHHmm')
+            if (outputFile != null && outputFile.name.endsWith('.apk')) {
+                def productFlavor = variant.productFlavors[0]
+                if (variant.buildType.name == "release") {
+                    finalName = "彩汇集-${productFlavor.name}-V${project.android.defaultConfig.versionName}-${buildTime}-release.apk"
+                } else if (variant.buildType.name == "debug") {
+                    finalName = "彩汇集-${productFlavor.name}-V${project.android.defaultConfig.versionName}-${buildTime}-debug.apk"
+                }
+                outputFileName = finalName
+            }
+        }
+    }
+
+    variantFilter { variant ->
+        def names = variant.flavors*.name
+        if (variant.buildType.name == "debug" && names.contains("prod")) {
+            setIgnore(true)
+        }
+        if (variant.buildType.name == "release" && names.contains("dev")) {
+            setIgnore(true)
+        }
+    }
+
+    dependencies {
+        //导入SDK相关依赖jar、aar
+        implementation fileTree(include: ['*.jar'], dir: 'libs')
+        implementation fileTree(include: ['*.aar'], dir: 'libs')
+
+        /*//implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.6.20'
+        implementation 'androidx.core:core:1.1.0'
+        implementation 'androidx.constraintlayout:constraintlayout:2.0.4'
+        implementation 'androidx.palette:palette:1.0.0'
+        implementation 'androidx.exifinterface:exifinterface:1.1.0'
+        implementation('androidx.viewpager2:viewpager2:1.0.0') { exclude module: 'recyclerview' }
+
+        implementation 'org.checkerframework:checker-qual:2.5.2'
+        implementation 'org.checkerframework:checker-compat-qual:2.5.0'
+
+        implementation 'com.google.firebase:firebase-messaging:23.0.3'
+        implementation 'com.google.firebase:firebase-config:21.0.2'
+
+        implementation 'com.google.android.gms:play-services-maps:18.0.2'
+        implementation 'com.google.android.gms:play-services-auth:20.2.0'
+        implementation 'com.google.android.gms:play-services-vision:20.1.3'
+        implementation 'com.google.android.gms:play-services-wearable:17.1.0'
+        implementation 'com.google.android.gms:play-services-location:19.0.1'
+
+        //implementation 'com.microsoft.appcenter:appcenter-analytics:1.0.0'
+        //implementation 'com.microsoft.appcenter:appcenter-crashes:1.0.0'
+        implementation 'com.googlecode.mp4parser:isoparser:1.0.6'
+        implementation 'com.stripe:stripe-android:2.0.2'
+
+        implementation 'com.squareup.okhttp3:okhttp-urlconnection:3.11.0'
+        implementation 'com.zhy:okhttputils:2.6.2'
+
+        implementation 'com.github.zhaokaiqiang.klog:library:1.5.0'
+        implementation 'com.scwang.smartrefresh:SmartRefreshLayout:1.1.0'
+
+        //状态栏
+        implementation 'com.gyf.barlibrary:barlibrary:2.3.0'
+        //朋友圈输入框切换
+        implementation 'cn.dreamtobe.kpswitch:library:1.6.1'
+
+        implementation('com.google.android.material:material:1.0.0') { exclude module: 'recyclerview' }
+
+        //implementation 'com.google.zxing:core:3.3.3'
+        implementation 'com.king.zxing:zxing-lite:1.1.9-androidx'
+        implementation 'com.google.code.gson:gson:2.8.6'
+        implementation 'com.contrarywind:Android-PickerView:4.1.9'
+
+        implementation 'com.github.bumptech.glide:glide:4.10.0'
+        annotationProcessor 'com.github.bumptech.glide:compiler:4.10.0'
+
+        implementation 'com.jakewharton:butterknife:10.0.0'
+        annotationProcessor 'com.jakewharton:butterknife-compiler:10.0.0'
+
+        implementation 'com.danikula:videocache:2.7.1'
+        implementation 'com.blankj:utilcode:1.26.0'*/
+
+        //implementation 'com.github.wildma:IDCardCamera:1.1.1'
+        //implementation 'com.github.czy1121:settingscompat:1.1.4'
+
+
+        implementation this.rootProject.depsLibs.androidx_core
+        implementation this.rootProject.depsLibs.androidx_constraintlayout
+        implementation this.rootProject.depsLibs.androidx_palette
+        implementation this.rootProject.depsLibs.androidx_exifinterface
+        implementation(this.rootProject.depsLibs.viewpager2) { exclude module: 'recyclerview' }
+
+        compileOnly this.rootProject.depsLibs.checker_qual
+        compileOnly this.rootProject.depsLibs.checker_compat_qual
+
+        implementation this.rootProject.depsLibs.firebase_messaging
+        implementation this.rootProject.depsLibs.firebase_config
+
+        implementation this.rootProject.depsLibs.play_services_maps
+        implementation this.rootProject.depsLibs.play_services_auth
+        implementation this.rootProject.depsLibs.play_services_vision
+        implementation this.rootProject.depsLibs.play_services_wearable
+        implementation this.rootProject.depsLibs.play_services_location
+
+        implementation this.rootProject.depsLibs.isoparser
+        implementation this.rootProject.depsLibs.stripe
+
+        implementation this.rootProject.depsLibs.okhttp
+        implementation this.rootProject.depsLibs.okhttputils
+
+        implementation this.rootProject.depsLibs.klog
+        implementation this.rootProject.depsLibs.SmartRefreshLayout
+
+        implementation this.rootProject.depsLibs.BarLibrary
+        implementation this.rootProject.depsLibs.kpswitch
+
+        implementation(this.rootProject.depsLibs.material) { exclude module: 'recyclerview' }
+
+        implementation this.rootProject.depsLibs.gson
+        implementation this.rootProject.depsLibs.PickerView
+
+        implementation this.rootProject.depsLibs.glide
+        annotationProcessor this.rootProject.depsLibs.glide_compiler
+        implementation this.rootProject.depsLibs.butterknife
+        annotationProcessor this.rootProject.depsLibs.butterknife_compiler
+        implementation this.rootProject.depsLibs.videocache
+        implementation this.rootProject.depsLibs.utilcode
+        implementation this.rootProject.depsLibs.ZXingLite
+        implementation this.rootProject.depsLibs.fastjson
+
+        //音视频会用到
+        implementation this.rootProject.depsLibs.settingscompat
+        implementation this.rootProject.depsLibs.umeng_utdid
+        //检测模拟器
+        implementation this.rootProject.depsLibs.antifake
+
+        implementation project(path: ':CommNet')
+    }
+
+}
+
+apply plugin: 'com.google.gms.google-services'

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp">
+
+    <im.rightkinghts.ui.hviews.MryRoundButton
+        android:id="@+id/viewDrag"
+        android:layout_width="48dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:text=""
+        android:visibility="gone"
+        app:mryAlphaEnable="false"
+        app:mryBackgroundColor="#E0E0E0"
+        app:mryRadius="11dp" />
+
+    <FrameLayout
+        android:id="@+id/titleContainer"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/ivClose"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_vertical"
+            android:padding="11dp"
+            android:src="@mipmap/ic_close_x"
+            app:tint="@color/color_text_gray_888888" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="16sp"
+            app:mryTextStyle="bold"
+            app:render="true"
+            android:text="Withdrawto" />
+
+    </FrameLayout>
+
+    <im.rightkinghts.ui.hviews.MryFrameLayout
+        android:id="@+id/containerRv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        app:mryRadius="12dp" />
+
+    <im.rightkinghts.ui.hviews.MryLinearLayout
+        android:id="@+id/containerAddButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:visibility="gone"
+        app:mryRadius="12dp">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:scaleType="fitCenter"
+            android:src="@mipmap/ic_add_bank_card"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvAdd"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="6dp"
+            android:layout_weight="1"
+            android:textSize="14sp"
+            app:mryTextStyle="bold"
+            app:render="true"
+            android:text="Addto" />
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:padding="5dp"
+            android:src="@mipmap/icon_arrow_right"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </im.rightkinghts.ui.hviews.MryLinearLayout>
+
+    <im.rightkinghts.ui.hviews.MryRoundButton
+        android:id="@+id/btnConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="26dp"
+        android:text="@string/Confirm"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:visibility="gone"
+        app:mryIsRadiusAdjustBounds="true"
+        app:mryTextStyle="bold"
+        app:textKey="Confirm" />
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">194512522065-8e2ht9onnfkrdtmeq62ka4gaouhe9ajj.apps.googleusercontent.com</string>
+    <string name="firebase_database_url" translatable="false">https://rightkinghts-48b0d.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">194512522065</string>
+    <string name="google_api_key" translatable="false">AIzaSyC6uk1nvjb5BYzqEzgaWy_iTryf5373Nyw</string>
+    <string name="google_app_id" translatable="false">1:194512522065:android:a3b6ee229cc1efe012e170</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC6uk1nvjb5BYzqEzgaWy_iTryf5373Nyw</string>
+    <string name="google_storage_bucket" translatable="false">彩汇集-48b0d.appspot.com</string>
+    <string name="project_id" translatable="false">彩汇集-48b0d</string>
+</resources>

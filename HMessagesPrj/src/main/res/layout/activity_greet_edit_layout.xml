@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvGreetDescView"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:text="@string/ReqeustText"
+        android:textColor="#FF8B8D99"
+        android:textSize="15sp" />
+
+    <FrameLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:background="@color/white"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <im.rightkinghts.ui.hviews.MryEditText
+            android:id="@+id/etGreetEditView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:paddingRight="26dp"
+            android:textColor="@color/color_text_black_222222"
+            android:textSize="14sp"
+            app:render="true"
+            tools:hint="添加问候" />
+
+        <ImageView
+            android:id="@+id/ivClearGreetView"
+            android:layout_width="24dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:scaleType="centerInside"
+            android:src="@drawable/delete"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>

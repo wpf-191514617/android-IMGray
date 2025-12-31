@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.sliding.SlidingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/root"
+    android:orientation="vertical">
+
+    <im.rightkinghts.ui.hviews.search.MrySearchView
+        android:id="@+id/searchview"
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10" />
+
+    <im.rightkinghts.ui.components.EmptyTextProgressView
+        android:id="@+id/emptyTextProgress"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        android:layout_height="match_parent"
+        android:layout_marginTop="55dp" />
+
+    <im.rightkinghts.ui.components.RecyclerListView
+        android:id="@+id/listview"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+         />
+
+
+</im.rightkinghts.ui.hviews.sliding.SlidingLayout>

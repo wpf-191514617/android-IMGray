@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="105dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:id="@+id/ll_new_friend"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/iv_new_friend_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/ic_new_friend" />
+
+            <ImageView
+                android:id="@+id/iv_unread"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignRight="@id/iv_new_friend_icon"
+                android:src="@mipmap/ic_unread"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:textColor="#333333"
+            android:textSize="@dimen/dp_12"
+            app:render="true"
+            app:textKey="NewFriends"
+            tools:text="@string/NewFriends" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_my_grouping"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_my_grouping" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            app:render="true"
+            app:textKey="MyGrouping"
+            tools:text="@string/MyGrouping" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_my_group"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_my_group" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:textColor="#333333"
+            android:textSize="@dimen/dp_12"
+            app:render="true"
+            app:textKey="MyGroup"
+            tools:text="@string/MyGroup" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_my_channel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_my_channel" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:textColor="#333333"
+            android:textSize="@dimen/dp_12"
+            app:render="true"
+            app:textKey="MyChannel"
+            tools:text="@string/MyChannel" />
+
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="50dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-7dp"
+        android:gravity="center_vertical"
+        android:minHeight="55dp"
+        android:orientation="horizontal">
+
+        <im.rightkinghts.ui.hviews.MryAlphaImageView
+            android:id="@+id/ivBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_vertical"
+            android:background="@color/transparent"
+            android:padding="12dp"
+            android:src="@drawable/ic_close_white"
+            android:tint="#999999"
+            android:tintMode="src_in" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="48dp"
+            android:layout_marginRight="48dp"
+            android:textSize="15sp"
+            app:render="true"
+            tools:text="@string/SelectRechargeOtherMoneyDialogTitle" />
+
+    </FrameLayout>
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvSubTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginLeft="48dp"
+        android:layout_marginRight="48dp"
+        android:textSize="15sp"
+        app:render="true"
+        app:textKey="YouCanChooseTheFollowingAmount"
+        tools:text="@string/YouCanChooseTheFollowingAmount" />
+
+    <im.rightkinghts.ui.cells.DividerCell
+        android:layout_width="match_parent"
+        android:layout_height="0.1dp"
+        android:layout_marginTop="10dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <im.rightkinghts.ui.components.RecyclerListView
+                android:id="@+id/rv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="350dp"
+                android:overScrollMode="never"
+                android:scrollbars="vertical" />
+
+            <im.rightkinghts.ui.hviews.MryRoundButton
+                android:id="@+id/btn"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginLeft="80dp"
+                android:layout_marginTop="50dp"
+                android:layout_marginRight="80dp"
+                android:layout_marginBottom="30dp"
+                android:textSize="15sp"
+                app:mryIsRadiusAdjustBounds="true"
+                app:render="true"
+                app:textKey="RechargeImmediate"
+                tools:text="@string/RechargeImmediate" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

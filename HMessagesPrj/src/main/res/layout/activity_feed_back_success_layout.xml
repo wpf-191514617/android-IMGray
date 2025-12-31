@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFAFAFA"
+    android:fillViewport="true"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/dp_10"
+        android:paddingRight="@dimen/dp_10">
+
+        <ImageView
+            android:id="@+id/ivFeedStatusImg"
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="@dimen/dp_56"
+            android:layout_marginTop="50dp"
+            android:src="@mipmap/transfer_success_icon" />
+
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/mryFeedStatusText"
+            android:layout_width="60dp"
+            android:layout_height="21dp"
+            android:layout_marginTop="34dp"
+            android:text="反馈成功"
+            android:textColor="#ff333333"
+            android:textSize="15sp" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/mryFeedDescText"
+            android:layout_width="310dp"
+            android:layout_height="47dp"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="感谢您对本软件的关注与支持，我们会认真处理您的反馈，尽快修复和完善相关功能"
+            android:textColor="#ff333333"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnFinish"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="12dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginRight="12dp"
+            android:text="关闭"
+            android:textColor="@color/white" />
+
+
+    </LinearLayout>
+
+
+</androidx.core.widget.NestedScrollView>

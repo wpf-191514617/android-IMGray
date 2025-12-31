@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/rl_birthday_container"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_margin="10dp"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_birthday_prefix"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="@string/Birthday"
+            android:textColor="#333333"
+            android:textSize="15sp"
+            app:render="true" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_birthday"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:textColor="@color/color_text_999999"
+            android:textSize="15sp" />
+    </RelativeLayout>
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tv_birthday_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:text="@string/BirthdayTips"
+        android:textColor="@color/color_text_999999" />
+
+</LinearLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="65dp">
+
+    <im.rightkinghts.ui.components.BackupImageView
+        android:id="@+id/iv_item_artist_avatar"
+        android:layout_width="47dp"
+        android:layout_height="47dp"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="15dp"
+        android:background="@drawable/logo_avatar" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="11dp"
+        android:layout_toRightOf="@id/iv_item_artist_avatar"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingRight="15dp">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/list_item_artist_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:textColor="#111111"
+            android:textSize="15sp"
+            app:render="true"
+            tools:text="张予曦" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/list_item_artist_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5.5dp"
+            android:gravity="center_vertical"
+            android:lines="1"
+            android:textColor="#999999"
+            android:textSize="14sp"
+            app:render="true"
+            tools:text="29分钟前" />
+
+    </LinearLayout>
+
+</RelativeLayout>

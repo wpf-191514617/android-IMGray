@@ -1,0 +1,220 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+apply from: "App.gradle"
+
+buildscript {
+    ext.kotlin_version = '1.3.61'
+    repositories {
+        google()
+        jcenter { url 'https://maven.aliyun.com/repository/jcenter' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.6.3'
+        classpath 'com.google.gms:google-services:4.3.3'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        jcenter { url 'https://maven.aliyun.com/repository/jcenter' }
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
+
+ext {
+    kotlin_version = '1.8.0'
+    android = [
+            applicationId    : 'im.rightkinghts.messenger',
+            compileSdkVersion: 34,
+            buildToolsVersion: '29.0.2',
+            targetSdkVersion : 28,
+            minSdkVersion    : 19,
+            versionCode      : 1,
+            versionName      : '1.0.0'
+
+    ]
+
+    productFlavors = []
+
+    depsVersion = [
+            androidx_core            : '1.1.0',
+            androidx_palette         : '1.0.0',
+            androidx_exifinterface   : '1.1.0',
+            viewpager2               : '1.0.0',
+
+            checker_qual             : '2.5.2',
+            checker_compat_qual      : '2.5.0',
+            firebase_messaging       : '20.1.0',
+            firebase_config          : '19.1.0',
+            play_services_maps       : '17.0.0',
+            play_services_auth       : '17.0.0',
+            play_services_vision     : '16.2.0',
+            play_services_wearable   : '17.0.0',
+            play_services_location   : '17.0.0',
+            app_center               : '2.5.1',
+            isoparser                : '1.0.6',
+            stripe                   : '2.0.2',
+
+            okhttp                   : '3.2.0',
+            okhttputils              : '2.6.2',
+
+            klog                     : '1.5.0',
+
+            SmartRefreshLayout       : '1.1.0',
+
+            //状态栏
+            BarLibrary               : '2.3.0',
+            //朋友圈输入框切换by：wx
+            kpswitch                 : '1.6.1',
+
+            material                 : '1.0.0',
+
+            umeng_utdid              : '1.5.2',
+            //华为推送厂商通道
+            huawei_push              : '4.0.3.301',
+
+            //个推
+            getui                    : '2.14.0.0',
+
+            zxing                    : '3.3.3',
+            gson                     : '2.8.6',
+            //WheelView 滑轮联动 日期选择,
+            PickerView               : '4.1.9',
+
+            glide                    : '4.10.0',
+            glide_compiler           : '4.10.0',
+            //butterknife,
+            butterknife              : '10.0.0',
+            butterknife_compiler     : '10.0.0',
+
+            videocache               : '2.7.1',
+
+            //工具类,
+            utilcode                 : '1.26.0',
+
+            ZXingLite                : '1.1.9-androidx',
+
+            IDCardCamera             : '1.1.1',
+            //通用悬浮窗权限申请
+            settingscompat           : '1.1.4',
+            //侧滑item
+            EasySwipeMenuLayout      : '1.1.4',
+            //小程序必须添加的依赖
+            fastjson                 : '1.1.46',
+            fresco                   : '1.13.0',
+            animated_gif             : '1.13.0',
+
+            FlycoTabLayout_Lib       : '2.1.2@aar',
+
+            //约束布局
+            androidx_constraintlayout: '2.0.4',
+            //bugly latest.release指代最新Bugly SDK版本号
+//            bugly                 : 'latest.release',
+            bugly                    : '2.8.6',
+            buglyNative              : '3.6.0',
+
+            //Json动画工具类
+            lottie                   : '3.7.0',
+            //声网实时消息
+            agora_rtm                : '1.4.1',
+            realtimeblurview         : '1.2.1',
+            //竖向viewpager
+            verticalviewpager        : '19.0.1',
+            //SVGAPlayer
+            SVGAPlayer               : '2.5.14'
+
+    ]
+
+    depsLibs = [
+
+            androidx_core            : "androidx.core:core:${depsVersion.androidx_core}",
+            androidx_palette         : "androidx.palette:palette:${depsVersion.androidx_palette}",
+            androidx_exifinterface   : "androidx.exifinterface:exifinterface:${depsVersion.androidx_exifinterface}",
+            checker_qual             : "org.checkerframework:checker-qual:${depsVersion.checker_qual}",
+            checker_compat_qual      : "org.checkerframework:checker-compat-qual:${depsVersion.checker_compat_qual}",
+            viewpager2               : "androidx.viewpager2:viewpager2:${depsVersion.viewpager2}",
+
+            firebase_messaging       : "com.google.firebase:firebase-messaging:${depsVersion.firebase_messaging}",
+            firebase_config          : "com.google.firebase:firebase-config:${depsVersion.firebase_config}",
+            play_services_maps       : "com.google.android.gms:play-services-maps:${depsVersion.play_services_maps}",
+            play_services_auth       : "com.google.android.gms:play-services-auth:${depsVersion.play_services_auth}",
+            play_services_vision     : "com.google.android.gms:play-services-vision:${depsVersion.play_services_vision}",
+            play_services_wearable   : "com.google.android.gms:play-services-wearable:${depsVersion.play_services_wearable}",
+            play_services_location   : "com.google.android.gms:play-services-location:${depsVersion.play_services_location}",
+//            app_center_analytics  : "com.microsoft.appcenter:appcenter-analytics:${depsVersion.app_center}",
+//            app_center_crashes    : "com.microsoft.appcenter:appcenter-crashes:${depsVersion.app_center}",
+            isoparser                : "com.googlecode.mp4parser:isoparser:${depsVersion.isoparser}",
+            stripe                   : "com.stripe:stripe-android:${depsVersion.stripe}",
+            okhttp                   : "com.squareup.okhttp3:okhttp-urlconnection:${depsVersion.okhttp}",
+            okhttputils              : "com.zhy:okhttputils:${depsVersion.okhttputils}",
+            klog                     : "com.github.zhaokaiqiang.klog:library:${depsVersion.klog}",
+            SmartRefreshLayout       : "com.scwang.smartrefresh:SmartRefreshLayout:${depsVersion.SmartRefreshLayout}",
+            //状态栏
+            BarLibrary               : "com.gyf.barlibrary:barlibrary:${depsVersion.BarLibrary}",
+            //朋友圈输入框切换by：wx
+            kpswitch                 : "cn.dreamtobe.kpswitch:library:${depsVersion.kpswitch}",
+
+            material                 : "com.google.android.material:material:${depsVersion.material}",
+
+            umeng_utdid              : "com.umeng.umsdk:utdid:${depsVersion.umeng_utdid}",
+            //华为推送厂商通道
+            huawei_push              : "com.huawei.hms:push:${depsVersion.huawei_push}",
+
+            zxing                    : "com.google.zxing:core:${depsVersion.zxing}",
+            gson                     : "com.google.code.gson:gson:${depsVersion.gson}",
+            //WheelView 滑轮联动 日期选择,
+            PickerView               : "com.contrarywind:Android-PickerView:${depsVersion.PickerView}",
+            glide                    : "com.github.bumptech.glide:glide:${depsVersion.glide}",
+            glide_compiler           : "com.github.bumptech.glide:compiler:${depsVersion.glide_compiler}",
+            //butterknife,
+            butterknife              : "com.jakewharton:butterknife:${depsVersion.butterknife}",
+            butterknife_compiler     : "com.jakewharton:butterknife-compiler:${depsVersion.butterknife_compiler}",
+            videocache               : "com.danikula:videocache:${depsVersion.videocache}",
+            //工具类,
+            utilcode                 : "com.blankj:utilcode:${depsVersion.utilcode}",
+
+            ZXingLite                : "com.king.zxing:zxing-lite:${depsVersion.ZXingLite}",
+
+            IDCardCamera             : "com.github.wildma:IDCardCamera:${depsVersion.IDCardCamera}",
+
+            kotlin                   : "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version",
+            settingscompat           : "com.github.czy1121:settingscompat:${depsVersion.settingscompat}",
+
+//            weChat                   : "com.tencent.mm.opensdk:wechat-sdk-android-without-mta:+",
+
+            EasySwipeMenuLayout      : "com.github.anzaizai:EasySwipeMenuLayout:${depsVersion.EasySwipeMenuLayout}",
+
+            //小程序必须添加的依赖
+            fastjson                 : "com.alibaba:fastjson:${depsVersion.fastjson}.android",
+            fresco                   : "com.facebook.fresco:fresco:${depsVersion.fresco}",
+            animated_gif             : "com.facebook.fresco:animated-gif:${depsVersion.animated_gif}",
+
+            //添加FlycoTabLayout
+            FlycoTabLayout           : "com.flyco.tablayout:FlycoTabLayout_Lib:${depsVersion.FlycoTabLayout_Lib}",
+
+            //个推
+            getui                    : "com.getui:sdk:${depsVersion.getui}",
+
+            //           添加约束布局
+            androidx_constraintlayout: "androidx.constraintlayout:constraintlayout:${depsVersion.androidx_constraintlayout}",
+
+            //Bugly
+            bugly                    : "com.tencent.bugly:crashreport:${depsVersion.bugly}",
+            buglyndk                 : "com.tencent.bugly:nativecrashreport:${depsVersion.buglyNative}",
+
+            //加载Json动画工具类
+            lottie                   : "com.airbnb.android:lottie:${depsVersion.lottie}",
+            agora_rtm                : "io.agora.rtm:rtm-sdk:${depsVersion.agora_rtm}",
+            realtimeblurview         : "com.github.mmin18:realtimeblurview:${depsVersion.realtimeblurview}",
+            verticalviewpager        : "com.github.castorflex.verticalviewpager:library:${depsVersion.verticalviewpager}",
+            SVGAPlayer               : "com.github.yyued:SVGAPlayer-Android:${depsVersion.SVGAPlayer}",
+
+            autosize                 : "me.jessyan:autosize:1.2.1",
+
+            //检测模拟器
+            antifake                 : "io.github.happylishang:antifake:1.7.0",
+    ]
+}

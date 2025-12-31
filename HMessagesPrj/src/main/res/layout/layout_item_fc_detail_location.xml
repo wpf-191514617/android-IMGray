@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rl_location_info"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/iv_fc_detail_location"
+        android:layout_width="9dp"
+        android:layout_height="@dimen/dp_12"
+        android:layout_centerVertical="true"
+        android:src="@mipmap/ic_fc_detail_location" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tv_fc_detail_location"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/iv_fc_detail_location"
+        android:paddingStart="@dimen/dp_2"
+        android:paddingEnd="@dimen/dp_0"
+        android:textColor="@color/color_FF5E7990"
+        android:textSize="@dimen/sp_13" />
+
+</RelativeLayout>

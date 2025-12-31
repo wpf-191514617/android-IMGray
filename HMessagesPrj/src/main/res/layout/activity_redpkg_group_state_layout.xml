@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <im.rightkinghts.ui.hviews.sliding.SlidingLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <im.rightkinghts.ui.components.RecyclerListView
+                android:id="@+id/rcy_rpk_history"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </im.rightkinghts.ui.hviews.sliding.SlidingLayout>
+
+
+        <TextView
+            android:id="@+id/tv_rpk_back_desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:minHeight="35dp"
+            android:paddingLeft="@dimen/dp_16"
+            android:paddingRight="@dimen/dp_16"
+            android:text="24小时内未被领取，红包将退回"
+            android:textColor="#ff999999"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</FrameLayout>

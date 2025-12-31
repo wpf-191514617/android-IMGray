@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llCurrencyContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="40dp"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:id="@+id/llCurrencyInfo1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow1Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="入账货币:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow1Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="+26536855.36526544（USDT）" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow2Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="出账货币:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow2Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2562.365478（USDT）" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow3Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="交易类型:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow3Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2.365478（BTC）" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow4Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="均价:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow4Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="1 BTC = 52.36524 USDT" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow5Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="手续费:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow5Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="415480.56454（BTC）" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow6Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="订单号:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow6Info"
+                android:layout_width="132dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="100dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginRight="15dp"
+                android:layout_toStartOf="@id/ivRow6Copy"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2ds456sd4g54sd4gs5d45sdG45sd1561sd5g1s5" />
+
+            <im.rightkinghts.ui.hviews.MryImageView
+                android:id="@+id/ivRow6Copy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="22dp"
+                android:layout_marginRight="21dp"
+                android:src="@mipmap/icon_paybill_copy" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow7Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="委托时间:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow7Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="BTC2145645454654456" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow8Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="成交时间:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow8Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="18dp"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2020-08-08 12:32:44" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow9Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="委托量:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow9Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2020-08-08 12:58:12" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow10Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="成交量:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow10Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="115dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="20dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="15sp"
+                tools:text="2020-08-08 12:58:12" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlCurrencyRow11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvRow11Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_marginTop="18dp"
+                android:textColor="@color/color_text_999999"
+                android:textSize="15sp"
+                tools:text="摘要:" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvRow11Info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="100dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="18dp"
+                android:gravity="right"
+                android:textColor="@color/color_333333"
+                android:textSize="17sp"
+                tools:text="2020-08-08 12:58:12" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+</LinearLayout>

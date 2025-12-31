@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <declare-styleable name="BottomBarItem">
+        <!--默认状态下的图标-->
+        <attr name="iconNormal" format="reference" />
+        <!--选中状态下的图标-->
+        <attr name="iconSelected" format="reference" />
+
+        <!--底部文字-->
+        <attr name="itemTextKey" format="string" />
+        <!--文字大小-->
+        <attr name="itemTextSize" format="dimension" />
+        <!--默认状态下的文字颜色-->
+        <attr name="textColorNormal" format="color" />
+        <!--选中状态下的文字颜色-->
+        <attr name="textColorSelected" format="color" />
+
+        <!--文字和图标的顶部距离-->
+        <attr name="itemMarginTop" format="dimension" />
+
+        <!--是否开启触摸背景效果-->
+        <attr name="openTouchBg" format="boolean" />
+        <!--设置触摸背景-->
+        <attr name="touchDrawable" format="reference" />
+
+        <!--设置图标的宽度-->
+        <attr name="iconWidth" format="dimension" />
+        <!--设置图标的高度-->
+        <attr name="iconHeight" format="dimension" />
+
+        <!--设置BottomBarItem的padding-->
+        <attr name="itemPadding" format="dimension" />
+
+        <!--设置未读数字体大小-->
+        <attr name="unreadTextSize" format="dimension" />
+        <!--设置未读数字体颜色-->
+        <attr name="unreadTextColor" format="reference" />
+        <!--设置未读数背景色-->
+        <attr name="unreadTextBg" format="reference" />
+
+        <!--设置提示消息字体大小-->
+        <attr name="msgTextSize" format="dimension" />
+        <!--设置提示消息字体颜色-->
+        <attr name="msgTextColor" format="reference" />
+        <!--设置提示消息背景-->
+        <attr name="msgTextBg" format="reference" />
+
+        <!--设置提示点背景-->
+        <attr name="notifyPointBg" format="reference" />
+
+        <!--设置未读数组阈值 大于阈值的数字将显示为 n+ n为设置的阈值-->
+        <attr name="unreadThreshold" format="integer" />
+    </declare-styleable>
+
+
+    <declare-styleable name="BottomBarLayout">
+        <attr name="smoothScroll" format="boolean" />
+    </declare-styleable>
+
+
+    <declare-styleable name="IndexStickyView">
+        <attr name="sideBarTextColor" format="color" />
+        <attr name="sideBarFocusTextColor" format="color" />
+        <attr name="sideBarFocusBackgroundColor" format="color" />
+        <attr name="sideBarTextSize" format="dimension" />
+        <attr name="sideBarBackgroundColor" format="color" />
+        <attr name="sideBarTextSpace" format="dimension" />
+        <attr name="sideBarWidth" format="dimension" />
+    </declare-styleable>
+
+
+    <declare-styleable name="ViewfinderView">
+        <attr name="maskColor" format="color" />
+        <attr name="frameColor" format="color" />
+        <attr name="cornerColor" format="color" />
+        <attr name="laserColor" format="color" />
+        <attr name="resultPointColor" format="color" />
+        <attr name="labelText" format="string" />
+        <attr name="labelTextColor" format="color" />
+        <attr name="labelTextSize" format="dimension" />
+        <attr name="labelTextPadding" format="dimension" />
+        <attr name="labelTextLocation" format="enum">
+            <enum name="top" value="0" />
+            <enum name="bottom" value="1" />
+        </attr>
+        <attr name="showResultPoint" format="boolean" />
+        <attr name="frameWidth" format="dimension" />
+        <attr name="frameHeight" format="dimension" />
+        <attr name="gridColumn" format="integer" />
+        <attr name="gridHeight" format="dimension" />
+        <attr name="laserStyle" format="enum">
+            <enum name="none" value="0" />
+            <enum name="line" value="1" />
+            <enum name="grid" value="2" />
+        </attr>
+        <attr name="cornerRectWidth" format="dimension" />
+        <attr name="cornerRectHeight" format="dimension" />
+        <attr name="scannerLineMoveDistance" format="dimension" />
+        <attr name="scannerLineHeight" format="dimension" />
+        <attr name="frameLineWidth" format="dimension" />
+        <attr name="scannerAnimationDelay" format="integer" />
+        <attr name="frameRatio" format="float" />
+    </declare-styleable>
+
+
+    <declare-styleable name="BGASwipeItemLayout">
+        <attr name="bga_sil_swipeDirection" format="enum">
+            <enum name="left" value="0" />
+            <enum name="right" value="1" />
+        </attr>
+        <attr name="bga_sil_bottomMode" format="enum">
+            <enum name="pullOut" value="0" />
+            <enum name="layDown" value="1" />
+        </attr>
+        <attr name="bga_sil_springDistance" format="dimension" />
+        <attr name="bga_sil_swipeAble" format="boolean" />
+    </declare-styleable>
+
+
+    <declare-styleable name="SlidingItemMenuRecyclerView">
+        <attr name="itemScrollingEnabled" format="boolean" />
+        <attr name="itemScrollDuration" format="integer" />
+    </declare-styleable>
+
+
+    <declare-styleable name="CircleImageView">
+        <attr name="civ_border_width" format="dimension" />
+        <attr name="civ_border_color" format="color" />
+        <attr name="civ_border_overlay" format="boolean" />
+        <attr name="civ_circle_background_color" format="color" />
+    </declare-styleable>
+
+
+    <style name="dialog_trans_animation" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/anim_trans_in</item>
+        <item name="android:windowExitAnimation">@anim/anim_trans_out</item>
+    </style>
+
+
+    <declare-styleable name="ColorTextView">
+        <attr name="textviewType" format="string" />
+        <attr name="stringkey" format="string" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MryImageView">
+        <attr name="render" />
+    </declare-styleable>
+
+
+    <declare-styleable name="ItemSettings">
+        <attr name="title" format="string" />
+        <attr name="subTitle" format="string" />
+        <attr name="desc" format="string" />
+        <attr name="leftImage" format="reference" />
+        <attr name="rightImage" format="reference" />
+        <attr name="showLeftImage" format="boolean" />
+        <attr name="showRightImage" format="boolean" />
+        <attr name="showSubTitle" format="boolean" />
+        <attr name="showDesc" format="boolean" />
+        <attr name="leftImgRender" format="boolean" />
+        <attr name="rightImgRender" format="boolean" />
+        <attr name="itemDivider" format="boolean" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MryAlphaButton">
+        <attr name="mryTextStyle" />
+        <attr name="mryAlphaEnable" />
+        <attr name="render" />
+        <attr name="textKey" />
+        <attr name="hintKey" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MryRoundButton">
+        <attr name="mryBackgroundColor" />
+        <attr name="mryBorderColor" />
+        <attr name="mryBorderWidth" />
+        <attr name="mryIsRadiusAdjustBounds" />
+        <attr name="mryRadius" />
+        <attr name="mryRadiusTopLeft" />
+        <attr name="mryRadiusTopRight" />
+        <attr name="mryRadiusBottomLeft" />
+        <attr name="mryRadiusBottomRight" />
+        <attr name="mryButtonStyleStroke" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MultipleSelectionButton">
+        <attr name="ascv_unselectedTextColor" format="reference" />
+        <attr name="ascv_unselectedColor" format="reference" />
+        <attr name="ascv_selectedColor" format="reference" />
+        <attr name="ascv_selectedTextColor" format="reference" />
+        <attr name="ascv_items" format="reference" />
+        <attr name="ascv_values" format="reference" />
+        <attr name="ascv_equalWidth" format="boolean" />
+        <attr name="ascv_stretch" format="boolean" />
+        <attr name="ascv_defaultSelection" format="integer" />
+        <attr name="ascv_identifier" format="string" />
+    </declare-styleable>
+
+
+    <declare-styleable name="SettingsItem">
+        <attr name="mry_item_left_icon" format="reference" />
+        <attr name="mry_item_title" format="string" />
+        <attr name="mry_item_sub_title" format="string" />
+        <attr name="mry_item_desc_text" format="string" />
+        <attr name="mry_item_right_icon" format="reference" />
+        <attr name="mry_item_divider" format="boolean" />
+        <attr name="mry_item_div_line_padding_left" format="dimension" />
+    </declare-styleable>
+
+
+    <declare-styleable name="SwipeLayout">
+
+        <attr name="leftItemColors" format="reference" />
+        <attr name="leftItemIcons" format="reference" />
+        <attr name="rightItemColors" format="reference" />
+        <attr name="leftTextColors" format="reference" />
+        <attr name="leftIconColors" format="reference" />
+        <attr name="rightIconColors" format="reference" />
+        <attr name="rightTextColors" format="reference" />
+        <attr name="rightItemIcons" format="reference" />
+        <attr name="swipeItemWidth" format="dimension" />
+        <attr name="iconSize" format="dimension" />
+        <attr name="foregroundLayout" format="reference" />
+        <attr name="leftStrings" format="reference" />
+        <attr name="rightStrings" format="reference" />
+        <attr name="textSize" format="dimension" />
+        <attr name="textTopMargin" format="dimension" />
+        <attr name="customFont" format="string" />
+        <attr name="canFullSwipeFromLeft" format="boolean" />
+        <attr name="canFullSwipeFromRight" format="boolean" />
+        <attr name="autoHideSwipe" format="boolean" />
+        <attr name="onlyOneSwipe" format="boolean" />
+
+    </declare-styleable>
+
+
+    <declare-styleable name="SlidingLayout">
+        <attr name="background_view" format="reference" />
+        <attr name="sliding_mode" format="enum">
+            <enum name="both" value="0" />
+            <enum name="top" value="1" />
+            <enum name="bottom" value="2" />
+        </attr>
+        <attr name="sliding_pointer_mode" format="enum">
+            <enum name="one" value="0" />
+            <enum name="more" value="1" />
+        </attr>
+        <attr name="top_max" format="dimension" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MryTextView">
+        <attr name="mryTextStyle" />
+        <attr name="mryAlphaEnable" />
+        <attr name="render" />
+        <attr name="textKey" />
+        <attr name="hintKey" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MryEditText">
+        <attr name="mryTextStyle" />
+        <attr name="render" />
+        <attr name="textKey" />
+        <attr name="hintKey" />
+        <attr name="showClearButton" format="boolean" />
+        <attr name="clearButton" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MryAlphaImageView">
+        <attr name="useDefalutColorFilter" />
+    </declare-styleable>
+
+
+    <declare-styleable name="PasswordEditText">
+        <attr name="maxCount" format="integer" />
+        <attr name="circlePointColor" format="color" />
+        <attr name="circlePointRadius" format="dimension" />
+        <attr name="lineWidth" format="dimension" />
+        <attr name="lineColor" format="color" />
+        <attr name="rectCorners" format="dimension" />
+        <attr name="focusedColor" format="color" />
+        <attr name="marginEach" format="dimension" />
+        <attr name="rectBackground" format="color" />
+        <attr name="psdType" format="enum">
+            <enum name="circlePoint" value="0" />
+            <enum name="bottomLine" value="1" />
+        </attr>
+        <attr name="textVariationType" format="boolean" />
+        <attr name="showCursor" format="boolean" />
+        <attr name="cursorColor" format="color" />
+        <attr name="cursorWidth" format="dimension" />
+        <attr name="cursorHeight" format="dimension" />
+        <attr name="cursorFlashInterval" format="float" />
+    </declare-styleable>
+
+
+    <declare-styleable name="EmptyView">
+        <attr name="emptyText" format="string" />
+        <attr name="emptyTextColor" format="string" />
+        <attr name="emptyImage" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="RichTextView">
+        <attr name="needNumberShow" format="boolean" />
+        <attr name="needUrlShow" format="boolean" />
+        <attr name="richText" format="string" />
+        <attr name="topicList" format="reference" />
+        <attr name="nameList" format="reference" />
+        <attr name="atColor" format="color" />
+        <attr name="topicColor" format="color" />
+        <attr name="linkColor" format="color" />
+        <attr name="emojiSize" format="integer|reference" />
+        <attr name="emojiVerticalAlignment" format="integer|reference" />
+        <attr name="spanUrlCallBackListener" format="reference" />
+        <attr name="spanAtUserCallBackListener" format="reference" />
+        <attr name="spanTopicCallBackListener" format="reference" />
+        <attr name="spanCreateListener" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="CommFCArcView">
+        <attr name="bgColorKey" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="TagFlowLayout">
+        <attr name="max_select" format="integer" />
+        <attr name="tag_gravity">
+            <enum name="left" value="-1" />
+            <enum name="center" value="0" />
+            <enum name="right" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="AddPictureRecyclerView">
+        <attr name="max_count" format="integer" />
+        <attr name="move_enable" format="boolean" />
+        <attr name="nested_scroll_enable" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="ExpandableTextView">
+        <!--保留的行数-->
+        <attr name="ep_max_line" format="integer" />
+        <!--是否需要展开-->
+        <attr name="ep_need_expand" format="boolean" />
+        <!--是否需要收起 这个是建立在开启展开的基础上的-->
+        <attr name="ep_need_contract" format="boolean" />
+        <!--是否需要@用户 -->
+        <attr name="ep_need_mention" format="boolean" />
+        <!--是否需要对链接进行处理 -->
+        <attr name="ep_need_link" format="boolean" />
+        <!--是否需要动画-->
+        <attr name="ep_need_animation" format="boolean" />
+        <!--是否需要永远将展开或者收回放置在最后边-->
+        <attr name="ep_need_always_showright" format="boolean" />
+        <!--是否需要将连接转换成网页链接显示 默认为true-->
+        <attr name="ep_need_convert_url" format="boolean" />
+        <!--是否需要自定义规则-->
+        <attr name="ep_need_self" format="boolean" />
+        <!--收起的文案-->
+        <attr name="ep_contract_text" format="string" />
+        <!--展开的文案-->
+        <attr name="ep_expand_text" format="string" />
+        <!--展开的文字的颜色-->
+        <attr name="ep_expand_color" format="color" />
+        <!--收起的文字的颜色-->
+        <attr name="ep_contract_color" format="color" />
+        <!--在收回和展开前面添加的内容的字体颜色-->
+        <attr name="ep_end_color" format="color" />
+        <!--链接的文字的颜色-->
+        <attr name="ep_link_color" format="color" />
+        <!--@用户的文字的颜色-->
+        <attr name="ep_mention_color" format="color" />
+        <!--自定义规则的文字的颜色-->
+        <attr name="ep_self_color" format="color" />
+        <!--链接的图标-->
+        <attr name="ep_link_res" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MryLayout">
+        <attr name="android:maxWidth" />
+        <attr name="android:maxHeight" />
+        <attr name="android:minWidth" />
+        <attr name="android:minHeight" />
+        <attr name="mryBottomDividerHeight" format="dimension" />
+        <attr name="mryBottomDividerColor" format="color|reference" />
+        <attr name="mryBottomDividerInsetLeft" format="dimension" />
+        <attr name="mryBottomDividerInsetRight" format="dimension" />
+        <attr name="mryTopDividerHeight" format="dimension" />
+        <attr name="mryTopDividerColor" format="color|reference" />
+        <attr name="mryTopDividerInsetLeft" format="dimension" />
+        <attr name="mryTopDividerInsetRight" format="dimension" />
+        <attr name="mryLeftDividerWidth" format="dimension" />
+        <attr name="mryLeftDividerColor" format="color|reference" />
+        <attr name="mryLeftDividerInsetTop" format="dimension" />
+        <attr name="mryLeftDividerInsetBottom" format="dimension" />
+        <attr name="mryRightDividerWidth" format="dimension" />
+        <attr name="mryRightDividerColor" format="color|reference" />
+        <attr name="mryRightDividerInsetTop" format="dimension" />
+        <attr name="mryRightDividerInsetBottom" format="dimension" />
+        <attr name="mryRadius" />
+        <attr name="mryBorderColor" />
+        <attr name="mryBorderWidth" />
+        <attr name="mryOuterNormalColor" format="color|reference" />
+        <attr name="mryHideRadiusSide" format="enum">
+            <enum name="none" value="0" />
+            <enum name="top" value="1" />
+            <enum name="right" value="2" />
+            <enum name="bottom" value="3" />
+            <enum name="left" value="4" />
+        </attr>
+        <attr name="mryShowBorderOnlyBeforeL" format="boolean" />
+        <attr name="mryShadowElevation" format="dimension" />
+        <attr name="mryUseThemeGeneralShadowElevation" format="boolean" />
+        <attr name="mryShadowAlpha" format="float" />
+        <attr name="mryShadowColor" format="color" />
+        <attr name="mryOutlineInsetTop" format="dimension" />
+        <attr name="mryOutlineInsetLeft" format="dimension" />
+        <attr name="mryOutlineInsetRight" format="dimension" />
+        <attr name="mryOutlineInsetBottom" format="dimension" />
+        <attr name="mryOutlineExcludePadding" format="boolean" />
+    </declare-styleable>
+
+
+    <declare-styleable name="Banner">
+        <attr name="banner_loop_time" format="integer" />
+        <attr name="banner_auto_loop" format="boolean" />
+        <attr name="banner_infinite_loop" format="boolean" />
+
+        <!--RoundLinesIndicator、RectangleIndicator-->
+        <attr name="banner_indicator_height" format="dimension" />
+        <attr name="banner_indicator_radius" format="dimension" />
+
+        <!-- 以下为公用属性 -->
+        <attr name="banner_indicator_selected_width" format="dimension" />
+        <!--CircleIndicator-->
+        <attr name="banner_indicator_normal_width" format="dimension" />
+        <attr name="banner_indicator_space" format="dimension" />
+
+        <attr name="banner_indicator_normal_color" format="reference|color" />
+        <attr name="banner_indicator_selected_color" format="reference|color" />
+        <attr name="banner_indicator_margin" format="dimension" />
+        <attr name="banner_indicator_marginLeft" format="dimension" />
+        <attr name="banner_indicator_marginTop" format="dimension" />
+        <attr name="banner_indicator_marginRight" format="dimension" />
+        <attr name="banner_indicator_marginBottom" format="dimension" />
+
+        <attr name="banner_indicator_gravity" format="enum">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+
+        <attr name="banner_orientation">
+            <enum name="horizontal" value="0" />
+            <enum name="vertical" value="1" />
+        </attr>
+
+        <attr name="banner_radius" format="dimension" />
+
+        <!--设置需要圆角的方向，不设置默认全部设置-->
+        <attr name="banner_round_top_left" format="boolean" />
+        <attr name="banner_round_top_right" format="boolean" />
+        <attr name="banner_round_bottom_left" format="boolean" />
+        <attr name="banner_round_bottom_right" format="boolean" />
+
+    </declare-styleable>
+
+
+    <declare-styleable name="DrawableIndicator">
+        <attr name="normal_drawable" format="reference" />
+        <attr name="selected_drawable" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="GesturePasswordView">
+        <attr name="pointRadius" format="dimension" />
+        <attr name="pointNormalColor" format="color" />
+        <attr name="pointSelectColor" format="color" />
+        <attr name="pointErrorColor" format="color" />
+        <attr name="capturePointRange" format="float" />
+
+        <attr name="pointWrapperCircleRadius" format="dimension" />
+        <attr name="pointWrapperCircleNormalColor" format="color" />
+        <attr name="pointWrapperCircleSelectColor" format="color" />
+        <attr name="pointWrapperCircleErrorColor" format="color" />
+
+        <attr name="linkLineColor" format="color" />
+        <attr name="linkLineWidth" format="dimension" />
+
+        <attr name="minLinkCount" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="AppTextView">
+        <attr name="textKey" />
+        <attr name="hintKey" />
+        <attr name="textColorValue" format="color"/>
+        <attr name="hintColorValue" format="color"/>
+    </declare-styleable>
+
+
+    <attr name="SpinKitViewStyle" format="reference" />
+
+    <declare-styleable name="SpinKitView">
+        <attr name="SpinKit_Style">
+            <enum name="RotatingPlane" value="0" />
+            <enum name="DoubleBounce" value="1" />
+            <enum name="Wave" value="2" />
+            <enum name="WanderingCubes" value="3" />
+            <enum name="Pulse" value="4" />
+            <enum name="ChasingDots" value="5" />
+            <enum name="ThreeBounce" value="6" />
+            <enum name="Circle" value="7" />
+            <enum name="CubeGrid" value="8" />
+            <enum name="FadingCircle" value="9" />
+            <enum name="FoldingCube" value="10" />
+            <enum name="RotatingCircle" value="11" />
+            <enum name="MultiplePulse" value="12" />
+            <enum name="PulseRing" value="13" />
+            <enum name="MultiplePulseRing" value="14" />
+        </attr>
+        <attr name="SpinKit_Color" format="color" />
+    </declare-styleable>
+
+</resources>

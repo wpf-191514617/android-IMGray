@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <RelativeLayout
+        android:id="@+id/rlContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <im.rightkinghts.ui.hviews.MryImageView
+            android:id="@+id/ivRedPoint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="32dp"
+            android:src="@mipmap/iv_chat_fc_red_point" />
+
+        <LinearLayout
+            android:id="@+id/llInfoLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="83dp"
+            android:layout_marginTop="11dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvUserName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxEms="5"
+                    android:maxLines="1"
+                    android:textColor="#000000"
+                    android:textSize="15sp"
+                    tools:text="爱我就大大" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvInteractiveType"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="6dp"
+                    android:textColor="#BDCBD3"
+                    android:textSize="14sp"
+                    tools:text="关注了你" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal">
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    android:maxEms="8"
+                    android:maxLines="1"
+                    android:textColor="#999999"
+                    android:textSize="14sp"
+                    tools:text="还好有你在" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvLike"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawableLeft="@mipmap/iv_chat_fc_like"
+                    android:drawablePadding="5dp"
+                    android:textColor="#666666"
+                    android:textSize="16sp"
+                    android:visibility="gone"
+                    tools:text="+ 1" />
+            </LinearLayout>
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:textColor="#C1C1C1"
+                android:textSize="12sp"
+                tools:text="1小时前" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llBody"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="40dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/llFcInfo"
+                android:layout_width="111dp"
+                android:layout_height="66dp"
+                android:gravity="center"
+                android:paddingLeft="10dp"
+                android:paddingTop="14dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="14dp">
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvFcInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="#999999"
+                    android:textSize="13sp"
+                    android:visibility="visible"
+                    tools:text="生活的无奈只能堕落在云所以打火机都会觉得梦" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/llAttention"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:background="@mipmap/iv_chat_fc_attention_bg"
+                android:gravity="center"
+                android:visibility="gone">
+
+                <im.rightkinghts.ui.hviews.MryImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:background="@mipmap/iv_chat_fc_attenti" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginLeft="4dp"
+                    android:text="关注"
+                    android:textColor="#2BA9F8"
+                    android:textSize="12sp"
+                    tools:text="关注" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/llMutual"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:background="@mipmap/iv_chat_fc_mutual_bg"
+                android:gravity="center"
+                android:visibility="gone">
+
+                <im.rightkinghts.ui.hviews.MryImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:background="@mipmap/iv_chat_fc_mutual" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginLeft="4dp"
+                    android:text="已互关"
+                    android:textColor="#D1D1D1"
+                    android:textSize="12sp"
+                    tools:text="已互关" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:id="@+id/line"
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:layout_alignLeft="@id/llInfoLayout"
+            android:layout_alignParentBottom="true"
+            android:background="#DEDEDE" />
+
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="70dp"
+        android:orientation="horizontal"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp">
+
+        <im.rightkinghts.ui.hviews.MryImageView
+            android:id="@+id/iv"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@mipmap/ic_bank_card_circle" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12.5dp"
+            android:layout_marginLeft="12.5dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvBankNameAndNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                app:render="true"
+                tools:text="招商银行（3452）" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvBankLimitMoney"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:textSize="13sp"
+                tools:text="此卡单日充值限额3000元" />
+
+        </LinearLayout>
+
+        <im.rightkinghts.ui.hviews.MryAlphaImageView
+            android:id="@+id/ivSelect"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12.5dp"
+            android:layout_marginLeft="12.5dp"
+            android:src="@drawable/list_check"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <im.rightkinghts.ui.cells.DividerCell
+        android:layout_width="match_parent"
+        android:layout_height="0.2dp"
+        android:layout_marginLeft="62.5dp" />
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+D:/WorkSpace/AndroidPro/Android-IMGray/HMessagesPrj/build/intermediates/ndkBuild/devDebug/obj/local/arm64-v8a/objs-debug/voip/./webrtc_dsp/modules/audio_processing/vad/gmm.o: \
+  D:\WorkSpace\AndroidPro\Android-IMGray\HMessagesPrj\jni\libtgvoip\.\webrtc_dsp\modules\audio_processing\vad\gmm.cc \
+  D:\WorkSpace\AndroidPro\Android-IMGray\HMessagesPrj\jni\libtgvoip\webrtc_dsp\modules\audio_processing\vad\gmm.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\math.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\__config
+
+D:\WorkSpace\AndroidPro\Android-IMGray\HMessagesPrj\jni\libtgvoip\webrtc_dsp\modules\audio_processing\vad\gmm.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\math.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\__config:

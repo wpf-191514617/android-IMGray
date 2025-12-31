@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    android:background="@color/white"
+    android:scrollbars="none"
+    tools:ignore="ScrollViewSize">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textSize="27sp"
+            android:visibility="gone"
+            app:mryTextStyle="bold"
+            app:render="true"
+            app:textKey="ImprovePersonalInformation"
+            tools:text="@string/ImprovePersonalInformation" />
+
+        <FrameLayout
+            android:id="@+id/containerAvatar"
+            android:layout_width="94dp"
+            android:layout_height="94dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="35dp"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:id="@+id/containerCamera"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivCamera"
+                    android:layout_width="94dp"
+                    android:layout_height="94dp"
+                    android:src="@mipmap/icon_create_group_camera" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvCamera"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:text="@string/UploadYouAvatar"
+                    android:textSize="12sp"
+                    android:visibility="gone"
+                    app:mryTextStyle="bold"
+                    app:textKey="UploadYouAvatar" />
+
+            </LinearLayout>
+
+            <im.rightkinghts.ui.components.BackupImageView
+                android:id="@+id/ivAvatar"
+                android:layout_width="94dp"
+                android:layout_height="94dp"
+                android:layout_gravity="center" />
+
+            <im.rightkinghts.ui.components.RadialProgressView
+                android:id="@+id/ivAvatarProgress"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/containerGenderSelect"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="30dp"
+            android:gravity="center_vertical"
+            android:minHeight="37dp"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/containerMale"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="15dp"
+                android:gravity="center"
+                android:minWidth="82dp"
+                android:orientation="horizontal"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp">
+
+                <ImageView
+                    android:id="@+id/ivMale"
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:layout_marginEnd="10dp"
+                    android:src="@mipmap/ic_change_info_male" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvMale"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    app:mryTextStyle="bold"
+                    app:textKey="PassportMale"
+                    tools:text="@string/PassportMale" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/containerFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="15dp"
+                android:gravity="center"
+                android:minWidth="82dp"
+                android:orientation="horizontal"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp">
+
+                <ImageView
+                    android:id="@+id/ivFemale"
+                    android:layout_width="13dp"
+                    android:layout_height="17dp"
+                    android:layout_marginEnd="10dp"
+                    android:src="@mipmap/ic_change_info_female" />
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvFemale"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    app:mryTextStyle="bold"
+                    app:textKey="PassportFemale"
+                    tools:text="@string/PassportFemale" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_40"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:paddingStart="16dp"
+            android:background="@drawable/shape_f7f7fc_r10"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@mipmap/icon_nickname"
+                android:layout_gravity="center_vertical"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="30dp"
+                android:text="@string/NicknameTips"
+                android:textSize="@dimen/dp_16"
+                android:textColor="#A4A4A4" />
+
+            <im.rightkinghts.ui.hviews.MryEditText
+                android:id="@+id/etNickName"
+                android:layout_width="260dp"
+                android:layout_height="55dp"
+                android:layout_marginEnd="40dp"
+                android:layout_weight="1"
+                android:layout_gravity="center_vertical|end"
+                android:background="@null"
+                android:gravity="center_vertical|end"
+                android:imeOptions="actionNext"
+                android:singleLine="true"
+                android:textSize="15sp"
+                app:hintKey="PleaseEnterNickName"
+                app:mryTextStyle="mono"
+                app:render="true"
+                tools:hint="@string/PleaseEnterNickName" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/selectSexParent"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:paddingStart="16dp"
+            android:background="@drawable/shape_f7f7fc_r10"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:visibility="visible">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@mipmap/icon_xingbie"
+                android:layout_gravity="center_vertical"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="30dp"
+                android:layout_gravity="center_vertical"
+                android:gravity="center_vertical"
+                android:layout_weight="1"
+                android:text="@string/PleaseSelectGender"
+                android:textColor="#A4A4A4"
+                android:textSize="@dimen/dp_16" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvSelectSex"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:layout_gravity="center_vertical|end"
+                android:minHeight="55dp"
+                android:layout_marginEnd="40dp"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/ivSex"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="@dimen/dp_16"
+                android:src="@mipmap/icon_arrow_right" />
+
+        </FrameLayout>
+
+
+        <FrameLayout
+            android:id="@+id/selectDataOfBirthParent"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:paddingStart="16dp"
+            android:background="@drawable/shape_f7f7fc_r10"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:visibility="visible">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@mipmap/icon_shengri"
+                android:layout_gravity="center_vertical"/>
+
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="30dp"
+                android:layout_gravity="end|center_vertical"
+                android:gravity="center_vertical"
+                android:hint="@string/PleaseSelectDateOfBirth"
+                android:text="@string/PleaseSelectDateOfBirth"
+                android:textSize="@dimen/dp_16"
+                android:textColor="#A4A4A4" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvSelectDateOfBirth"
+                android:layout_width="200dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginEnd="40dp"
+                android:gravity="end|center_vertical"
+                android:minHeight="55dp"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/ivMore"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="@dimen/dp_16"
+                android:src="@mipmap/icon_arrow_right" />
+
+        </FrameLayout>
+
+
+        <im.rightkinghts.ui.hviews.MryRoundButton
+            android:id="@+id/btnDone"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginTop="25dp"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:enabled="false"
+            android:textSize="15sp"
+            app:mryIsRadiusAdjustBounds="true"
+            app:mryBackgroundColor="#002DE3"
+            app:mryRadius="@dimen/dp_8"
+            app:mryTextStyle="mono"
+            app:textKey="Done"
+            tools:text="@string/Done" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:minHeight="80dp" />
+
+    </LinearLayout>
+
+</ScrollView>

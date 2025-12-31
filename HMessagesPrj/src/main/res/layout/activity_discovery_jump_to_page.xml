@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.dragView.DragHelperFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dragHelperFrameLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/containerWebView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/video_view"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </FrameLayout>
+
+    <include layout="@layout/include_descovery_jump_page_guide" />
+
+    <im.rightkinghts.ui.hviews.dragView.DragHelperFrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0000"
+        android:id="@+id/dhfMenu">
+
+
+    <im.rightkinghts.ui.hviews.MryLinearLayout
+        android:id="@+id/containerMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="50dp"
+        android:background="#90000000"
+        android:minWidth="80dp"
+        android:minHeight="32dp"
+        android:orientation="horizontal"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        app:mryBorderColor="#ffffff"
+        app:mryBorderWidth="0.5dp"
+        app:mryRadius="16dp">
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical">
+
+            <im.rightkinghts.ui.components.RadialProgressView
+                android:id="@+id/progressView"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+            <im.rightkinghts.ui.hviews.MryAlphaImageView
+                android:id="@+id/ivShowMenuDialog"
+                android:layout_width="30dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:padding="4dp"
+                android:src="@mipmap/game_play_icon_drag" />
+
+        </FrameLayout>
+
+        <View
+            android:layout_width="0.5dp"
+            android:layout_height="19dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="11dp"
+            android:layout_marginRight="11dp"
+            android:background="#ffffff" />
+
+        <im.rightkinghts.ui.hviews.MryAlphaImageView
+            android:id="@+id/ivClose"
+            android:layout_width="30dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:padding="3dp"
+            android:src="@mipmap/game_play_icon_show_menu" />
+
+    </im.rightkinghts.ui.hviews.MryLinearLayout>
+    </im.rightkinghts.ui.hviews.dragView.DragHelperFrameLayout>
+
+    <ImageView
+        android:id="@+id/img_refresh"
+        android:layout_width="68dp"
+        android:layout_height="68dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="@dimen/dp_5"
+        android:layout_marginBottom="96dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/icon_refresh_web" />
+
+</im.rightkinghts.ui.hviews.dragView.DragHelperFrameLayout>

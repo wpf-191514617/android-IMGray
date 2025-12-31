@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/rl_tab_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_bg_fc_tab">
+
+        <com.tablayout.SlidingTabLayout
+            android:id="@+id/tabLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_45"
+            android:layout_centerHorizontal="true"
+            android:background="#FFFDFDFD"
+            tl:tl_divider_color="@android:color/transparent"
+            tl:tl_indicator_color="#FFF5DAB9"
+            tl:tl_indicator_corner_radius="12dp"
+            tl:tl_indicator_end_color="#FFFABB6F"
+            tl:tl_indicator_height="23dp"
+            tl:tl_indicator_margin_bottom="11dp"
+            tl:tl_indicator_margin_top="11dp"
+            tl:tl_indicator_style="BLOCK"
+            tl:tl_indicator_width="50dp"
+            tl:tl_tab_padding="16dp"
+            tl:tl_textBold="NONE"
+            tl:tl_textNormalSize="16sp"
+            tl:tl_textSelectColor="@color/white"
+            tl:tl_textUnSelectColor="#FF666666" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:layout_below="@id/tabLayout"
+            android:background="#ffe4e4e4" />
+
+    </RelativeLayout>
+
+    <im.rightkinghts.ui.hviews.NoScrollViewPager
+        android:id="@+id/viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/rl_tab_container" />
+
+    <View
+        android:layout_width="match_parent"
+        android:background="#ffe4e4e4"
+        android:layout_height="1px"/>
+
+</RelativeLayout>

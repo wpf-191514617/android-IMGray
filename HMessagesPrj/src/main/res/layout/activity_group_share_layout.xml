@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/fl_title_bar_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/rl_title_bar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/rl_back"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/iv_back"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/ic_back" />
+            </RelativeLayout>
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="@string/GroupSharing"
+                android:textColor="@color/white"
+                app:mryTextStyle="bold"
+                app:textKey="GroupSharing" />
+        </RelativeLayout>
+
+    </FrameLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <include layout="@layout/mc_share_view" />
+
+            <im.rightkinghts.ui.hviews.MryLinearLayout
+                android:id="@+id/ll_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="80dp"
+                android:layout_marginRight="20dp"
+                android:background="@color/white"
+                android:orientation="vertical"
+                app:mryGeneralShadowAlpha="0.5"
+                app:mryGeneralShadowElevation="5dp"
+                app:mryRadius="7.5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:elevation="@dimen/dp_1"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingLeft="30dp"
+                    android:paddingRight="30dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="31dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <im.rightkinghts.ui.components.BackupImageView
+                            android:id="@+id/bivGroupAvatar"
+                            android:layout_width="54dp"
+                            android:layout_height="54dp"
+                            android:layout_marginLeft="@dimen/dp_10"
+                            android:src="@mipmap/ic_logo" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="12dp"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:id="@+id/tvGroupNameParent"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <im.rightkinghts.ui.hviews.MryTextView
+                                    android:id="@+id/tvGroupName"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:ellipsize="end"
+                                    android:singleLine="true"
+                                    android:textColor="#333333"
+                                    android:textSize="16sp"
+                                    tools:text="aspefgpsafgpjaspdjfpoasjfpjsaljdflaspefgpsafgpjaspdjfpoasjfpjsaljdfl" />
+
+                                <im.rightkinghts.ui.hviews.MryTextView
+                                    android:id="@+id/tvGroupNumber"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="5dp"
+                                    android:text="(285人)"
+                                    android:textColor="#999999"
+                                    android:textSize="14sp" />
+                            </LinearLayout>
+
+                            <im.rightkinghts.ui.hviews.MryTextView
+                                android:id="@+id/tvGroupMembers"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="群号：lz10291"
+                                android:textColor="@color/color_text_999999"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/ivGroupQrCode"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="20dp"
+                            android:adjustViewBounds="true"
+                            android:scaleType="fitStart" />
+
+                        <ProgressBar
+                            android:id="@+id/progress_bar"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true" />
+
+                    </RelativeLayout>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="31dp"
+                    android:layout_marginBottom="41dp"
+                    android:orientation="horizontal"
+                    android:paddingLeft="23dp"
+                    android:paddingRight="23dp">
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvSave"
+                        android:layout_width="0dp"
+                        android:layout_height="47dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_rect_round_gray"
+                        android:gravity="center"
+                        android:text="@string/GroupSave"
+                        android:textColor="#333333" />
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvShareQrCode"
+                        android:layout_width="0dp"
+                        android:layout_height="47dp"
+                        android:layout_marginLeft="17dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_rect_round_blue"
+                        android:gravity="center"
+                        android:text="@string/GroupShareChat"
+                        android:textColor="#FFFFFF" />
+                </LinearLayout>
+            </im.rightkinghts.ui.hviews.MryLinearLayout>
+        </FrameLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

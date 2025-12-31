@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="68dp"
+    android:orientation="horizontal">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <im.rightkinghts.ui.cells.SessionCell
+            android:id="@+id/sessionCell"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+    </RelativeLayout>
+
+
+    <FrameLayout
+        android:layout_width="1000dp"
+        android:layout_height="match_parent">
+
+        <!-- Put your menu items here. The first one will be shown at the horizontal start. -->
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/color_item_menu_red_fd7373">
+
+            <TextView
+                android:id="@+id/btnDelete"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/Delete"
+                android:textColor="@android:color/white"
+                android:textSize="16sp" />
+        </FrameLayout>
+
+
+    </FrameLayout>
+</LinearLayout>

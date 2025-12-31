@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="155dp"
+    android:background="@color/transparent">
+
+    <View
+        android:id="@+id/view1"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_alignParentRight="true" />
+
+    <View
+        android:id="@+id/view2"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_alignParentLeft="true" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="155dp"
+        android:layout_toLeftOf="@+id/view1"
+        android:layout_toRightOf="@+id/view2"
+        android:background="@drawable/friends_circle_pop_bg"
+        android:orientation="vertical">
+
+        <im.rightkinghts.ui.components.ColorTextView
+            android:id="@+id/pop_1"
+            android:layout_width="match_parent"
+            android:layout_height="51dp"
+            android:drawableLeft="@drawable/fc_pop_shield"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:paddingLeft="22dp"
+
+            android:text="@string/provicy_other_fc_item"
+            android:textColor="#ff222222"
+            app:stringkey="provicy_other_fc_item"
+            android:textSize="15sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#EBEBEB" />
+
+        <im.rightkinghts.ui.components.ColorTextView
+            android:id="@+id/pop_2"
+            android:layout_width="match_parent"
+            android:layout_height="51dp"
+            android:drawableLeft="@drawable/fc_pop_shield_all"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:paddingLeft="22dp"
+            android:text="@string/fc_no_look_theyfc"
+            app:stringkey="fc_no_look_theyfc"
+            android:textColor="#ff222222"
+            android:textSize="15sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#EBEBEB" />
+
+        <im.rightkinghts.ui.components.ColorTextView
+            android:id="@+id/pop_3"
+            android:layout_width="match_parent"
+            android:layout_height="51dp"
+            android:drawableLeft="@drawable/fc_pop_report"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:paddingLeft="22dp"
+            android:text="@string/ReportChat"
+            app:stringkey="ReportChat"
+            android:textColor="#ff222222"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+</RelativeLayout>

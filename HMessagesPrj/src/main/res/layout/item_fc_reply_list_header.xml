@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/dp_18">
+
+    <View
+        android:id="@+id/view_divider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_7"
+        android:layout_below="@id/txt_parent_comment"
+        android:background="@color/color_FFDFE4ED" />
+
+    <im.rightkinghts.ui.components.BackupImageView
+        android:id="@+id/iv_user_avatar"
+        android:layout_width="@dimen/dp_35"
+        android:layout_height="@dimen/dp_35"
+        android:layout_marginStart="@dimen/dp_20"
+        android:background="@drawable/shape_bg_item_fc_detail_user_avatar"
+        android:scaleType="centerCrop" />
+
+
+    <im.rightkinghts.ui.hui.friendscircle_v1.view.richtext.RichTextView
+        android:id="@+id/txt_parent_comment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/iv_user_avatar"
+        android:layout_alignStart="@id/tv_user_name"
+        android:layout_alignEnd="@id/btn_like"
+        android:layout_marginTop="@dimen/dp_8"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:textColor="@color/black"
+        android:textSize="@dimen/sp_16"
+        app:textviewType="label" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/btn_like"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/tv_user_name"
+        android:layout_alignBottom="@id/tv_user_name"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:drawableStart="@drawable/selector_item_fc_detail_reply_like"
+        android:drawablePadding="@dimen/dp_4"
+        android:gravity="center_vertical"
+        android:text="0"
+        android:textColor="@color/color_FFBEBEBE"
+        android:textSize="@dimen/sp_13" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tv_publish_time"
+        android:layout_width="wrap_content"
+        android:layout_height="17dp"
+        android:layout_alignStart="@id/tv_user_name"
+        android:layout_alignBottom="@id/iv_user_avatar"
+        android:gravity="start|bottom"
+        android:textColor="@color/color_FFC6C6C6"
+        android:textSize="12sp" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tv_user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_21"
+        android:layout_alignTop="@id/iv_user_avatar"
+        android:layout_marginStart="@dimen/dp_12"
+        android:layout_toEndOf="@id/iv_user_avatar"
+        android:gravity="top|start"
+        android:textColor="@color/color_999999"
+        android:textSize="@dimen/sp_15" />
+
+
+</RelativeLayout>

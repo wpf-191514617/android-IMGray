@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:maxWidth="420dp"
+    android:orientation="vertical">
+
+
+    <im.rightkinghts.ui.hviews.MryLinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:background="@color/window_background_white"
+        app:mryRadius="@dimen/dp_16">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp">
+
+            <ImageView
+                android:id="@+id/iv_back"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="20dp"
+                android:src="@mipmap/ic_close_x"
+                app:tint="@color/text_primary_color" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:textColor="@color/color_text_black_000000"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="@string/PayPassword" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tvAction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_4"
+            android:layout_marginEnd="@dimen/dp_20"
+            android:gravity="center"
+            android:text="Withdraw to bank card"
+            android:textColor="@color/text_descriptive_color"
+            android:textSize="@dimen/sp_14" />
+
+        <TextView
+            android:id="@+id/tvAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_8"
+            android:layout_marginEnd="@dimen/dp_20"
+            android:gravity="center"
+            android:text="$100"
+            android:textColor="@color/text_primary_color"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:typeface="monospace" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:layout_marginStart="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_20"
+            android:layout_marginEnd="@dimen/dp_20"
+            android:background="@color/divider" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_15"
+            android:layout_marginEnd="@dimen/dp_20"
+            android:orientation="horizontal">
+
+            <im.rightkinghts.ui.components.AppTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/dp_20"
+                android:textColor="@color/text_descriptive_color"
+                android:textSize="@dimen/sp_12"
+                app:textKey="ServiceCharges"
+                tools:text="@string/ServiceCharges" />
+
+
+            <TextView
+                android:id="@+id/tvService"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_weight="1"
+                android:gravity="right"
+                android:text="1.00 USD"
+                android:textColor="@color/text_primary_color"
+                android:textSize="@dimen/sp_12"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_20"
+            android:layout_marginTop="@dimen/dp_15"
+            android:layout_marginEnd="@dimen/dp_20"
+            android:orientation="horizontal">
+
+            <im.rightkinghts.ui.components.AppTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/dp_20"
+                android:textColor="@color/text_descriptive_color"
+                android:textSize="@dimen/sp_12"
+                app:textKey="Rate"
+                tools:text="@string/Rate" />
+
+
+            <TextView
+                android:id="@+id/tvRate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_weight="1"
+                android:gravity="right"
+                android:text="0.10%"
+                android:textColor="@color/text_primary_color"
+                android:textSize="@dimen/sp_12"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+
+        <include layout="@layout/payment_password_edit_layout" />
+
+
+        <im.rightkinghts.ui.components.AppTextView
+            android:id="@+id/tv_forgot_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_margin="@dimen/dp_16"
+            android:lines="2"
+            android:gravity="center"
+            android:text="@string/ForgotPassword"
+            android:textColor="@color/text_blue_color"
+            android:textSize="@dimen/sp_12"
+            app:textKey="ForgotPassword" />
+    </im.rightkinghts.ui.hviews.MryLinearLayout>
+
+
+    <im.rightkinghts.ui.components.RecyclerListView
+        android:id="@+id/keyboardList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:paddingBottom="@dimen/dp_20"
+        android:background="@color/window_background_white"
+        android:paddingStart="@dimen/dp_4"
+        android:paddingEnd="@dimen/dp_4" />
+
+</LinearLayout>

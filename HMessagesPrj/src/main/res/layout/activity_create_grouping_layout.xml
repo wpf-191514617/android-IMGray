@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/ll_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:layout_width="match_parent"
+            android:layout_height="47dp"
+            android:gravity="center_vertical"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"
+            android:text="@string/GroupingNameTitle"
+            android:textColor="#ffa7a7a7"
+            android:textSize="15sp"
+            app:textKey="GroupingNameTitle" />
+
+        <FrameLayout
+            android:id="@+id/fl_group_name"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="@color/white"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp">
+
+            <im.rightkinghts.ui.hviews.MryEditText
+                android:id="@+id/et_group_name"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:gravity="center_vertical"
+                android:hint="@string/EmptyGroupingNameTips"
+                android:maxLines="1"
+                android:paddingRight="15dp"
+                android:singleLine="true"
+                android:textSize="16sp"
+                app:hintKey="EmptyGroupingNameTips"
+                app:render="true" />
+
+            <ImageView
+                android:id="@+id/iv_clear"
+                android:layout_width="24dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="right"
+                android:scaleType="centerInside"
+                android:src="@mipmap/ic_clear_round"
+                android:visibility="invisible" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="47dp"
+            android:gravity="center_vertical"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"
+            android:text="分组成员"
+            android:textColor="#ffa7a7a7"
+            android:textSize="15sp" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_add_user"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:drawableLeft="@mipmap/ic_add_round"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp"
+            android:text="@string/GroupAddMembers"
+            android:textColor="#FF268CFF"
+            android:textSize="16sp"
+            app:textKey="GroupAddMembers" />
+
+
+        <im.rightkinghts.ui.components.RecyclerListView
+            android:id="@+id/rv_users"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp" />
+    </LinearLayout>
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tv_char"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:textSize="50dp"
+        app:render="true" />
+
+    <im.rightkinghts.ui.hviews.sidebar.SideBar
+        android:id="@+id/sideBar"
+        android:layout_width="35dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true" />
+
+    <LinearLayout
+        android:id="@+id/ll_not_support_emoji_tips"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginLeft="6dp"
+        android:layout_marginRight="6dp"
+        android:background="@color/white"
+        android:clickable="true"
+        android:elevation="3dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@mipmap/ic_not_support_emoji" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="7.5dp"
+            android:text="@string/NotSupportEmojiTips"
+            android:textSize="15sp"
+            app:render="true"
+            app:textKey="NotSupportEmojiTips" />
+    </LinearLayout>
+
+</RelativeLayout>

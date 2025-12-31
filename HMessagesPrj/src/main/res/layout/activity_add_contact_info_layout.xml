@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<im.rightkinghts.ui.hviews.sliding.SlidingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/selector_grey"
+    android:descendantFocusability="blocksDescendants"
+    android:fillViewport="true"
+    android:orientation="vertical">
+
+    <!-- android:descendantFocusability="blocksDescendant"-->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/llInfoLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:paddingBottom="19dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="17dp"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <im.rightkinghts.ui.components.BackupImageView
+                        android:id="@+id/avatarImage"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_gravity="center_vertical" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <im.rightkinghts.ui.hviews.MryTextView
+                                android:id="@+id/mryNameView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="10dp"
+                                android:layout_weight="1"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:singleLine="true"
+                                android:textSize="15sp"
+                                app:render="true"
+                                tools:text="dg" />
+
+                            <ImageView
+                                android:id="@+id/ivGender"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:scaleType="centerInside"
+                                android:src="@mipmap/ic_male"
+                                android:visibility="gone" />
+                        </LinearLayout>
+
+                        <im.rightkinghts.ui.hviews.MryTextView
+                            android:id="@+id/tv_update_time"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="5dp"
+                            android:textColor="@color/color_text_999999"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <FrameLayout
+                    android:id="@+id/flReplyLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_20"
+                    android:background="@drawable/shape_rect_round_gray"
+                    android:paddingLeft="12dp"
+                    android:paddingTop="12dp"
+                    android:paddingRight="6dp"
+                    android:paddingBottom="21dp"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/tvReplyText"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <im.rightkinghts.ui.components.RecyclerListView
+                        android:id="@+id/rcvReplyList"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginBottom="30dp"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tvReplyButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom"
+                        android:paddingTop="5dp"
+                        android:paddingRight="5dp"
+                        android:paddingBottom="5dp"
+                        android:text="回复"
+                        android:textColor="#ff5080b5"
+                        android:textSize="15sp"
+                        android:visibility="gone" />
+
+                </FrameLayout>
+
+            </LinearLayout>
+
+            <im.rightkinghts.ui.hcells.MryDividerCell
+                android:layout_width="match_parent"
+                android:layout_height="1px"
+                android:layout_marginLeft="16dp" />
+
+            <im.rightkinghts.ui.hviews.MryTextView
+                android:id="@+id/tvNoteSettingView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_56"
+                android:background="@color/white"
+                android:drawableRight="@mipmap/icon_arrow_right"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/dp_16"
+                android:paddingRight="@dimen/dp_16"
+                android:visibility="gone"
+                app:render="true"
+                app:textKey="SetGroupingAndRemarks"
+                tools:text="@string/SetGroupingAndRemarks" />
+
+            <RelativeLayout
+                android:id="@+id/rlBioSettingView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@color/white"
+                android:gravity="center_vertical"
+                android:minHeight="55dp"
+                android:orientation="horizontal"
+                android:paddingLeft="16dp"
+                android:paddingTop="10dp"
+                android:paddingRight="16dp"
+                android:paddingBottom="10dp">
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvBioDesc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/UserBio"
+                    android:textColor="#CCCCCC"
+                    android:textSize="15sp"
+                    app:render="true" />
+
+                <TextView
+                    android:id="@+id/tvBioText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginLeft="10dp"
+                    android:layout_toRightOf="@id/tvBioDesc"
+                    android:ellipsize="end"
+                    android:gravity="right"
+                    android:lineSpacingExtra="3dp"
+                    android:maxLines="2"
+                    android:singleLine="true"
+                    android:textSize="14sp"
+                    tools:text="会计师的开发建瓯结构胶哦is京东方会计师的开发建瓯结构胶哦is京东方会计师的开发建瓯结构胶哦is京东方" />
+
+            </RelativeLayout>
+
+            <im.rightkinghts.ui.hcells.MryDividerCell
+                android:layout_width="match_parent"
+                android:layout_height="1px"
+                android:layout_marginLeft="16dp" />
+
+            <LinearLayout
+                android:id="@+id/llOriginalView"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@color/white"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp">
+
+                <im.rightkinghts.ui.hviews.MryTextView
+                    android:id="@+id/tvOriginalDesc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="来源"
+                    android:textSize="15sp"
+                    app:render="true" />
+
+                <TextView
+                    android:id="@+id/tvOriginalText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="40dp"
+                    android:gravity="end"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvAddContactStatus"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="@string/AddFriends"
+                android:textColor="#238AFF"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</im.rightkinghts.ui.hviews.sliding.SlidingLayout>

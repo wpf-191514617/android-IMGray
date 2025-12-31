@@ -1,0 +1,17 @@
+
+
+package im.rightkinghts.messenger;
+
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+
+public class RefererReceiver extends BroadcastReceiver {
+    public void onReceive(Context context, Intent intent) {
+        try {
+            MessagesController.getInstance(UserConfig.selectedAccount).setReferer(intent.getExtras().getString("referrer"));
+        } catch (Exception ignore) {
+
+        }
+    }
+}

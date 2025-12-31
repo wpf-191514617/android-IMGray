@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ViewStub
+        android:id="@+id/viewStub_location"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/btn_reply"
+        android:layout_alignBottom="@id/btn_reply"
+        android:layout_alignParentStart="true"
+        android:layout_marginEnd="@dimen/dp_8"
+        android:layout_toStartOf="@id/btn_like"
+        android:layout="@layout/layout_item_fc_detail_location" />
+
+
+    <ViewStub
+        android:id="@+id/viewStub_reply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btn_reply"
+        android:layout_marginTop="@dimen/dp_16" />
+
+    <im.rightkinghts.ui.hui.friendscircle_v1.view.flowLayout.TagFlowLayout
+        android:id="@+id/view_topics"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_18"
+        android:visibility="gone"
+        app:max_select="1"
+        app:tag_gravity="left" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/btn_reply"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view_topics"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="@dimen/dp_16"
+        android:drawableStart="@mipmap/ic_fc_detail_comment"
+        android:drawablePadding="@dimen/dp_4"
+        android:gravity="center_vertical"
+        android:text="0"
+        android:textColor="@color/color_FF838383"
+        android:textSize="@dimen/sp_13" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/btn_like"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/btn_reply"
+        android:layout_marginEnd="@dimen/dp_50"
+        android:layout_toStartOf="@id/btn_reply"
+        android:drawableLeft="@drawable/selector_item_fc_detail_like"
+        android:drawableStart="@drawable/selector_item_fc_detail_like"
+        android:drawablePadding="@dimen/dp_4"
+        android:gravity="center_vertical"
+        android:text="0"
+        android:textColor="@color/color_FF838383"
+        android:textSize="@dimen/sp_13" />
+
+
+</RelativeLayout>

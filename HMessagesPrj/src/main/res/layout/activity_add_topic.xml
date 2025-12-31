@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+    <!--搜索的listview-->
+    <im.rightkinghts.ui.components.RecyclerListView
+        android:id="@+id/listView"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/content_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="60dp"
+        android:orientation="vertical">
+
+        <im.rightkinghts.ui.cells.DividerCell
+            android:layout_width="match_parent"
+            android:layout_height="1px" />
+
+        <com.tablayout.SlidingTabLayout
+            android:id="@+id/tabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_gravity="center_horizontal|bottom"
+            tl:tl_divider_color="@android:color/transparent"
+            tl:tl_indicator_color="#FFB6EAFC"
+            tl:tl_indicator_corner_radius="2dp"
+            tl:tl_indicator_end_color="#FF36C4FD"
+            tl:tl_indicator_height="6dp"
+            tl:tl_indicator_margin_top="4dp"
+            tl:tl_indicator_margin_bottom="@dimen/dp_5"
+            tl:tl_indicator_width="17dp"
+            tl:tl_tab_padding="14dp"
+            tl:tl_textBold="SELECT"
+            tl:tl_textSelectColor="#FF000000"
+            tl:tl_textSelectSize="18sp"
+            tl:tl_textNormalSize="16sp"
+            tl:tl_textUnSelectColor="#FF666666" />
+
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/vp_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/fl_search_container"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#FAFAFA">
+
+        <im.rightkinghts.ui.hviews.search.MrySearchView
+            android:id="@+id/searchview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/dp_15"
+            android:layout_marginTop="12dp"
+            android:layout_marginRight="@dimen/dp_15"
+            android:layout_marginBottom="13dp" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/fl_search_cover"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="55dp"
+        android:background="#99000000"
+        android:visibility="gone">
+
+    </FrameLayout>
+</FrameLayout>

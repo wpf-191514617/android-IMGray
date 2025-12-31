@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/ivBgTop"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/cv_center_top_bg" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="85dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingLeft="25dp"
+                    android:paddingRight="25dp">
+
+                    <im.rightkinghts.ui.hviews.MryFrameLayout
+                        android:layout_width="62dp"
+                        android:layout_height="62dp"
+                        android:background="@color/white"
+                        app:mryRadius="8dp">
+
+                        <im.rightkinghts.ui.components.BackupImageView
+                            android:id="@+id/ivAvatar"
+                            android:layout_width="59dp"
+                            android:layout_height="59dp"
+                            android:layout_gravity="center" />
+
+                    </im.rightkinghts.ui.hviews.MryFrameLayout>
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvUserName"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:layout_weight="1"
+                        android:textSize="17sp"
+                        app:render="true" />
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvVipTop"
+                        android:layout_width="64dp"
+                        android:layout_height="53dp"
+                        android:background="@mipmap/cv_center_top_is_vip_false"
+                        android:gravity="center"
+                        android:paddingBottom="7dp"
+                        android:text="VIP"
+                        android:textSize="18sp"
+                        app:mryTextStyle="bold" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-40dp">
+
+                <LinearLayout
+                    android:id="@+id/llBottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvStatusOrTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="65dp"
+                        android:textSize="16sp"
+                        app:mryTextStyle="bold"
+                        app:render="true"
+                        app:textKey="ChooseTheOpeningTime"
+                        tools:text="@string/ChooseTheOpeningTime" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/card"
+                        android:layout_width="165dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="26dp"
+                        android:minHeight="150dp">
+
+                        <im.rightkinghts.ui.hviews.MryTextView
+                            android:id="@+id/tvBaoYue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:background="@mipmap/cv_center_baoyue_bg"
+                            android:gravity="center"
+                            android:textColor="@color/white"
+                            android:textSize="11sp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:textKey="MonthlySubscription"
+                            tools:text="@string/MonthlySubscription" />
+
+                        <FrameLayout
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@mipmap/cv_center_jiaobiao"
+                            android:gravity="center"
+                            android:textColor="@color/white"
+                            app:layout_constraintRight_toRightOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <ImageView
+                                android:layout_width="13dp"
+                                android:layout_height="9dp"
+                                android:layout_gravity="end"
+                                android:layout_marginTop="4dp"
+                                android:layout_marginRight="4dp"
+                                android:src="@mipmap/fc_icon_item_location_selected"
+                                app:tint="@color/white" />
+
+                        </FrameLayout>
+
+                        <im.rightkinghts.ui.hviews.MryTextView
+                            android:id="@+id/tvTime"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="5dp"
+                            android:textColor="#3BC0FF"
+                            android:textSize="42sp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/tvBaoYue"
+                            app:mryTextStyle="bold"
+                            tools:text="30" />
+
+                        <im.rightkinghts.ui.hviews.MryTextView
+                            android:id="@+id/tvUnitPrice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:textSize="20sp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/tvTime"
+                            app:mryTextStyle="bold"
+                            app:render="true"
+                            tools:text="¥10" />
+
+                        <im.rightkinghts.ui.hviews.MryTextView
+                            android:id="@+id/tvTips"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:ellipsize="end"
+                            android:singleLine="true"
+                            android:textSize="10sp"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/tvUnitPrice"
+                            app:textKey="CdnVipCenterTips"
+                            tools:ignore="SmallSp"
+                            tools:text="@string/CdnVipCenterTips" />
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@mipmap/cv_center_card_bottom_bg"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/btn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="25dp"
+                        android:background="@mipmap/cv_center_btn_bg"
+                        android:gravity="center"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        app:textKey="OpenAppVIPNow"
+                        tools:text="@string/OpenAppVIPNow" />
+
+                    <im.rightkinghts.ui.hviews.MryTextView
+                        android:id="@+id/tvTeQuan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginTop="30dp"
+                        android:text="VIP特权"
+                        android:textSize="16sp"
+                        app:mryTextStyle="bold"
+                        app:render="true"
+                        app:textKey="VIPPrivilege" />
+
+                    <im.rightkinghts.ui.components.RecyclerListView
+                        android:id="@+id/rv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:overScrollMode="never"
+                        android:paddingLeft="16dp"
+                        android:paddingRight="16dp"
+                        android:scrollbars="none" />
+
+                    <TextView
+                        android:id="@+id/tvBottomTips"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginRight="20dp"
+                        android:layout_marginBottom="5dp"
+                        android:gravity="center"
+                        android:textSize="10sp"
+                        android:visibility="gone"
+                        tools:text="注意：成为会员即表示同意हृदयप्रियVIP会员协议和连续订阅会员服务协议" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ivBgBottom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/llBottom"
+                    android:layout_alignBottom="@id/llBottom"
+                    android:scaleType="fitXY"
+                    android:src="@mipmap/cv_center_bottom_bg" />
+            </RelativeLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <FrameLayout
+        android:id="@+id/actionBarContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</FrameLayout>

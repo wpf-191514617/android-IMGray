@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/fc_key_board_panel">
+
+    <LinearLayout
+        android:id="@+id/bottom_comment_lin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/white"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <im.rightkinghts.ui.cells.DividerCell
+            android:layout_width="match_parent"
+            android:layout_height="1px" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_alignParentRight="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/lin_edittext"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="2dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:orientation="horizontal">
+
+
+
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/menu_emoji"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:padding="3dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/emoji_menu" />
+
+            <im.rightkinghts.ui.components.ColorTextView
+                android:id="@+id/btn_publish_comment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/bg_comment_grey_line"
+                android:gravity="center"
+                android:paddingLeft="10dp"
+                android:paddingTop="3dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="3dp"
+                android:text="@string/frienscircle_publish"
+                app:stringkey="frienscircle_publish"
+                android:textColor="#333333"
+                android:textSize="14dp" />
+
+
+        </LinearLayout>
+
+        <cn.dreamtobe.kpswitch.widget.KPSwitchPanelLinearLayout
+            android:id="@+id/lin_emoji_content"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+
+        </cn.dreamtobe.kpswitch.widget.KPSwitchPanelLinearLayout>
+    </LinearLayout>
+</merge>

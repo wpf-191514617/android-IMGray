@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="70dp">
+    <im.rightkinghts.ui.components.BackupImageView
+        android:id="@+id/iv_head_img"
+        android:layout_width="45dp"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_12"
+        android:layout_height="45dp" />
+    <im.rightkinghts.ui.components.ColorTextView
+        android:id="@+id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        app:textviewType="label"
+        android:singleLine="true"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/iv_head_img"
+        android:layout_marginLeft="@dimen/dp_10" />
+    <im.rightkinghts.ui.components.ColorTextView
+        android:id="@+id/tv_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/tv_name"
+        android:layout_marginLeft="@dimen/dp_5"
+        android:textSize="@dimen/sp_14"
+        app:textviewType="value" />
+
+    <im.rightkinghts.ui.components.ColorTextView
+        android:id="@+id/tv_person_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        app:textviewType="label"
+        android:singleLine="true"
+        android:layout_alignTop="@id/iv_head_img"
+        android:layout_marginRight="@dimen/dp_5"
+        android:layout_toRightOf="@id/iv_head_img"
+        android:layout_marginLeft="@dimen/dp_10" />
+
+    <im.rightkinghts.ui.components.ColorTextView
+        android:id="@+id/tv_state"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        app:textviewType="value"
+        android:layout_alignBottom="@id/iv_head_img"
+        android:layout_toRightOf="@id/iv_head_img"
+        android:layout_marginLeft="@dimen/dp_10" />
+
+    <im.rightkinghts.ui.hcells.MryDividerCell
+        android:id="@+id/mdc_line"
+        android:layout_width="match_parent"
+        android:layout_alignLeft="@id/tv_name"
+        android:layout_alignParentBottom="true"
+        android:layout_height="1px" />
+</RelativeLayout>

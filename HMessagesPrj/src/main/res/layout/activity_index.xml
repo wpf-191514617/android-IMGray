@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <im.rightkinghts.ui.bottom.BottomBarLayout
+        android:id="@+id/btm_layout"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_gravity="center|bottom"
+        android:gravity="center"
+        android:background="@color/color_neutralWhite"
+        android:orientation="horizontal">
+
+        <im.rightkinghts.ui.bottom.BottomBarItem
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:iconHeight="22dp"
+            app:iconNormal="@drawable/ic_btm_chatsv2_normal"
+            app:iconSelected="@drawable/ic_btm_chatsv2_selected"
+            app:iconWidth="22dp"
+            app:itemMarginTop="5dp"
+            app:itemPadding="2dp"
+            app:itemTextKey="Chats"
+            app:itemTextSize="10sp"
+            app:openTouchBg="false"
+            app:textColorNormal="@color/color_btm_text_normal"
+            app:textColorSelected="@color/color_btm_text_selected" />
+
+        <im.rightkinghts.ui.bottom.BottomBarItem
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:iconHeight="22dp"
+            app:iconNormal="@drawable/ic_btm_contactsv2_normal"
+            app:iconSelected="@drawable/ic_btm_contactsv2_selected"
+            app:iconWidth="22dp"
+            app:itemMarginTop="5dp"
+            app:itemPadding="2dp"
+            app:itemTextKey="Contacts"
+            app:itemTextSize="10sp"
+            app:openTouchBg="false"
+            app:textColorNormal="@color/color_btm_text_normal"
+            app:textColorSelected="@color/color_btm_text_selected"
+            app:unreadThreshold="999" />
+
+        <im.rightkinghts.ui.bottom.BottomBarItem
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:iconHeight="22dp"
+            app:iconNormal="@drawable/ic_btm_dicoveryv2_normal"
+            app:iconSelected="@drawable/ic_btm_dicoveryv2_selected"
+            app:iconWidth="22dp"
+            app:itemMarginTop="5dp"
+            app:itemPadding="2dp"
+            app:itemTextKey="Discovery"
+            app:itemTextSize="10sp"
+            app:openTouchBg="false"
+            app:textColorNormal="@color/color_btm_text_normal"
+            app:textColorSelected="@color/color_btm_text_selected" />
+
+        <im.rightkinghts.ui.bottom.BottomBarItem
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:iconHeight="22dp"
+            app:iconNormal="@drawable/ic_btm_mev2_normal"
+            app:iconSelected="@drawable/ic_btm_mev2_selected"
+            app:iconWidth="22dp"
+            app:itemMarginTop="5dp"
+            app:itemPadding="2dp"
+            app:itemTextKey="Me"
+            app:itemTextSize="10sp"
+            app:openTouchBg="false"
+            app:textColorNormal="@color/color_btm_text_normal"
+            app:textColorSelected="@color/color_btm_text_selected" />
+
+    </im.rightkinghts.ui.bottom.BottomBarLayout>
+
+    <!--    <im.rightkinghts.ui.bottom.BottomBarItem-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="match_parent"-->
+    <!--        android:layout_weight="1"-->
+    <!--        android:visibility="gone"-->
+    <!--        app:iconHeight="22dp"-->
+    <!--        app:iconNormal="@drawable/ic_btm_web_normal"-->
+    <!--        app:iconSelected="@drawable/ic_btm_web_selected"-->
+    <!--        app:iconWidth="22dp"-->
+    <!--        app:itemMarginTop="5dp"-->
+    <!--        app:itemPadding="2dp"-->
+    <!--        app:itemTextSize="10sp"-->
+    <!--        app:openTouchBg="false"-->
+    <!--        app:textColorNormal="@color/color_btm_text_normal"-->
+    <!--        app:textColorSelected="@color/color_btm_text_selected" />-->
+
+
+    <LinearLayout
+        android:id="@+id/llDialogMenuLayout"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvCanReadText"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:paddingLeft="@dimen/dp_16"
+            android:text="全部设为已读" />
+
+        <TextView
+            android:id="@+id/tvArchiveText"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="归档" />
+
+        <TextView
+            android:id="@+id/tvDeleteText"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical|right"
+            android:paddingRight="@dimen/dp_16"
+            android:text="删除" />
+
+
+    </LinearLayout>
+
+    <im.rightkinghts.ui.hviews.NoScrollViewPager
+        android:id="@+id/vp_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="52dp">
+
+    </im.rightkinghts.ui.hviews.NoScrollViewPager>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="52dp"
+        android:background="#F5FAF7"
+ />
+
+</FrameLayout>

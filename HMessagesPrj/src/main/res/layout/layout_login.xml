@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:orientation="vertical"
+    android:overScrollMode="never"
+    android:paddingStart="29dp"
+    android:paddingEnd="29dp"
+    android:scrollbars="none">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="103dp"
+        android:text="@string/LoginByPassword"
+        android:textColor="@color/white"
+        android:layout_marginBottom="40dp"
+        android:textSize="@dimen/dp_26"
+        android:textStyle="bold" />
+
+
+    <TextView
+        android:id="@+id/tvPhoneNumberInvalidTips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_red_packet_default"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:mryTextStyle="bold"
+        tools:text="@string/ReminderUserNameInvalid" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="25dp"
+        android:background="@drawable/shape_black_alp30_r10"
+        android:gravity="center_vertical"
+        android:minHeight="55dp"
+        android:orientation="horizontal"
+        tools:parentTag="android.widget.LinearLayout">
+
+        <ImageView
+            android:id="@+id/iv1"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="15dp"
+            android:src="@mipmap/ic_login_account" />
+
+        <EditText
+            android:id="@+id/etPhoneNumber"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/ReminderUserNameInvalid"
+            android:imeOptions="actionNext"
+            android:inputType="textEmailAddress"
+            android:minHeight="55dp"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp"
+            android:textColor="@color/white"
+            android:textColorHint="#CACACA"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/ivClearPhoneNumber"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="end|center_vertical"
+            android:padding="11dp"
+            android:src="@mipmap/ic_close"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvPasswordInvalidTips1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/LoginPwdRule"
+        android:textColor="@color/color_red_packet_default"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        tools:text="@string/LoginPwdRule" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/shape_black_alp30_r10"
+        android:gravity="center_vertical"
+        android:minHeight="55dp"
+        android:orientation="horizontal"
+        tools:parentTag="android.widget.LinearLayout">
+
+        <ImageView
+            android:id="@+id/ivPwd1"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="15dp"
+            android:src="@mipmap/ic_login_pwd" />
+
+        <EditText
+            android:id="@+id/etPassword1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/LoginPwdRule"
+            android:imeOptions="actionDone"
+            android:inputType="textWebPassword"
+            android:maxLength="16"
+            android:minHeight="55dp"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp"
+            android:textColor="@color/white"
+            android:textColorHint="#CACACA"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/ivClearPassword1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="end|center_vertical"
+            android:padding="10dp"
+            android:src="@mipmap/ic_close"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/ivPwdShow1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginRight="10dp"
+            android:padding="11dp"
+            android:src="@mipmap/eye_close"
+            android:visibility="visible" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/etGoogleCodedParent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/shape_black_alp30_r10"
+        android:gravity="center_vertical"
+        android:minHeight="55dp"
+        android:orientation="horizontal"
+        android:visibility="visible"
+        tools:parentTag="android.widget.LinearLayout">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="15dp"
+            android:src="@mipmap/ic_login_pwd" />
+
+        <EditText
+            android:id="@+id/etGoogleCode"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/PleaseEnterGoogle"
+            android:imeOptions="actionDone"
+            android:inputType="textCapWords"
+            android:maxLength="16"
+            android:minHeight="55dp"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp"
+            android:textColor="@color/white"
+            android:textColorHint="#CACACA"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/ivClearGoogleCode"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="end|center_vertical"
+            android:padding="10dp"
+            android:src="@mipmap/ic_close"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_image_code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <im.rightkinghts.ui.hviews.MryEditText
+            android:id="@+id/etCode"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="@dimen/dp_15"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:imeOptions="actionNext"
+            android:inputType="textEmailAddress"
+            android:minHeight="55dp"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp"
+            android:textColor="@color/white"
+            android:textColorHint="#CACACA"
+            android:textSize="15sp"
+            app:hintKey="PleaseInputVerifyCodeHint"
+            app:mryTextStyle="mono"
+            tools:text="@string/PleaseInputVerifyCodeHint" />
+
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@+id/ivCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#eeeeee"
+            android:minWidth="100dp"
+            android:minHeight="@dimen/dp_50" />
+
+
+    </LinearLayout>
+
+
+    <im.rightkinghts.ui.hviews.MryRoundButton
+        android:id="@+id/btn"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="55dp"
+        android:enabled="false"
+        android:textSize="@dimen/dp_15"
+        app:mryIsRadiusAdjustBounds="false"
+        app:mryRadius="@dimen/dp_8"
+        app:mryTextStyle="mono"
+        app:render="true"
+        app:textKey="Login"
+        tools:text="@string/Login" />
+
+    <TextView
+        android:id="@+id/tvLogin"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/shape_1b2b48_r10"
+        android:gravity="center"
+        android:minHeight="25dp"
+        android:text="@string/SignUp"
+        android:textColor="@color/white"
+        android:textSize="@dimen/dp_15" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:id="@+id/llPrivacyAgreement"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="39dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <im.rightkinghts.ui.hviews.MryCheckBox
+            android:id="@+id/cbPrivacyAgreement"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/check_blue_circle"
+            android:button="@null"
+            android:clickable="false"
+            android:enabled="false"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tvPrivacyAgreement"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:lineSpacingExtra="5dp"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:mryAlphaEnable="false"
+            app:mryTextStyle="mono"
+            app:textKey="IHaveReadAndAgree"
+            tools:text="@string/IHaveReadAndAgree" />
+
+    </LinearLayout>
+
+
+</LinearLayout>

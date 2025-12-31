@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rl_containerView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/dp_12"
+    android:paddingBottom="@dimen/dp_12">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/fl_media_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view_fc_text"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginEnd="@dimen/dp_20"
+        app:cardCornerRadius="@dimen/dp_8"
+        app:cardElevation="@dimen/dp_0">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_photos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/view_fc_text"
+            android:visibility="gone" />
+
+        <im.rightkinghts.ui.hui.friendscircle_v1.player.view.FcVideoPlayerView
+            android:id="@+id/view_video"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/view_fc_text"
+            android:visibility="gone" />
+
+    </androidx.cardview.widget.CardView>
+
+
+    <RelativeLayout
+        android:id="@+id/rl_like_users"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view_fc_footer"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:visibility="gone">
+
+        <View
+            android:id="@+id/view_divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_2"
+            android:background="@color/color_FFF5F5F5" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_like_users"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/view_divider"
+            android:paddingTop="@dimen/dp_10"
+            android:scrollbars="none" />
+
+    </RelativeLayout>
+
+    <im.rightkinghts.ui.hui.friendscircle_v1.view.expandTextView.ExpandableTextView
+        android:id="@+id/view_fc_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view_fc_header"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:gravity="start"
+        android:textColor="@color/color_333333"
+        android:textSize="@dimen/sp_16"
+        app:ep_max_line="6"
+        app:ep_need_contract="true"
+        app:ep_need_convert_url="false"
+        app:ep_need_expand="true"
+        app:ep_need_self="true" />
+
+    <include
+        android:id="@+id/view_fc_footer"
+        layout="@layout/item_fc_comm_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/fl_media_container"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20" />
+
+    <include
+        android:id="@+id/view_fc_header"
+        layout="@layout/item_fc_comm_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20" />
+
+    <View
+        android:id="@+id/view_divider1"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_7"
+        android:layout_below="@id/rl_like_users"
+        android:layout_marginTop="@dimen/dp_8"
+        android:background="@color/color_FFF5F5F5" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tv_item_comment_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view_divider1"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:text="评论"
+        android:textColor="@color/color_333333"
+        android:textSize="@dimen/sp_16"
+        android:textStyle="bold"
+        app:render="true"/>
+
+</RelativeLayout>

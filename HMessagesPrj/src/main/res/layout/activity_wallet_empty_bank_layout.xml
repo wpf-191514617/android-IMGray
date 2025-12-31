@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tipLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/window_background_gray"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/dp_16"
+    android:paddingEnd="@dimen/dp_16">
+
+
+    <FrameLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="80dp"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivTip"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:background="@drawable/shape_circle_stroke_bg"
+            android:src="@mipmap/ic_add_bank_card2"
+            app:tint="@color/icon_secondary_color" />
+
+        <im.rightkinghts.ui.load.SpinKitView
+            android:id="@+id/loadView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/SpinKitView"
+            android:layout_gravity="center"
+            android:fitsSystemWindows="true"
+            android:indeterminate="true" />
+
+    </FrameLayout>
+
+
+    <TextView
+        android:id="@+id/tvTips"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_16"
+        android:gravity="center"
+        android:textColor="@color/text_primary_color"
+        android:textSize="@dimen/sp_16"
+        android:textStyle="bold"
+        android:text="No Bank Card" />
+
+    <TextView
+        android:id="@+id/tvDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_8"
+        android:gravity="center"
+        android:textColor="@color/text_descriptive_color"
+        android:textSize="@dimen/sp_12"
+        tools:text="No cards have been added yet\n
+click on the top right corner to add" />
+
+
+    <im.rightkinghts.ui.components.AppTextView
+        android:id="@+id/btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_60"
+        android:layout_marginTop="66dp"
+        android:background="@drawable/btn_primary_selector"
+        android:gravity="center"
+        android:textColor="@color/text_white_color"
+        android:textSize="@dimen/sp_16"
+        android:textStyle="bold"
+        android:text="Add Card" />
+
+
+</LinearLayout>

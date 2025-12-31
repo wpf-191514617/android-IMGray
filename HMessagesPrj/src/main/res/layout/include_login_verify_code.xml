@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/etCodeParent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="25dp"
+    android:gravity="center_vertical"
+    android:minHeight="55dp"
+    android:orientation="horizontal"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <im.rightkinghts.ui.hviews.MryEditText
+        android:id="@+id/etCode"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@null"
+        android:gravity="center_vertical"
+        android:imeOptions="actionDone"
+        android:inputType="number"
+        android:minHeight="55dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textColor="@color/white"
+        android:textColorHint="#CACACA"
+        android:textSize="15sp"
+        app:hintKey="PleaseInputVerifyCodeHint"
+        app:mryTextStyle="mono"
+        tools:text="@string/PleaseInputVerifyCodeHint" />
+
+    <View
+        android:layout_width="1px"
+        android:layout_height="25dp"
+        android:layout_marginStart="15dp"
+        android:background="#DBDBDB" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/btnGetCode"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:paddingStart="5dp"
+        android:paddingEnd="15dp"
+        android:textColor="@color/white"
+        android:textColorHint="#CACACA"
+        android:textSize="13sp"
+        app:mryTextStyle="mono"
+        app:textKey="GetPhoneCode"
+        tools:text="@string/GetPhoneCode" />
+
+</LinearLayout>

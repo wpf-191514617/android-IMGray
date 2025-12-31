@@ -1,0 +1,23 @@
+<resources>
+    <!--权限 start-->
+    <string name="need_permission">This function requires %s permission</string>
+    <string name="permission_message">%s, \n otherwise it can not be used normally, whether to open the settings </string>
+    <string name="request_permission"> permission request </string>
+    <string name="camera">camera </string>
+    <string name="storage">storage</string>
+    <string name="record">microphone </string>
+    <string name="location">positioning </string>
+    <string name="get_phone_info">SMS </string>
+    <string name="linkman">contact </string>
+    <string name="call_phone">equipment status</string>
+    <string name="calendar">calendar </string>
+    <string name="sensors">sensor </string>
+    <string name="insure">OK</string>
+    <string name="quit">cancel</string>
+    <!--权限 end-->
+
+    <!--错误返回 start-->
+    <string name="error_net">当前网络繁忙，请稍后重试</string>
+    <string name="error_server_data">解析数据异常</string>
+    <!--错误返回 end-->
+</resources>

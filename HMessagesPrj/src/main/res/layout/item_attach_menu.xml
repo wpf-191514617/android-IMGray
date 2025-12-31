@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <im.rightkinghts.ui.hviews.MryAlphaImageView
+        android:id="@+id/ivAttachImage"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_gravity="center"
+        android:scaleType="centerInside"
+        android:src="@mipmap/ic_logo"
+        app:useDefalutColorFilter="false" />
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvAttachText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="5dp"
+        android:gravity="center"
+        android:textSize="@dimen/dp_12"
+        android:text="名字" />
+
+
+</LinearLayout>

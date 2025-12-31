@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:background="#FAFAFA"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:id="@+id/rl_proxy"
+        android:layout_width="match_parent"
+        android:background="#ffffff"
+        android:layout_marginTop="43dp"
+        android:layout_height="@dimen/activity_setting_notice_row_height" >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/UseProxySettings"
+            android:layout_centerVertical="true"
+            android:textColor="#ff222222"
+            android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+            android:textSize="14sp"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/activity_setting_notice_row_div_height"
+            android:background="#C9C9C9"
+            android:layout_alignParentBottom="true" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/activity_setting_notice_row_div_height"
+            android:background="#C9C9C9"
+            android:layout_alignParentTop="true" />
+        <Switch
+            android:id="@+id/switch_proxy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:switchTextAppearance="@style/My.TextAppearance"
+            android:thumb="@drawable/switch_thumb2"
+            android:track="@drawable/switch_track1"
+            android:checked="false"
+            android:switchMinWidth="20dp"
+            android:layout_marginRight="17dp"/>
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="已存代理列表"
+        android:textColor="#ff8b8d99"
+        android:layout_marginTop="37dp"
+        android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+        android:textSize="12sp"
+        />
+
+    <RelativeLayout
+        android:id="@+id/rl_add_proxy"
+        android:layout_width="match_parent"
+        android:background="#ffffff"
+        android:layout_marginTop="8dp"
+        android:layout_height="@dimen/activity_setting_notice_row_height" >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/AddProxy"
+            android:layout_centerVertical="true"
+            android:textColor="#268CFF"
+            android:layout_toRightOf="@+id/iv_add"
+            android:layout_marginLeft="8dp"
+            android:textSize="14sp"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/activity_setting_notice_row_div_height"
+            android:background="#C9C9C9"
+            android:layout_alignParentBottom="true" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/activity_setting_notice_row_div_height"
+            android:background="#C9C9C9"
+            android:layout_alignParentTop="true" />
+
+        <ImageView
+            android:id="@+id/iv_add"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:tint="#268CFF"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/activity_setting_notice_row_margin_left"
+            android:src="@mipmap/icon_add" />
+    </RelativeLayout>
+    <FrameLayout
+        android:id="@+id/fl_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

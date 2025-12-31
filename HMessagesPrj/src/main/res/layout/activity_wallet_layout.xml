@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.scwang.smartrefresh.layout.SmartRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/refreshLayout"
+    android:background="@color/window_background_gray">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <include layout="@layout/activity_wallet_empty_password_layout" />
+
+            <LinearLayout
+                android:id="@+id/walletLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="visible"
+                android:background="@color/window_background_gray"
+                android:orientation="vertical">
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_16"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:layout_marginEnd="@dimen/dp_16"
+                    android:background="@mipmap/img_wallet_bg"
+                    android:orientation="vertical"
+                    android:paddingStart="@dimen/dp_20"
+                    android:paddingTop="@dimen/dp_16"
+                    android:paddingEnd="@dimen/dp_20"
+                    android:paddingBottom="@dimen/dp_16"
+                    app:mryBorderColor="@color/cell_stroke_color"
+                    app:mryBorderWidth="0.5dp"
+                    app:mryRadius="16dp">
+
+                    <im.rightkinghts.ui.components.AppTextView
+                        android:id="@+id/tvTotalTip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#99ffffff"
+                        android:textSize="@dimen/sp_12"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:textKey="TotalAssets"
+                        tools:text="@string/TotalAssets" />
+
+                    <ImageView
+                        android:id="@+id/ivHide"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_4"
+                        android:src="@mipmap/ic_wallet_total_no_view"
+                        app:layout_constraintBaseline_toBaselineOf="@id/tvTotalTip"
+                        app:layout_constraintStart_toEndOf="@id/tvTotalTip" />
+
+
+                    <TextView
+                        android:id="@+id/tvTotal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_8"
+                        android:layout_marginTop="@dimen/dp_16"
+                        android:textColor="#ffffffff"
+                        android:textSize="36sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/ivUnit"
+                        app:layout_constraintTop_toBottomOf="@id/tvTotalTip"
+                        tools:text="642,36.00" />
+
+                    <TextView
+                        android:id="@+id/ivUnit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="￥"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_white_color"
+                        android:typeface="monospace"
+                        app:layout_constraintBaseline_toBaselineOf="@id/tvTotal"
+                        app:layout_constraintEnd_toStartOf="@id/tvTotal"
+                        app:layout_constraintHorizontal_chainStyle="packed"
+                        app:layout_constraintStart_toStartOf="parent" />
+
+
+                    <View
+                        android:id="@+id/divider"
+                        android:layout_width="0dp"
+                        android:layout_height="1px"
+                        android:layout_marginTop="@dimen/dp_16"
+                        android:background="#66ffffff"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/tvTotal" />
+
+
+                    <im.rightkinghts.ui.hviews.MryFrameLayout
+                        android:id="@+id/withdrawLayout"
+                        android:layout_width="@dimen/dp_0"
+                        android:layout_height="@dimen/dp_46"
+                        android:layout_marginTop="@dimen/dp_18"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        app:layout_constraintEnd_toStartOf="@id/chargeLayout"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/divider"
+                        app:mryBorderColor="@color/white"
+                        app:mryBorderWidth="0.5dp"
+                        app:mryRadius="@dimen/dp_10">
+
+                        <im.rightkinghts.ui.components.AppTextView
+
+                            android:id="@+id/tvWithdraw"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:textColor="@color/text_white_color"
+                            app:textKey="Withdraw"
+                            tools:text="Withdraw" />
+
+                    </im.rightkinghts.ui.hviews.MryFrameLayout>
+
+
+                    <im.rightkinghts.ui.hviews.MryFrameLayout
+                        android:id="@+id/chargeLayout"
+                        android:layout_width="@dimen/dp_0"
+                        android:layout_height="@dimen/dp_46"
+                        android:layout_marginStart="@dimen/dp_12"
+                        android:layout_marginTop="@dimen/dp_18"
+                        android:background="@color/window_background_white"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/withdrawLayout"
+                        app:layout_constraintTop_toBottomOf="@id/divider"
+                        app:mryBorderColor="@color/cell_stroke_color"
+                        app:mryBorderWidth="0.5dp"
+                        app:mryRadius="@dimen/dp_10">
+
+
+                        <im.rightkinghts.ui.components.AppTextView
+                            android:id="@+id/tvCharge"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:textColor="@color/text_blue_color"
+                            android:textSize="@dimen/sp_16"
+                            android:textStyle="bold"
+                            app:textKey="TopUp"
+                            tools:text="Top up" />
+
+
+                    </im.rightkinghts.ui.hviews.MryFrameLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <im.rightkinghts.ui.hviews.MryLinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_16"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:layout_marginEnd="@dimen/dp_16"
+                    android:background="@color/window_background_white"
+                    android:orientation="vertical"
+                    app:mryBorderColor="@color/cell_stroke_color"
+                    app:mryBorderWidth="0.5dp"
+                    app:mryRadius="16dp">
+
+                    <im.rightkinghts.ui.components.TextCell
+                        android:id="@+id/bankCell"
+                        android:layout_width="match_parent"
+                        android:visibility="gone"
+                        android:layout_height="@dimen/dp_60" />
+
+
+                    <im.rightkinghts.ui.components.TextCell
+                        android:id="@+id/recordCell"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_60" />
+
+                </im.rightkinghts.ui.hviews.MryLinearLayout>
+
+            </LinearLayout>
+
+
+
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.scwang.smartrefresh.layout.SmartRefreshLayout>

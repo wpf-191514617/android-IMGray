@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/selector_grey"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvGroupDescView"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginLeft="25dp"
+        android:layout_marginRight="25dp"
+        android:gravity="center_vertical"
+        android:paddingRight="16dp"
+        android:text="分组"
+        android:textColor="#FF8B8D99"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/tvGroupingSettingView"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:background="@color/white"
+        android:drawableRight="@mipmap/icon_arrow_right"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:textColor="#FF222222" />
+
+    <TextView
+        android:id="@+id/tvNoteDescView"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginLeft="25dp"
+        android:layout_marginRight="25dp"
+        android:gravity="center_vertical"
+        android:text="备注名"
+        android:textColor="#FF8B8D99"
+        android:textSize="15sp" />
+
+    <FrameLayout
+        android:id="@+id/flNoteSettingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:background="@color/white"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:paddingLeft="16dp"
+        android:paddingRight="8dp">
+
+        <EditText
+            android:id="@+id/etNoteEditView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/SetNoteTips"
+            android:maxLength="64"
+            android:paddingRight="26dp"
+            android:textColor="@color/color_text_black_222222"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/ivClearNoteView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right|center_vertical"
+            android:padding="8dp"
+            android:src="@mipmap/ic_clear_remarks"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>

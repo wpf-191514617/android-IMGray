@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.bjz.comm.net" >
+
+    <application>
+        <activity android:name=".premission.PermissionActivity"
+            android:launchMode="singleTask"
+            android:theme="@style/PremissionTranslucentTheme"/>
+    </application>
+</manifest>

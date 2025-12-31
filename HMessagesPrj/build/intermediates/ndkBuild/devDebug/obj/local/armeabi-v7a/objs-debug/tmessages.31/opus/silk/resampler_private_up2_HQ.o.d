@@ -1,0 +1,74 @@
+D:/WorkSpace/AndroidPro/Android-IMGray/HMessagesPrj/build/intermediates/ndkBuild/devDebug/obj/local/armeabi-v7a/objs-debug/tmessages.31/./opus/silk/resampler_private_up2_HQ.o: \
+  D:\WorkSpace\AndroidPro\Android-IMGray\HMessagesPrj\jni\.\opus\silk\resampler_private_up2_HQ.c \
+  jni\opus\silk\SigProc_FIX.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\string.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\__config \
+  jni\opus\silk\typedef.h jni\opus\include\opus_types.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\stdint.h \
+  jni\opus\include\opus_defines.h jni\opus\include\opus_types.h \
+  jni\opus\silk\resampler_structs.h jni\opus\silk\macros.h \
+  jni\opus\celt\arch.h jni\opus\celt\fixed_generic.h \
+  jni\opus\celt\ecintrin.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\math.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\limits.h \
+  jni\opus\celt\arch.h jni\opus\celt\cpu_support.h \
+  jni\opus\celt\arm\armcpu.h jni\opus\silk\arm\biquad_alt_arm.h \
+  jni\opus\celt\arm\armcpu.h jni\opus\silk\arm\LPC_inv_pred_gain_arm.h \
+  jni\opus\silk\Inlines.h jni\opus\silk\MacroCount.h \
+  D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\stdio.h \
+  jni\opus\silk\MacroDebug.h jni\opus\silk\resampler_private.h \
+  jni\opus\silk\resampler_rom.h
+
+jni\opus\silk\SigProc_FIX.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\string.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\__config:
+
+jni\opus\silk\typedef.h:
+
+jni\opus\include\opus_types.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\stdint.h:
+
+jni\opus\include\opus_defines.h:
+
+jni\opus\include\opus_types.h:
+
+jni\opus\silk\resampler_structs.h:
+
+jni\opus\silk\macros.h:
+
+jni\opus\celt\arch.h:
+
+jni\opus\celt\fixed_generic.h:
+
+jni\opus\celt\ecintrin.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\math.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\limits.h:
+
+jni\opus\celt\arch.h:
+
+jni\opus\celt\cpu_support.h:
+
+jni\opus\celt\arm\armcpu.h:
+
+jni\opus\silk\arm\biquad_alt_arm.h:
+
+jni\opus\celt\arm\armcpu.h:
+
+jni\opus\silk\arm\LPC_inv_pred_gain_arm.h:
+
+jni\opus\silk\Inlines.h:
+
+jni\opus\silk\MacroCount.h:
+
+D:\Android\AndroidSDK\ndk\20.0.5594570\build\\..\sources\cxx-stl\llvm-libc++\include\stdio.h:
+
+jni\opus\silk\MacroDebug.h:
+
+jni\opus\silk\resampler_private.h:
+
+jni\opus\silk\resampler_rom.h:

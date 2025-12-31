@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="40dp"
+    android:gravity="center_vertical"
+    android:minHeight="55dp"
+    android:orientation="vertical"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <im.rightkinghts.ui.hviews.MryTextView
+        android:id="@+id/tvPhoneNumberInvalidTips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:textColor="@color/color_red_packet_default"
+        android:textSize="12sp"
+        android:visibility="gone"
+        app:mryTextStyle="bold"
+        app:textKey="ReminderUserNameInvalid"
+        tools:text="@string/ReminderUserNameInvalid" />
+
+    <LinearLayout
+        android:id="@+id/etPhoneNumberParent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:minHeight="55dp"
+        android:orientation="horizontal"
+        tools:parentTag="android.widget.LinearLayout">
+
+        <im.rightkinghts.ui.hviews.MryAlphaImageView
+            android:id="@+id/iv1"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="15dp"
+            android:src="@mipmap/ic_login_account" />
+
+        <im.rightkinghts.ui.hviews.MryEditText
+            android:id="@+id/etPhoneNumber"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:imeOptions="actionNext"
+            android:inputType="textEmailAddress"
+            android:minHeight="55dp"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp"
+            android:textColor="@color/white"
+            android:textColorHint="#CACACA"
+            android:textSize="15sp"
+            app:hintKey="ReminderUserNameInvalid"
+            app:mryTextStyle="mono"
+            tools:text="@string/ReminderUserNameInvalid" />
+
+        <im.rightkinghts.ui.hviews.MryAlphaImageView
+            android:id="@+id/ivClearPhoneNumber"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="end|center_vertical"
+            android:padding="11dp"
+            android:src="@mipmap/ic_close"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</LinearLayout>

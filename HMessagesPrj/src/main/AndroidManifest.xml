@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="im.rightkinghts.messenger"
+    android:installLocation="auto">
+
+    <!--播放器配置信息-->
+
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:resizeable="true"
+        android:smallScreens="true"
+        android:xlargeScreens="true" />
+
+    <uses-feature
+        android:glEsVersion="0x00020000"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.screen.PORTRAIT"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera2"
+        android:required="false" />
+
+<!--    <uses-permission android:name="android.permission.READ_CALL_LOG" />-->
+<!--    <uses-permission android:name="android.permission.WRITE_CALL_LOG" />-->
+<!--    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />-->
+    <uses-permission android:name="android.permission.PROCESS_OUTGOING_CALLS" />
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+
+
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />
+    <uses-permission android:name="android.permission.READ_PROFILE" />
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS" />
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS" />
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+    <uses-permission android:name="android.permission.INSTALL_SHORTCUT" />
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+    <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+
+    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS" />
+
+    <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" />
+    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" />
+    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" />
+    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" />
+    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" />
+    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="android.permission.READ_APP_BADGE" />
+    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+    <!--跳转拨打电话-->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <!--Bugly读取日志的权限-->
+    <uses-permission
+        android:name="android.permission.READ_LOGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!--<uses-permission android:name="android.permission.READ_PHONE_STATE" />-->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+<!--    <uses-permission android:name="android.permission.GET_ACCOUNTS" />-->
+<!--    <uses-permission android:name="android.permission.READ_CONTACTS" />-->
+<!--    <uses-permission android:name="android.permission.WRITE_CONTACTS" />-->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:node="replace" />
+
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <!-- 这个权限用于进行网络定位 -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- 这个权限用于访问GPS定位 -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- 安装apk文件需要该权限-->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.REORDER_TASKS" />
+
+
+    <!-- 以下为需要的基本权限，需要自行添加至您的AndroidManifest文件中 start1-->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_ADDED" />
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_CHANGED" />
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_INSTALL" />
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_REPLACED" />
+    <uses-permission android:name="android.permission.GET_TASKS" />
+    <!-- 以下为需要的基本权限，需要自行添加至您的AndroidManifest文件中 end-->
+    <permission
+        android:name="im.rightkinghts.messenger.permission.MIPUSH_RECEIVE"
+        android:protectionLevel="signature" /> <!--这里com.xiaomi.mipushdemo改成app的包名-->
+    <uses-permission android:name="im.rightkinghts.messenger.permission.MIPUSH_RECEIVE" /><!--这里com.xiaomi.mipushdemo改成app的包名-->
+
+    <!--oppo推送透传权限-->
+    <uses-permission android:name="com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE" />
+    <uses-permission android:name="com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE" />
+
+
+    <application
+        android:name="im.rightkinghts.messenger.${applicationClassName}"
+        android:allowBackup="false"
+        android:hardwareAccelerated="@bool/useHardwareAcceleration"
+        android:icon="@mipmap/ic_launcher"
+        android:largeHeap="true"
+        android:manageSpaceActivity="im.rightkinghts.ui.ExternalActionActivity"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="false"
+        android:extractNativeLibs="true"
+        android:theme="@style/Theme.TMessages.Start"
+        android:usesCleartextTraffic="true"
+        tools:replace="android:allowBackup">
+
+        <receiver
+            android:name="im.rightkinghts.tel.IncomingCallReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:process=".call">
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE" />
+            </intent-filter>
+        </receiver>
+
+        <!-- api>=29 时 -->
+        <activity
+            android:name="im.rightkinghts.tel.CallApiAbove29Dialer"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL" />
+                <data android:scheme="tel" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name="im.rightkinghts.tel.CallApiAbove29ScreeningService"
+            android:exported="true"
+            android:permission="android.permission.BIND_SCREENING_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService" />
+            </intent-filter>
+        </service>
+
+
+        <service
+            android:name="im.rightkinghts.tel.CallApiBelow26And28Service"
+            android:enabled="true" />
+
+        <activity
+            android:name="im.rightkinghts.ui.hui.WebViewAppCompatActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:hardwareAccelerated="@bool/useHardwareAcceleration"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustPan" />
+
+
+        <activity
+            android:name="im.rightkinghts.ui.LaunchActivity"
+            android:allowTaskReparenting="true"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:hardwareAccelerated="@bool/useHardwareAcceleration"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.MULTIWINDOW_LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="video/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="vnd.android.cursor.item/vnd.im.rightkinghts.messenger.android.profile" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="m12345.cc"
+                    android:scheme="http" />
+                <data
+                    android:host="m12345.cc"
+                    android:scheme="https" />
+
+            </intent-filter>
+            <intent-filter
+                android:icon="@mipmap/ic_launcher"
+                android:priority="1"
+                android:roundIcon="@mipmap/ic_launcher_round">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.BROWSABLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:scheme="hchat" />
+            </intent-filter>
+
+            <!--OpenInstall-->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="${open_install_app_key}" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.service.chooser.chooser_target_service"
+                android:value=".AppChooserTargetService" />
+
+        </activity>
+
+        <activity
+            android:name="im.rightkinghts.ui.LaunchTempActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true"
+            android:hardwareAccelerated="@bool/useHardwareAcceleration"
+            android:noHistory="true"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name="im.rightkinghts.ui.ShareActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true"
+            android:hardwareAccelerated="@bool/useHardwareAcceleration"
+            android:stateNotNeeded="true"
+            android:theme="@style/Theme.TMessages.Transparent"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter
+                android:icon="@mipmap/ic_launcher"
+                android:priority="1"
+                android:roundIcon="@mipmap/ic_launcher_round">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.BROWSABLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:scheme="hchat" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="im.rightkinghts.ui.ExternalActionActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:hardwareAccelerated="@bool/useHardwareAcceleration"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter
+                android:icon="@mipmap/ic_launcher"
+                android:roundIcon="@mipmap/ic_launcher_round">
+                <action android:name="im.rightkinghts.passport.AUTHORIZE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="im.rightkinghts.ui.IntroActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:launchMode="singleTask">
+
+        </activity>
+        <activity
+            android:name="im.rightkinghts.messenger.OpenChatReceiver"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="true"></activity>
+        <!--        <activity-->
+        <!--            android:name="im.rightkinghts.ui.hui.visualcall.VisualCallActivity"-->
+        <!--            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"-->
+        <!--            android:launchMode="singleInstance"-->
+        <!--            android:exported="true"></activity>-->
+        <activity
+            android:name="im.rightkinghts.ui.hui.visualcall.VisualCallActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TMessages">
+            <intent-filter>
+                <action android:name="m12345.cc.av.caller" />
+
+                <category android:name="android.intent.category.BROWSABLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data
+                    android:host="chat"
+                    android:scheme="hchat" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="im.rightkinghts.ui.hui.visualcall.VisualCallReceiveActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait"
+            android:theme="@style/VisualCallTheme">
+            <intent-filter>
+                <action android:name="m12345.cc.av.receive" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="im.rightkinghts.ui.PopupNotificationActivity"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:resizeableActivity="false"
+            android:taskAffinity=""
+            android:theme="@style/Theme.TMessages.PopupNotification"
+            android:windowSoftInputMode="adjustResize|stateHidden"></activity>
+        <activity
+            android:name="im.rightkinghts.ui.VoIPActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true"
+            android:taskAffinity="${applicationId}.voip"
+            android:windowSoftInputMode="adjustNothing"></activity>
+        <activity
+            android:name="im.rightkinghts.ui.VoIPGroupActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true"
+            android:taskAffinity="${applicationId}.voip"
+            android:windowSoftInputMode="adjustNothing"></activity>
+        <activity
+            android:name="im.rightkinghts.ui.VoIPPermissionActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true"
+            android:taskAffinity="${applicationId}.voip"
+            android:theme="@style/Theme.TMessages.Transparent" />
+        <activity
+            android:name="im.rightkinghts.ui.VoIPFeedbackActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true"
+            android:taskAffinity="${applicationId}.voip_feedback"
+            android:theme="@style/Theme.TMessages.TransparentWithAlerts" />
+
+        <activity
+            android:name="im.rightkinghts.ui.TwoStepVerificationActivityNew"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:theme="@style/Theme.TMessages.TransparentWithAlerts" />
+
+
+        <receiver
+            android:name="im.rightkinghts.messenger.AutoMessageHeardReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="im.rightkinghts.messenger.ACTION_MESSAGE_HEARD" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="im.rightkinghts.messenger.AutoMessageReplyReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="im.rightkinghts.messenger.ACTION_MESSAGE_REPLY" />
+            </intent-filter>
+        </receiver>
+
+        <!--        <receiver-->
+        <!--            android:name="im.rightkinghts.messenger.SmsReceiver"-->
+        <!--            android:exported="true">-->
+        <!--            <intent-filter>-->
+        <!--                <action android:name="com.google.android.gms.auth.api.phone.SMS_RETRIEVED" />-->
+        <!--            </intent-filter>-->
+        <!--        </receiver>-->
+
+        <!--        <receiver android:name="im.rightkinghts.messenger.CallReceiver">-->
+        <!--            <intent-filter>-->
+        <!--                <action android:name="android.intent.action.PHONE_STATE" />-->
+        <!--            </intent-filter>-->
+        <!--        </receiver>-->
+        <service
+            android:name="im.rightkinghts.messenger.AuthenticatorService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accounts.AccountAuthenticator"
+                android:resource="@xml/auth" />
+        </service>
+
+        <service
+            android:name="im.rightkinghts.messenger.ContactsSyncAdapterService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.content.SyncAdapter" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.content.SyncAdapter"
+                android:resource="@xml/sync_contacts" />
+            <meta-data
+                android:name="android.provider.CONTACTS_STRUCTURE"
+                android:resource="@xml/contacts" />
+        </service>
+
+        <service
+            android:name="im.rightkinghts.messenger.AppChooserTargetService"
+            android:label="@string/AppName"
+            android:permission="android.permission.BIND_CHOOSER_TARGET_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.chooser.ChooserTargetService" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="im.rightkinghts.messenger.KeepAliveJob"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <service
+            android:name="im.rightkinghts.messenger.BringAppForegroundService"
+            android:enabled="true" />
+        <service
+            android:name="im.rightkinghts.messenger.NotificationsService"
+            android:enabled="true" />
+        <service
+            android:name="im.rightkinghts.messenger.NotificationRepeat"
+            android:exported="false" />
+        <service
+            android:name="im.rightkinghts.messenger.VideoEncodingService"
+            android:enabled="true" />
+        <service
+            android:name="im.rightkinghts.messenger.LocationSharingService"
+            android:enabled="true" />
+        <service
+            android:name="im.rightkinghts.messenger.voip.VoIPService"
+            android:enabled="true" />
+        <service
+            android:name="im.rightkinghts.messenger.MusicPlayerService"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="im.rightkinghts.messenger.MusicBrowserService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.media.browse.MediaBrowserService" />
+            </intent-filter>
+        </service>
+        <service android:name="im.rightkinghts.messenger.WearDataLayerListenerService">
+            <intent-filter>
+                <!-- listeners receive events that match the action and data filters -->
+                <action android:name="com.google.android.gms.wearable.DATA_CHANGED" />
+                <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED" />
+                <action android:name="com.google.android.gms.wearable.CAPABILITY_CHANGED" />
+                <action android:name="com.google.android.gms.wearable.CHANNEL_EVENT" />
+
+                <data
+                    android:host="*"
+                    android:scheme="hwear" />
+            </intent-filter>
+        </service>
+        <service
+            android:name="im.rightkinghts.messenger.voip.AppConnectionService"
+            android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.ConnectionService" />
+            </intent-filter>
+        </service>
+
+        <!--baidumap-->
+        <service
+            android:name="com.baidu.location.f"
+            android:enabled="true"
+            android:process=":remote" />
+
+        <receiver android:name="im.rightkinghts.messenger.MusicPlayerReceiver">
+            <intent-filter>
+                <action android:name="im.rightkinghts.android.musicplayer.close" />
+                <action android:name="im.rightkinghts.android.musicplayer.pause" />
+                <action android:name="im.rightkinghts.android.musicplayer.next" />
+                <action android:name="im.rightkinghts.android.musicplayer.play" />
+                <action android:name="im.rightkinghts.android.musicplayer.previous" />
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+                <action android:name="android.media.AUDIO_BECOMING_NOISY" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name="im.rightkinghts.messenger.voip.VoIPMediaButtonReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="im.rightkinghts.messenger.AppStartReceiver"
+            android:enabled="true">
+            <intent-filter>
+                <action android:name="im.rightkinghts.start" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="im.rightkinghts.messenger.RefererReceiver"
+            android:exported="true"
+            android:permission="android.permission.INSTALL_PACKAGES">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="im.rightkinghts.messenger.WearReplyReceiver"
+            android:enabled="true" />
+
+        <receiver
+            android:name="im.rightkinghts.messenger.StopLiveLocationReceiver"
+            android:enabled="true" />
+
+        <receiver
+            android:name="im.rightkinghts.messenger.PopupReplyReceiver"
+            android:enabled="true" />
+
+        <receiver
+            android:name="im.rightkinghts.messenger.NotificationCallbackReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <receiver
+            android:name="im.rightkinghts.messenger.ShareBroadcastReceiver"
+            android:enabled="true" />
+
+        <receiver
+            android:name="im.rightkinghts.messenger.CustomTabsCopyReceiver"
+            android:enabled="true" />
+
+        <receiver
+            android:name="im.rightkinghts.messenger.NotificationDismissReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name="im.rightkinghts.messenger.voip.VoIPActionsReceiver"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <provider
+            android:name="im.rightkinghts.messenger.NotificationImageProvider"
+            android:authorities="${applicationId}.notification_image_provider"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <provider
+            android:name="im.rightkinghts.messenger.voip.CallNotificationSoundProvider"
+            android:authorities="${applicationId}.call_sound_provider"
+            android:exported="true" />
+
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+
+        <uses-library
+            android:name="com.sec.android.app.multiwindow"
+            android:required="false" />
+
+        <meta-data
+            android:name="com.sec.android.support.multiwindow"
+            android:value="true" />
+        <meta-data
+            android:name="com.sec.android.multiwindow.DEFAULT_SIZE_W"
+            android:value="632dp" />
+        <meta-data
+            android:name="com.sec.android.multiwindow.DEFAULT_SIZE_H"
+            android:value="598dp" />
+        <meta-data
+            android:name="com.sec.android.multiwindow.MINIMUM_SIZE_W"
+            android:value="632dp" />
+        <meta-data
+            android:name="com.sec.android.multiwindow.MINIMUM_SIZE_H"
+            android:value="598dp" />
+
+        <!--<meta-data android:name="com.google.android.gms.wallet.api.enabled" android:value="true" />-->
+
+        <meta-data
+            android:name="com.google.android.gms.car.notification.SmallIcon"
+            android:resource="@drawable/ic_player" />
+        <meta-data
+            android:name="com.google.android.gms.car.application"
+            android:resource="@xml/automotive_app_desc" />
+
+        <meta-data
+            android:name="com.google.android.gms.vision.DEPENDENCIES"
+            android:value="face" />
+
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.5"
+            tools:node="replace" />
+
+        <service
+            android:name="im.rightkinghts.ui.hui.visualcall.FlowService"
+            android:enabled="true" />
+
+        <service
+            android:name="im.rightkinghts.ui.hui.visualcall.VisualCallReceiveService"
+            android:enabled="true" />
+
+        <!--图片缓存配置-->
+        <meta-data
+            android:name="im.rightkinghts.ui.hui.friendscircle.fcHelper.FlickrGlideModule"
+            android:value="GlideModule" />
+
+        <!--保活-->
+        <activity
+            android:name="im.rightkinghts.keepalive.OnePxActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:finishOnTaskLaunch="false"
+            android:launchMode="singleInstance"
+            android:process=":keep"
+            android:theme="@android:style/Theme.Translucent" />
+
+        <service
+            android:name="im.rightkinghts.keepalive.ChannelService"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":keep" />
+
+        <service
+            android:name="im.rightkinghts.keepalive.DaemonService"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":keep" />
+
+        <service
+            android:name="im.rightkinghts.keepalive.ScheduleService"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <receiver
+            android:name="im.rightkinghts.keepalive.MonitorReceiver"
+            android:process=":keep">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+                <action android:name="com.silence.gray.wake" />
+                <action android:name="android.intent.action.USER_PRESENT" />
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED" />
+                <action android:name="android.intent.action.PACKAGE_REMOVED" />
+
+                <data android:scheme="package" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="im.rightkinghts.keepalive.ScreenReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":keep">
+            <intent-filter>
+                <action android:name="android.intent.action.USER_PRESENT" />
+                <action android:name="android.intent.action.SCREEN_ON" />
+                <action android:name="android.intent.action.SCREEN_OFF" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </receiver>
+
+
+        <!--OpenInstall-->
+        <meta-data
+            android:name="com.openinstall.APP_KEY"
+            android:value="${open_install_app_key}" />
+
+    </application>
+
+</manifest>

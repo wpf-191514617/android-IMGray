@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/rl_signature_container"
+        android:layout_width="match_parent"
+        android:layout_height="148dp"
+        android:layout_margin="10dp"
+        android:padding="10dp">
+
+        <im.rightkinghts.ui.hviews.MryEditText
+            android:id="@+id/et_signature"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:hint="@string/EmptySignTips"
+            android:maxLength="30"
+            android:textSize="16sp"
+            app:hintKey="EmptySignTips" />
+
+        <im.rightkinghts.ui.hviews.MryTextView
+            android:id="@+id/tv_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentBottom="true"
+            android:text="0/30字"
+            android:textColor="@color/color_text_999999"
+            android:textSize="13sp" />
+
+    </RelativeLayout>
+
+    <im.rightkinghts.ui.hviews.MryRoundButton
+        android:id="@+id/btn_submit"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_margin="35dp"
+        android:enabled="false"
+        android:text="@string/Submit"
+        android:textSize="15sp"
+        app:textKey="Submit" />
+
+</LinearLayout>
